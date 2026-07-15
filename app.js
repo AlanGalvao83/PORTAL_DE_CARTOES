@@ -643,7 +643,14 @@ function openDetailsModal(index) {
     }
     
     // Set modal content
-    document.getElementById('modal-card-number').innerText = item.number.replace(/\B(?=(\d{4})+(?!\d))/g, " ");
+    // Set modal content
+    let displayNum = item.number;
+    if (item.number.length === 6) {
+        displayNum = item.number.substring(0, 2) + ' ' + item.number.substring(2, 4) + ' ' + item.number.substring(4, 6);
+    } else {
+        displayNum = item.number.replace(/\B(?=(\d{4})+(?!\d))/g, " ");
+    }
+    document.getElementById('modal-card-number').innerText = displayNum;
     document.getElementById('modal-card-holder').innerText = item.title;
     
     // Grid Details
