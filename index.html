@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Cartões - Dashboard</title>
+    <meta name="description" content="Dashboard premium para consulta rápida e gerenciamento de cartões mensalistas e pré-pagos.">
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- SheetJS (Excel Parser) CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header>
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <i data-lucide="credit-card" style="width: 26px; height: 26px; stroke-width: 2.2;"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Portal de Cartões</h1>
+                    <p>Consulta de Mensalistas e Pré-Pagos</p>
+                </div>
+            </div>
+            
+            <div class="header-actions">
+                <button class="btn btn-secondary" onclick="toggleSettings(true)" id="btn-open-settings" aria-label="Abrir Configurações">
+                    <i data-lucide="settings" style="width: 18px; height: 18px;"></i>
+                    <span>Configurações</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Stats Grid -->
+        <section class="stats-grid" id="stats-dashboard" aria-label="Painel de Estatísticas">
+            <div class="stat-card stat-mensalista">
+                <div class="stat-icon">
+                    <i data-lucide="users-2" style="width: 22px; height: 22px;"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Mensalistas Válidos</span>
+                    <span class="stat-value" id="stat-mensalistas-validos">0</span>
+                </div>
+            </div>
+            
+            <div class="stat-card stat-active">
+                <div class="stat-icon">
+                    <i data-lucide="globe" style="width: 22px; height: 22px;"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Mensalistas Ext. Válidos</span>
+                    <span class="stat-value" id="stat-mensalistas-externos-validos">0</span>
+                </div>
+            </div>
+            
+            <div class="stat-card stat-academia">
+                <div class="stat-icon">
+                    <i data-lucide="dumbbell" style="width: 22px; height: 22px;"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Alunos Academia Válidos</span>
+                    <span class="stat-value" id="stat-academia-validos">0</span>
+                </div>
+            </div>
+            
+            <div class="stat-card stat-prepaid">
+                <div class="stat-icon">
+                    <i data-lucide="coins" style="width: 22px; height: 22px;"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Outros Pré-Pagos Válidos</span>
+                    <span class="stat-value" id="stat-outros-prepagos-validos">0</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-container" aria-label="Área de Busca">
+            <div class="search-bar-wrapper">
+                <div class="search-input-icon">
+                    <i data-lucide="search" style="width: 20px; height: 20px;"></i>
+                </div>
+                <input type="text" id="search-input" class="search-input" placeholder="Pesquisar por número do cartão, nome, telefone ou placa do veículo..." autofocus autocomplete="off">
+                <button class="clear-search-btn" id="clear-search-btn" title="Limpar busca" aria-label="Limpar busca">
+                    <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+                </button>
+            </div>
+            
+            <div class="filters-wrapper">
+                <div class="filter-group">
+                    <span class="filter-label">Buscar em:</span>
+                    <label class="checkbox-label" for="chk-prepaid">
+                        <input type="checkbox" id="chk-prepaid" checked>
+                        <span>Pré-Pago (Débito)</span>
+                    </label>
+                    <label class="checkbox-label" for="chk-mensalistas">
+                        <input type="checkbox" id="chk-mensalistas" checked>
+                        <span>Mensalistas</span>
+                    </label>
+                </div>
+                
+                <div class="filter-group">
+                    <span class="filter-label">Status:</span>
+                    <div class="btn-group">
+                        <button class="btn-toggle active" data-status="all">Todos</button>
+                        <button class="btn-toggle" data-status="active">Ativos</button>
+                        <button class="btn-toggle" data-status="expired">Expirados</button>
+                        <button class="btn-toggle" data-status="cancelled">Cancelados</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <main>
+            <div class="results-header">
+                <h2 style="font-size: 1.1rem; font-weight: 600; color: var(--text-secondary);">Resultados da Busca</h2>
+                <div class="results-count" id="results-count"></div>
+            </div>
+            
+            <div class="results-grid" id="results-grid" style="margin-top: 1rem;">
+                <!-- Dynamically populated or Welcome Screen -->
+            </div>
+            
+            <div class="load-more-container" id="load-more-container">
+                <!-- Dynamically populated load more button -->
+            </div>
+        </main>
+        
+    </div>
+
+    <!-- Detail Modal -->
+    <div class="modal-overlay" id="details-modal">
+        <div class="modal-content">
+            <button class="modal-close-btn" onclick="closeDetailsModal()" title="Fechar" aria-label="Fechar modal">
+                <i data-lucide="x" style="width: 16px; height: 16px;"></i>
+            </button>
+            
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title-text">Ficha do Cartão</h2>
+                <span class="card-badge badge-prepaid" id="modal-card-type-label">CARTÃO</span>
+            </div>
+            
+            <!-- Virtual Card Preview -->
+            <div class="modal-card-display" id="modal-card-preview">
+                <div class="modal-card-top">
+                    <div class="modal-card-chip"></div>
+                    <i data-lucide="wifi" style="width: 22px; height: 22px; color: rgba(255,255,255,0.7); transform: rotate(90deg);"></i>
+                </div>
+                <div class="modal-card-number" id="modal-card-number">0000 0000 0000 0000</div>
+                <div class="modal-card-bottom">
+                    <div class="modal-card-holder" id="modal-card-holder">TITULAR DO CARTÃO</div>
+                    <i data-lucide="cpu" style="width: 28px; height: 28px; color: rgba(255,255,255,0.6);"></i>
+                </div>
+            </div>
+            
+            <!-- Info List -->
+            <div class="modal-card-info-grid" id="modal-details-grid">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings Drawer (Right Panel) -->
+    <div class="settings-overlay" id="settings-drawer">
+        <div class="settings-header">
+            <h2 class="settings-title">Configurações de Dados</h2>
+            <button class="modal-close-btn" onclick="toggleSettings(false)" title="Fechar Painel" aria-label="Fechar painel de configurações">
+                <i data-lucide="x" style="width: 16px; height: 16px;"></i>
+            </button>
+        </div>
+        
+        <p style="font-size: 0.875rem; color: var(--text-secondary); line-height: 1.4;">
+            Você pode atualizar os dados do sistema arrastando e soltando os arquivos Excel atualizados abaixo. Os novos dados serão salvos localmente no seu navegador.
+        </p>
+        
+        <!-- Status de Arquivos -->
+        <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 1rem; border-radius: var(--radius-md); display: flex; flex-direction: column; gap: 0.75rem;">
+            <h3 style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted);">Status das Planilhas</h3>
+            <div style="font-size: 0.85rem; display: flex; justify-content: space-between;">
+                <span>Mensalistas:</span>
+                <span id="mensalistas-status" class="text-muted">Carregando...</span>
+            </div>
+            <div style="font-size: 0.85rem; display: flex; justify-content: space-between;">
+                <span>Pré-Pago (Débito):</span>
+                <span id="debito-status" class="text-muted">Carregando...</span>
+            </div>
+        </div>
+        
+        <!-- Dropzone Mensalistas -->
+        <div class="upload-zone" id="dropzone-mensalistas">
+            <input type="file" accept=".xlsx" style="display: none;">
+            <div class="upload-zone-icon">
+                <i data-lucide="upload-cloud"></i>
+            </div>
+            <p>Planilha de <strong>Mensalistas</strong></p>
+            <p style="font-size: 0.75rem; color: var(--text-muted);">Clique ou arraste o arquivo .xlsx</p>
+            <div class="upload-feedback" id="feedback-mensalistas"></div>
+        </div>
+        
+        <!-- Dropzone Débito -->
+        <div class="upload-zone" id="dropzone-debito">
+            <input type="file" accept=".xlsx" style="display: none;">
+            <div class="upload-zone-icon">
+                <i data-lucide="upload-cloud"></i>
+            </div>
+            <p>Planilha de <strong>Débito / Pré-Pago</strong></p>
+            <p style="font-size: 0.75rem; color: var(--text-muted);">Clique ou arraste o arquivo .xlsx</p>
+            <div class="upload-feedback" id="feedback-debito"></div>
+        </div>
+        
+        <!-- Restore Defaults Button -->
+        <button class="btn btn-secondary" onclick="restoreDefaultData()" style="margin-top: auto; border-color: rgba(239, 68, 68, 0.2); color: #EF4444; background: rgba(239, 68, 68, 0.05);">
+            <i data-lucide="rotate-ccw" style="width: 16px; height: 16px;"></i>
+            <span>Restaurar Dados Originais</span>
+        </button>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast" id="toast">
+        <span id="toast-icon"></span>
+        <span id="toast-text">Notificação</span>
+    </div>
+
+    <!-- Preloaded Database JS Files -->
+    <script src="data_mensalistas.js"></script>
+    <script src="data_debito.js"></script>
+    
+    <!-- Main Application Logic Script -->
+    <script src="app.js"></script>
+
+</body>
+</html>
