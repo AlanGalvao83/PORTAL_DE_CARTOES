@@ -22092,9 +22092,9 @@
     {
         "NÚMERO":  23011,
         "GRUPO":  1,
-        "SALDO":  54,
+        "SALDO":  74,
         "INÍCIO":  45917,
-        "FIM":  47313,
+        "FIM":  50310,
         "NOME":  "Carlos de Almeida V.",
         "TELEFONE":  "61 9 8115-2550",
         "PLACA VEÍCULO":  ""
@@ -22392,7 +22392,7 @@
     {
         "NÚMERO":  23061,
         "GRUPO":  1,
-        "SALDO":  34,
+        "SALDO":  8,
         "INÍCIO":  46035,
         "FIM":  50129,
         "NOME":  "Denise Dib Batista",
@@ -23412,7 +23412,7 @@
     {
         "NÚMERO":  23228,
         "GRUPO":  1,
-        "SALDO":  84,
+        "SALDO":  54,
         "INÍCIO":  46142,
         "FIM":  50236,
         "NOME":  "PAULO TIMPONI TORRENT",
@@ -27372,9 +27372,9 @@
     {
         "NÚMERO":  23848,
         "GRUPO":  1,
-        "SALDO":  29,
+        "SALDO":  108,
         "INÍCIO":  46126,
-        "FIM":  48122,
+        "FIM":  50120,
         "NOME":  "FERNANDO A. MOURA",
         "TELEFONE":  "61999948457",
         "PLACA VEÍCULO":  ""
@@ -29282,7 +29282,7 @@
     {
         "NÚMERO":  24252,
         "GRUPO":  1,
-        "SALDO":  74,
+        "SALDO":  35,
         "INÍCIO":  46114,
         "FIM":  47111,
         "NOME":  "FLAVIA MONKEN MASCARENHAS",
@@ -29682,7 +29682,7 @@
     {
         "NÚMERO":  24344,
         "GRUPO":  1,
-        "SALDO":  288,
+        "SALDO":  210,
         "INÍCIO":  45379,
         "FIM":  49473,
         "NOME":  "LUCAS S COSTA",
@@ -34622,7 +34622,7 @@
     {
         "NÚMERO":  25526,
         "GRUPO":  1,
-        "SALDO":  81,
+        "SALDO":  38,
         "INÍCIO":  45949,
         "FIM":  48944,
         "NOME":  "RICARDO SALUSTIANO",
@@ -34992,9 +34992,9 @@
     {
         "NÚMERO":  25643,
         "GRUPO":  1,
-        "SALDO":  19,
+        "SALDO":  43,
         "INÍCIO":  45944,
-        "FIM":  48839,
+        "FIM":  49838,
         "NOME":  "LUIS FERNANDO BERNARDES",
         "TELEFONE":  "61985863922",
         "PLACA VEÍCULO":  "PAC 9532"
@@ -35582,7 +35582,7 @@
     {
         "NÚMERO":  25828,
         "GRUPO":  1,
-        "SALDO":  41,
+        "SALDO":  15,
         "INÍCIO":  45900,
         "FIM":  47896,
         "NOME":  "Alexius Gualdi",
@@ -39532,7 +39532,7 @@
     {
         "NÚMERO":  26871,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  27,
         "INÍCIO":  43428,
         "FIM":  47422,
         "NOME":  "Marcos Vinicius de Almeida Nogueira",
@@ -39692,9 +39692,9 @@
     {
         "NÚMERO":  26907,
         "GRUPO":  1,
-        "SALDO":  7,
+        "SALDO":  81,
         "INÍCIO":  44788,
-        "FIM":  46784,
+        "FIM":  47783,
         "NOME":  "Lucas Guimarães Lins Brandão",
         "TELEFONE":  "61 9 9119-6755",
         "PLACA VEÍCULO":  "PAT 9055"
@@ -39802,9 +39802,9 @@
     {
         "NÚMERO":  26927,
         "GRUPO":  1,
-        "SALDO":  20,
+        "SALDO":  120,
         "INÍCIO":  45772,
-        "FIM":  48667,
+        "FIM":  49666,
         "NOME":  "Valéria Furtado Holanda Caetano",
         "TELEFONE":  "61 9 9982-9769",
         "PLACA VEÍCULO":  "PAF 8591"
@@ -40802,9 +40802,9 @@
     {
         "NÚMERO":  27175,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  80,
         "INÍCIO":  45681,
-        "FIM":  46678,
+        "FIM":  47677,
         "NOME":  "SOLANGE ROSA MONTENEGRO",
         "TELEFONE":  "61999815398",
         "PLACA VEÍCULO":  ""
@@ -41062,7 +41062,7 @@
     {
         "NÚMERO":  27236,
         "GRUPO":  1,
-        "SALDO":  123,
+        "SALDO":  110,
         "INÍCIO":  45260,
         "FIM":  48255,
         "NOME":  "EDSON M. YAMADA",
@@ -45372,7 +45372,7 @@
     {
         "NÚMERO":  28436,
         "GRUPO":  1,
-        "SALDO":  94,
+        "SALDO":  38,
         "INÍCIO":  45747,
         "FIM":  48742,
         "NOME":  "Ana Cristina V. Oliveira",
@@ -47112,9 +47112,9 @@
     {
         "NÚMERO":  28903,
         "GRUPO":  1,
-        "SALDO":  85,
+        "SALDO":  104,
         "INÍCIO":  45462,
-        "FIM":  47358,
+        "FIM":  48357,
         "NOME":  "Viviane Duarte Rocha",
         "TELEFONE":  "61 9 9978-4852",
         "PLACA VEÍCULO":  ""
@@ -49412,7 +49412,7 @@
     {
         "NÚMERO":  29474,
         "GRUPO":  1,
-        "SALDO":  10,
+        "SALDO":  184,
         "INÍCIO":  45274,
         "FIM":  49368,
         "NOME":  "MARCELO FERNANDES",
@@ -53272,9 +53272,9 @@
     {
         "NÚMERO":  30448,
         "GRUPO":  1,
-        "SALDO":  9,
+        "SALDO":  26,
         "INÍCIO":  46102,
-        "FIM":  48098,
+        "FIM":  50096,
         "NOME":  "Márcio Coimbra (Patricia)",
         "TELEFONE":  "61 9 8661-6444",
         "PLACA VEÍCULO":  "PAQ 6955"
@@ -62742,9 +62742,9 @@
     {
         "NÚMERO":  31995,
         "GRUPO":  1,
-        "SALDO":  7,
+        "SALDO":  27,
         "INÍCIO":  41566,
-        "FIM":  45660,
+        "FIM":  46659,
         "NOME":  "",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -62822,7 +62822,7 @@
     {
         "NÚMERO":  32007,
         "GRUPO":  1,
-        "SALDO":  130,
+        "SALDO":  91,
         "INÍCIO":  45628,
         "FIM":  46625,
         "NOME":  "Sabrina Irene C. Gadelha",
@@ -64972,7 +64972,7 @@
     {
         "NÚMERO":  32223,
         "GRUPO":  1,
-        "SALDO":  120,
+        "SALDO":  77,
         "INÍCIO":  45246,
         "FIM":  48241,
         "NOME":  "KILTON JOSE",
@@ -65552,7 +65552,7 @@
     {
         "NÚMERO":  32281,
         "GRUPO":  1,
-        "SALDO":  52,
+        "SALDO":  18,
         "INÍCIO":  45252,
         "FIM":  47248,
         "NOME":  "ERLON MOISA",
@@ -65832,9 +65832,9 @@
     {
         "NÚMERO":  32309,
         "GRUPO":  1,
-        "SALDO":  27,
+        "SALDO":  97,
         "INÍCIO":  45709,
-        "FIM":  46606,
+        "FIM":  47605,
         "NOME":  "CRISTIANO FONSECA DA CUNHA",
         "TELEFONE":  "61996030408",
         "PLACA VEÍCULO":  "REM 4C62"
@@ -66482,9 +66482,9 @@
     {
         "NÚMERO":  32374,
         "GRUPO":  1,
-        "SALDO":  25,
+        "SALDO":  65,
         "INÍCIO":  45696,
-        "FIM":  46693,
+        "FIM":  47692,
         "NOME":  "Francisco José Camelo Paiva",
         "TELEFONE":  "61 9 8177-2663",
         "PLACA VEÍCULO":  ""
@@ -66612,7 +66612,7 @@
     {
         "NÚMERO":  32387,
         "GRUPO":  1,
-        "SALDO":  106,
+        "SALDO":  59,
         "INÍCIO":  46162,
         "FIM":  50256,
         "NOME":  "LUCIA  LURDES",
@@ -66642,7 +66642,7 @@
     {
         "NÚMERO":  32390,
         "GRUPO":  1,
-        "SALDO":  86,
+        "SALDO":  60,
         "INÍCIO":  46046,
         "FIM":  47043,
         "NOME":  "GABRIELLA CLOTILDES",
@@ -68503,8 +68503,8 @@
         "NÚMERO":  40159,
         "GRUPO":  1,
         "SALDO":  53,
-        "INÍCIO":  46014,
-        "FIM":  50008,
+        "INÍCIO":  46249,
+        "FIM":  50343,
         "NOME":  "Maria M. A.C Rezende",
         "TELEFONE":  "61 3368-2694",
         "PLACA VEÍCULO":  "OVO 0825"
@@ -68852,9 +68852,9 @@
     {
         "NÚMERO":  40194,
         "GRUPO":  1,
-        "SALDO":  29,
+        "SALDO":  21,
         "INÍCIO":  46132,
-        "FIM":  47029,
+        "FIM":  49027,
         "NOME":  "MARIANA GABRIELA  M S. A.",
         "TELEFONE":  "61 992729975",
         "PLACA VEÍCULO":  ""
@@ -68992,7 +68992,7 @@
     {
         "NÚMERO":  40208,
         "GRUPO":  1,
-        "SALDO":  31,
+        "SALDO":  105,
         "INÍCIO":  44884,
         "FIM":  48978,
         "NOME":  "SILVIA CARVALHO",
@@ -69144,7 +69144,7 @@
         "GRUPO":  1,
         "SALDO":  131,
         "INÍCIO":  45639,
-        "FIM":  48434,
+        "FIM":  49433,
         "NOME":  "ANA MARIA DE SOUZA XAVIER",
         "TELEFONE":  "9 9979-8248",
         "PLACA VEÍCULO":  "PBA2768"
@@ -69305,7 +69305,7 @@
         "SALDO":  63,
         "INÍCIO":  44722,
         "FIM":  47717,
-        "NOME":  "ATUALIZAÇÃO DE CADASTRO",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -69402,9 +69402,9 @@
     {
         "NÚMERO":  40249,
         "GRUPO":  1,
-        "SALDO":  41,
+        "SALDO":  47,
         "INÍCIO":  45589,
-        "FIM":  48484,
+        "FIM":  49483,
         "NOME":  "SIMONE DORIA",
         "TELEFONE":  "61999663471",
         "PLACA VEÍCULO":  "JHY 6707"
@@ -69572,7 +69572,7 @@
     {
         "NÚMERO":  40266,
         "GRUPO":  1,
-        "SALDO":  49,
+        "SALDO":  23,
         "INÍCIO":  45455,
         "FIM":  48350,
         "NOME":  "FABIANO FERNANDES GOMES",
@@ -69662,7 +69662,7 @@
     {
         "NÚMERO":  40275,
         "GRUPO":  1,
-        "SALDO":  97,
+        "SALDO":  7,
         "INÍCIO":  45541,
         "FIM":  49335,
         "NOME":  "MATHEUS NAGATA DE OLIVEIRA CARNEIRO",
@@ -69732,7 +69732,7 @@
     {
         "NÚMERO":  40282,
         "GRUPO":  1,
-        "SALDO":  52,
+        "SALDO":  39,
         "INÍCIO":  45416,
         "FIM":  49110,
         "NOME":  "GERMANA SOBREIRA GAMA PINTO",
@@ -70102,9 +70102,9 @@
     {
         "NÚMERO":  40319,
         "GRUPO":  1,
-        "SALDO":  25,
+        "SALDO":  49,
         "INÍCIO":  45626,
-        "FIM":  48621,
+        "FIM":  49620,
         "NOME":  "IVETE MARIA C. DUTRA",
         "TELEFONE":  "9 9972-7293",
         "PLACA VEÍCULO":  "PBO 0260"
@@ -70492,7 +70492,7 @@
     {
         "NÚMERO":  40358,
         "GRUPO":  1,
-        "SALDO":  89,
+        "SALDO":  46,
         "INÍCIO":  44922,
         "FIM":  47917,
         "NOME":  "Walter Marcelo Matos Alves",
@@ -70792,7 +70792,7 @@
     {
         "NÚMERO":  40388,
         "GRUPO":  1,
-        "SALDO":  52,
+        "SALDO":  37,
         "INÍCIO":  45638,
         "FIM":  48333,
         "NOME":  "RAFAEL TOGNETTI LIMA",
@@ -70932,9 +70932,9 @@
     {
         "NÚMERO":  40402,
         "GRUPO":  1,
-        "SALDO":  79,
+        "SALDO":  89,
         "INÍCIO":  45987,
-        "FIM":  49981,
+        "FIM":  46884,
         "NOME":  "HUDSON MALTA SANTOS",
         "TELEFONE":  "61993330178",
         "PLACA VEÍCULO":  ""
@@ -71302,7 +71302,7 @@
     {
         "NÚMERO":  40439,
         "GRUPO":  1,
-        "SALDO":  78,
+        "SALDO":  18,
         "INÍCIO":  45136,
         "FIM":  49230,
         "NOME":  "WALTER BITTENCORT",
@@ -73752,9 +73752,9 @@
     {
         "NÚMERO":  40684,
         "GRUPO":  1,
-        "SALDO":  13,
+        "SALDO":  15,
         "INÍCIO":  45876,
-        "FIM":  49970,
+        "FIM":  46873,
         "NOME":  "Adriana Gualberto Buhler",
         "TELEFONE":  "9 9555-9918",
         "PLACA VEÍCULO":  "PAX 4186"
@@ -75562,7 +75562,7 @@
     {
         "NÚMERO":  40865,
         "GRUPO":  1,
-        "SALDO":  87,
+        "SALDO":  57,
         "INÍCIO":  45684,
         "FIM":  49678,
         "NOME":  "VERA LUCIA D ALTO MANZOLILLO",
@@ -75592,9 +75592,9 @@
     {
         "NÚMERO":  40868,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  57,
         "INÍCIO":  45793,
-        "FIM":  46390,
+        "FIM":  49387,
         "NOME":  "JAMILE SOARES DE SOUSA BARBOSA",
         "TELEFONE":  "61999679695",
         "PLACA VEÍCULO":  "REI4I24"
@@ -75602,7 +75602,7 @@
     {
         "NÚMERO":  40869,
         "GRUPO":  1,
-        "SALDO":  32,
+        "SALDO":  6,
         "INÍCIO":  45723,
         "FIM":  46520,
         "NOME":  "PATRICIA C.",
@@ -75652,7 +75652,7 @@
     {
         "NÚMERO":  40874,
         "GRUPO":  1,
-        "SALDO":  55,
+        "SALDO":  21,
         "INÍCIO":  45741,
         "FIM":  47637,
         "NOME":  "DANIELA S. DO VALLE MENDES",
@@ -75662,7 +75662,7 @@
     {
         "NÚMERO":  40875,
         "GRUPO":  1,
-        "SALDO":  85,
+        "SALDO":  42,
         "INÍCIO":  45740,
         "FIM":  47636,
         "NOME":  "ALESSO S",
@@ -75692,7 +75692,7 @@
     {
         "NÚMERO":  40878,
         "GRUPO":  1,
-        "SALDO":  29,
+        "SALDO":  34,
         "INÍCIO":  46032,
         "FIM":  50126,
         "NOME":  "RAFAEL PESSOA",
@@ -75712,7 +75712,7 @@
     {
         "NÚMERO":  40880,
         "GRUPO":  1,
-        "SALDO":  5,
+        "SALDO":  92,
         "INÍCIO":  45686,
         "FIM":  47682,
         "NOME":  "Suzana Torres Gomes",
@@ -75732,7 +75732,7 @@
     {
         "NÚMERO":  40882,
         "GRUPO":  1,
-        "SALDO":  64,
+        "SALDO":  30,
         "INÍCIO":  45722,
         "FIM":  49816,
         "NOME":  "JOSE ROZALVO ANDRIGUETO",
@@ -75762,7 +75762,7 @@
     {
         "NÚMERO":  40885,
         "GRUPO":  1,
-        "SALDO":  98,
+        "SALDO":  72,
         "INÍCIO":  45724,
         "FIM":  46621,
         "NOME":  "DIOGO LIMA DA MATA",
@@ -75802,7 +75802,7 @@
     {
         "NÚMERO":  40889,
         "GRUPO":  1,
-        "SALDO":  46,
+        "SALDO":  20,
         "INÍCIO":  45908,
         "FIM":  46605,
         "NOME":  "FABIOLA FELIX ARAUJO",
@@ -75932,9 +75932,9 @@
     {
         "NÚMERO":  40902,
         "GRUPO":  1,
-        "SALDO":  133,
+        "SALDO":  125,
         "INÍCIO":  45745,
-        "FIM":  48540,
+        "FIM":  49539,
         "NOME":  "ANGELA TAVARES REHEM DE AZEVEDO",
         "TELEFONE":  "61999886058",
         "PLACA VEÍCULO":  "SGX5H50"
@@ -75962,7 +75962,7 @@
     {
         "NÚMERO":  40905,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  62,
         "INÍCIO":  45818,
         "FIM":  49912,
         "NOME":  "SIDNEY YAMAGUTI",
@@ -75972,9 +75972,9 @@
     {
         "NÚMERO":  40906,
         "GRUPO":  1,
-        "SALDO":  76,
+        "SALDO":  22,
         "INÍCIO":  46187,
-        "FIM":  47184,
+        "FIM":  48183,
         "NOME":  "WAGNER BERTOLINI",
         "TELEFONE":  "61999827112",
         "PLACA VEÍCULO":  "RWG3F30"
@@ -76042,9 +76042,9 @@
     {
         "NÚMERO":  40913,
         "GRUPO":  1,
-        "SALDO":  32,
+        "SALDO":  16,
         "INÍCIO":  46118,
-        "FIM":  47914,
+        "FIM":  49912,
         "NOME":  "SERGIO VARGAS",
         "TELEFONE":  "61999689410",
         "PLACA VEÍCULO":  "REH7G36"
@@ -76052,9 +76052,9 @@
     {
         "NÚMERO":  40914,
         "GRUPO":  1,
-        "SALDO":  73,
+        "SALDO":  31,
         "INÍCIO":  45794,
-        "FIM":  49588,
+        "FIM":  46491,
         "NOME":  "ANIBAL SANDRA LIRA",
         "TELEFONE":  "61981226980",
         "PLACA VEÍCULO":  "SSF8D51"
@@ -76062,7 +76062,7 @@
     {
         "NÚMERO":  40915,
         "GRUPO":  1,
-        "SALDO":  74,
+        "SALDO":  97,
         "INÍCIO":  45780,
         "FIM":  47776,
         "NOME":  "AMINI HADDAD CAMPOS",
@@ -76082,9 +76082,9 @@
     {
         "NÚMERO":  40917,
         "GRUPO":  1,
-        "SALDO":  11,
+        "SALDO":  111,
         "INÍCIO":  45981,
-        "FIM":  48976,
+        "FIM":  49975,
         "NOME":  "FABRÍCIO A. FRANÇA",
         "TELEFONE":  "61992177555",
         "PLACA VEÍCULO":  ""
@@ -76112,9 +76112,9 @@
     {
         "NÚMERO":  40920,
         "GRUPO":  1,
-        "SALDO":  4,
+        "SALDO":  93,
         "INÍCIO":  46021,
-        "FIM":  47018,
+        "FIM":  48017,
         "NOME":  "PRISCILA SCHUCH LIMA AFONSO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -76172,7 +76172,7 @@
     {
         "NÚMERO":  40926,
         "GRUPO":  1,
-        "SALDO":  49,
+        "SALDO":  10,
         "INÍCIO":  45941,
         "FIM":  47937,
         "NOME":  "TERESA CRISTINA BRAGA NOGUEIRA",
@@ -76222,9 +76222,9 @@
     {
         "NÚMERO":  40931,
         "GRUPO":  1,
-        "SALDO":  41,
+        "SALDO":  111,
         "INÍCIO":  45906,
-        "FIM":  46803,
+        "FIM":  47802,
         "NOME":  "GEOVANY BEZERRA",
         "TELEFONE":  "61999764205",
         "PLACA VEÍCULO":  ""
@@ -76232,7 +76232,7 @@
     {
         "NÚMERO":  40932,
         "GRUPO":  1,
-        "SALDO":  38,
+        "SALDO":  25,
         "INÍCIO":  45777,
         "FIM":  49871,
         "NOME":  "CLAUDIO MACHADO",
@@ -76292,9 +76292,9 @@
     {
         "NÚMERO":  40938,
         "GRUPO":  1,
-        "SALDO":  38,
+        "SALDO":  108,
         "INÍCIO":  45790,
-        "FIM":  47786,
+        "FIM":  48785,
         "NOME":  "CARLOS EDUARDO DE SOUSA MEDEIROS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -76312,9 +76312,9 @@
     {
         "NÚMERO":  40940,
         "GRUPO":  1,
-        "SALDO":  51,
+        "SALDO":  15,
         "INÍCIO":  45815,
-        "FIM":  49709,
+        "FIM":  48610,
         "NOME":  "MARINA BUENO F. DA SILVA",
         "TELEFONE":  "61981579449",
         "PLACA VEÍCULO":  "QQO3B93"
@@ -81532,12 +81532,12 @@
     {
         "NÚMERO":  41463,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
-        "NOME":  "",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  37,
+        "INÍCIO":  46247,
+        "FIM":  50341,
+        "NOME":  "LEO HENRIQUE PEREIRA R$50,00",
+        "TELEFONE":  "61981490484",
+        "PLACA VEÍCULO":  "SGQ4F08"
     },
     {
         "NÚMERO":  41464,
@@ -81612,7 +81612,7 @@
     {
         "NÚMERO":  41472,
         "GRUPO":  1,
-        "SALDO":  101,
+        "SALDO":  94,
         "INÍCIO":  46167,
         "FIM":  50261,
         "NOME":  "ANNA MARIA AMARANTE",
@@ -81622,7 +81622,7 @@
     {
         "NÚMERO":  41473,
         "GRUPO":  1,
-        "SALDO":  21,
+        "SALDO":  19,
         "INÍCIO":  46145,
         "FIM":  50239,
         "NOME":  "ALNINA DA COSTA OLIVEIRA",
@@ -81632,7 +81632,7 @@
     {
         "NÚMERO":  41474,
         "GRUPO":  1,
-        "SALDO":  42,
+        "SALDO":  16,
         "INÍCIO":  46143,
         "FIM":  47140,
         "NOME":  "JOSÉ ANTONIO NETO",
@@ -81672,29 +81672,29 @@
     {
         "NÚMERO":  41478,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
-        "NOME":  "",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  63,
+        "INÍCIO":  46245,
+        "FIM":  50339,
+        "NOME":  "VALTER FERREIRA XAVIER",
+        "TELEFONE":  "61999869513",
+        "PLACA VEÍCULO":  "REQ8B77"
     },
     {
         "NÚMERO":  41479,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
+        "SALDO":  74,
+        "INÍCIO":  46244,
+        "FIM":  50338,
         "NOME":  "",
-        "TELEFONE":  "",
+        "TELEFONE":  "61981184880",
         "PLACA VEÍCULO":  ""
     },
     {
         "NÚMERO":  41480,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
+        "SALDO":  152,
+        "INÍCIO":  46241,
+        "FIM":  50335,
         "NOME":  "",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -81702,22 +81702,22 @@
     {
         "NÚMERO":  41481,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
-        "NOME":  "",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  74,
+        "INÍCIO":  46236,
+        "FIM":  50330,
+        "NOME":  "VANESSA TSUKAMARO NOGUEIRA MENDES(100,00R$)",
+        "TELEFONE":  "61992097538",
+        "PLACA VEÍCULO":  "UJB3F45"
     },
     {
         "NÚMERO":  41482,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
-        "NOME":  "",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  138,
+        "INÍCIO":  46232,
+        "FIM":  50326,
+        "NOME":  "CARLOS JORGE DA ROCHA",
+        "TELEFONE":  "61999813227",
+        "PLACA VEÍCULO":  "TVK4F34"
     },
     {
         "NÚMERO":  41483,
@@ -81732,7 +81732,7 @@
     {
         "NÚMERO":  41484,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  23,
         "INÍCIO":  46157,
         "FIM":  47154,
         "NOME":  "SERGIO BARBOSA LABARRERE",
@@ -81742,7 +81742,7 @@
     {
         "NÚMERO":  41485,
         "GRUPO":  1,
-        "SALDO":  34,
+        "SALDO":  95,
         "INÍCIO":  46189,
         "FIM":  50283,
         "NOME":  "",
@@ -81762,7 +81762,7 @@
     {
         "NÚMERO":  41487,
         "GRUPO":  1,
-        "SALDO":  104,
+        "SALDO":  23,
         "INÍCIO":  46189,
         "FIM":  50283,
         "NOME":  "LIGIA MARIA SANTANA CUNHA",
@@ -81782,9 +81782,9 @@
     {
         "NÚMERO":  41489,
         "GRUPO":  1,
-        "SALDO":  24,
+        "SALDO":  22,
         "INÍCIO":  46189,
-        "FIM":  50283,
+        "FIM":  48185,
         "NOME":  "ANA RAQUEL BEZERRA",
         "TELEFONE":  "61993089327",
         "PLACA VEÍCULO":  "PBS8589"
@@ -81842,7 +81842,7 @@
     {
         "NÚMERO":  41495,
         "GRUPO":  1,
-        "SALDO":  76,
+        "SALDO":  46,
         "INÍCIO":  46181,
         "FIM":  50275,
         "NOME":  "JORGE AUGUSTO DA SILVA",
@@ -81852,7 +81852,7 @@
     {
         "NÚMERO":  41496,
         "GRUPO":  1,
-        "SALDO":  83,
+        "SALDO":  70,
         "INÍCIO":  46178,
         "FIM":  47175,
         "NOME":  "JONE TAVARES CORREIA (R$100,00)",
@@ -81872,7 +81872,7 @@
     {
         "NÚMERO":  41498,
         "GRUPO":  1,
-        "SALDO":  131,
+        "SALDO":  53,
         "INÍCIO":  46182,
         "FIM":  50276,
         "NOME":  "SERGIO RIGHINI",
@@ -81892,9 +81892,9 @@
     {
         "NÚMERO":  41500,
         "GRUPO":  1,
-        "SALDO":  92,
+        "SALDO":  80,
         "INÍCIO":  46174,
-        "FIM":  50268,
+        "FIM":  47171,
         "NOME":  "JOSE LUIZ BRANDÃO",
         "TELEFONE":  "61984298459",
         "PLACA VEÍCULO":  "RYAH01"
@@ -81942,9 +81942,9 @@
     {
         "NÚMERO":  41505,
         "GRUPO":  1,
-        "SALDO":  55,
+        "SALDO":  73,
         "INÍCIO":  46126,
-        "FIM":  47123,
+        "FIM":  48122,
         "NOME":  "ANA PAULA BARROS HALIKA",
         "TELEFONE":  "61 9 9986 6201",
         "PLACA VEÍCULO":  "PBL 7150, VOLVO XC40"
@@ -82292,9 +82292,9 @@
     {
         "NÚMERO":  41540,
         "GRUPO":  1,
-        "SALDO":  132,
-        "INÍCIO":  46009,
-        "FIM":  49004,
+        "SALDO":  97,
+        "INÍCIO":  46237,
+        "FIM":  50331,
         "NOME":  "ANTONIO VALENIA M. COROLLENIO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -82432,7 +82432,7 @@
     {
         "NÚMERO":  41554,
         "GRUPO":  1,
-        "SALDO":  97,
+        "SALDO":  67,
         "INÍCIO":  45438,
         "FIM":  48433,
         "NOME":  "CARLOS JORGE DA ROCHA",
@@ -82452,7 +82452,7 @@
     {
         "NÚMERO":  41556,
         "GRUPO":  1,
-        "SALDO":  22,
+        "SALDO":  0,
         "INÍCIO":  45396,
         "FIM":  49490,
         "NOME":  "DOUGLAS MORAES",
@@ -82562,7 +82562,7 @@
     {
         "NÚMERO":  41567,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  27,
         "INÍCIO":  46062,
         "FIM":  50156,
         "NOME":  "Felipe (R$ 20,00)",
@@ -82632,9 +82632,9 @@
     {
         "NÚMERO":  41574,
         "GRUPO":  1,
-        "SALDO":  39,
+        "SALDO":  71,
         "INÍCIO":  45816,
-        "FIM":  48811,
+        "FIM":  49810,
         "NOME":  "Ana Maria Fernandes Ralto (R$ 20,00)",
         "TELEFONE":  "61 9 8105-8866",
         "PLACA VEÍCULO":  "PBI 4083"
@@ -82652,9 +82652,9 @@
     {
         "NÚMERO":  41576,
         "GRUPO":  1,
-        "SALDO":  49,
-        "INÍCIO":  45631,
-        "FIM":  46228,
+        "SALDO":  23,
+        "INÍCIO":  46233,
+        "FIM":  50327,
         "NOME":  "Rosilane de A. Moraes",
         "TELEFONE":  "61 9 9981-3034",
         "PLACA VEÍCULO":  ""
@@ -82752,7 +82752,7 @@
     {
         "NÚMERO":  41586,
         "GRUPO":  1,
-        "SALDO":  87,
+        "SALDO":  57,
         "INÍCIO":  45851,
         "FIM":  49945,
         "NOME":  "Dan Paes (R$117,00)",
@@ -83332,9 +83332,9 @@
     {
         "NÚMERO":  41644,
         "GRUPO":  1,
-        "SALDO":  10,
+        "SALDO":  38,
         "INÍCIO":  45373,
-        "FIM":  49467,
+        "FIM":  46370,
         "NOME":  "VIVIAN LEITE RODRIGUES",
         "TELEFONE":  "61999549554",
         "PLACA VEÍCULO":  ""
@@ -83362,9 +83362,9 @@
     {
         "NÚMERO":  41647,
         "GRUPO":  1,
-        "SALDO":  39,
-        "INÍCIO":  45635,
-        "FIM":  47631,
+        "SALDO":  9,
+        "INÍCIO":  46236,
+        "FIM":  50330,
         "NOME":  "YAISE GONÇALVES DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -83402,9 +83402,9 @@
     {
         "NÚMERO":  41651,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
+        "SALDO":  48,
+        "INÍCIO":  46227,
+        "FIM":  50321,
         "NOME":  "",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -83412,12 +83412,12 @@
     {
         "NÚMERO":  41652,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
-        "NOME":  "",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  112,
+        "INÍCIO":  46223,
+        "FIM":  50317,
+        "NOME":  "MOEMA RAMOS CAVALCANTE VELOSO",
+        "TELEFONE":  "61984145424",
+        "PLACA VEÍCULO":  "SGQ2H22"
     },
     {
         "NÚMERO":  41653,
@@ -83462,7 +83462,7 @@
     {
         "NÚMERO":  41657,
         "GRUPO":  1,
-        "SALDO":  55,
+        "SALDO":  42,
         "INÍCIO":  46201,
         "FIM":  50295,
         "NOME":  "LILIAN F.C FREITAS",
@@ -83472,7 +83472,7 @@
     {
         "NÚMERO":  41658,
         "GRUPO":  1,
-        "SALDO":  109,
+        "SALDO":  83,
         "INÍCIO":  46209,
         "FIM":  50303,
         "NOME":  "EDUARDO FELIPE DAHER",
@@ -83492,12 +83492,12 @@
     {
         "NÚMERO":  41660,
         "GRUPO":  1,
-        "SALDO":  20,
-        "INÍCIO":  25569,
-        "FIM":  25569,
-        "NOME":  "",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  13,
+        "INÍCIO":  46218,
+        "FIM":  47215,
+        "NOME":  "SERGIO SAAB",
+        "TELEFONE":  "61991153396",
+        "PLACA VEÍCULO":  "ROA6A62"
     },
     {
         "NÚMERO":  41661,
@@ -83802,7 +83802,7 @@
     {
         "NÚMERO":  41691,
         "GRUPO":  1,
-        "SALDO":  87,
+        "SALDO":  49,
         "INÍCIO":  45324,
         "FIM":  47220,
         "NOME":  "EDUARDO DE OLIVEIRA GUEDES",
@@ -83822,7 +83822,7 @@
     {
         "NÚMERO":  41693,
         "GRUPO":  1,
-        "SALDO":  68,
+        "SALDO":  42,
         "INÍCIO":  45322,
         "FIM":  46319,
         "NOME":  "JOSE GOMES DE MENEZES SÁ NETO",
@@ -83942,7 +83942,7 @@
     {
         "NÚMERO":  41705,
         "GRUPO":  1,
-        "SALDO":  109,
+        "SALDO":  79,
         "INÍCIO":  44930,
         "FIM":  47925,
         "NOME":  "FLAVIA SOUZA RAMOS DOS GUARANYS",
@@ -83992,7 +83992,7 @@
     {
         "NÚMERO":  41710,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  28,
         "INÍCIO":  45863,
         "FIM":  49957,
         "NOME":  "CLEBER VIANA CARNEIRO",
@@ -84092,9 +84092,9 @@
     {
         "NÚMERO":  41720,
         "GRUPO":  1,
-        "SALDO":  2,
+        "SALDO":  37,
         "INÍCIO":  45862,
-        "FIM":  47558,
+        "FIM":  48557,
         "NOME":  "ELIANE VALLADAO",
         "TELEFONE":  "9 8168-3333",
         "PLACA VEÍCULO":  "JID 8352"
@@ -84222,7 +84222,7 @@
     {
         "NÚMERO":  41733,
         "GRUPO":  1,
-        "SALDO":  80,
+        "SALDO":  24,
         "INÍCIO":  45745,
         "FIM":  46542,
         "NOME":  "MILLENE FERNANDES MACHADO DIAS",
@@ -84282,9 +84282,9 @@
     {
         "NÚMERO":  41739,
         "GRUPO":  1,
-        "SALDO":  52,
+        "SALDO":  74,
         "INÍCIO":  46054,
-        "FIM":  50048,
+        "FIM":  46951,
         "NOME":  "VALTER RODRIGUES MARTINS R$100,00",
         "TELEFONE":  "6199424879",
         "PLACA VEÍCULO":  "JHU1719"
@@ -84312,7 +84312,7 @@
     {
         "NÚMERO":  41742,
         "GRUPO":  1,
-        "SALDO":  104,
+        "SALDO":  78,
         "INÍCIO":  45931,
         "FIM":  46828,
         "NOME":  "FRANCISCO MORAES",
@@ -85612,9 +85612,9 @@
     {
         "NÚMERO":  41872,
         "GRUPO":  1,
-        "SALDO":  31,
+        "SALDO":  84,
         "INÍCIO":  45850,
-        "FIM":  47846,
+        "FIM":  48845,
         "NOME":  "Fernanda Figueiredo",
         "TELEFONE":  "61 9 8111-8776",
         "PLACA VEÍCULO":  "PBB 2023"
@@ -85712,9 +85712,9 @@
     {
         "NÚMERO":  41882,
         "GRUPO":  1,
-        "SALDO":  24,
+        "SALDO":  51,
         "INÍCIO":  46078,
-        "FIM":  49073,
+        "FIM":  50072,
         "NOME":  "REGINA V. RUZZANTE",
         "TELEFONE":  "9 9994 1343",
         "PLACA VEÍCULO":  "PBI 6405"
@@ -85782,9 +85782,9 @@
     {
         "NÚMERO":  41889,
         "GRUPO":  1,
-        "SALDO":  11,
+        "SALDO":  5,
         "INÍCIO":  45691,
-        "FIM":  47287,
+        "FIM":  48286,
         "NOME":  "SERGIO DE BRITO LIMA",
         "TELEFONE":  "9 9951-7122",
         "PLACA VEÍCULO":  ""
@@ -85802,7 +85802,7 @@
     {
         "NÚMERO":  41891,
         "GRUPO":  1,
-        "SALDO":  136,
+        "SALDO":  106,
         "INÍCIO":  45832,
         "FIM":  49926,
         "NOME":  "Celina Cunha Borges",
@@ -86292,9 +86292,9 @@
     {
         "NÚMERO":  41941,
         "GRUPO":  1,
-        "SALDO":  20,
+        "SALDO":  60,
         "INÍCIO":  45436,
-        "FIM":  48331,
+        "FIM":  50329,
         "NOME":  "ESTEFANIA",
         "TELEFONE":  "61995565052",
         "PLACA VEÍCULO":  ""
@@ -88722,7 +88722,7 @@
     {
         "NÚMERO":  42187,
         "GRUPO":  1,
-        "SALDO":  17,
+        "SALDO":  20,
         "INÍCIO":  46157,
         "FIM":  50251,
         "NOME":  "LUDMILLA SANTOS",
@@ -88932,9 +88932,9 @@
     {
         "NÚMERO":  42208,
         "GRUPO":  1,
-        "SALDO":  38,
+        "SALDO":  40,
         "INÍCIO":  46075,
-        "FIM":  49070,
+        "FIM":  50069,
         "NOME":  "THIAGO IVO ODON",
         "TELEFONE":  "61992171163",
         "PLACA VEÍCULO":  "SGYID82"
@@ -89642,7 +89642,7 @@
     {
         "NÚMERO":  42279,
         "GRUPO":  1,
-        "SALDO":  156,
+        "SALDO":  130,
         "INÍCIO":  45393,
         "FIM":  49487,
         "NOME":  "Dalci Fernandes de Couto",
@@ -89672,7 +89672,7 @@
     {
         "NÚMERO":  42282,
         "GRUPO":  1,
-        "SALDO":  37,
+        "SALDO":  11,
         "INÍCIO":  45502,
         "FIM":  47398,
         "NOME":  "REGINA L M DE CARVALHO",
@@ -89822,9 +89822,9 @@
     {
         "NÚMERO":  42297,
         "GRUPO":  1,
-        "SALDO":  7,
+        "SALDO":  81,
         "INÍCIO":  45418,
-        "FIM":  47314,
+        "FIM":  48313,
         "NOME":  "Gioconda Brasil",
         "TELEFONE":  "61 9 9994-7402",
         "PLACA VEÍCULO":  "PAT 8568"
@@ -89972,9 +89972,9 @@
     {
         "NÚMERO":  42312,
         "GRUPO":  1,
-        "SALDO":  1,
+        "SALDO":  49,
         "INÍCIO":  45688,
-        "FIM":  49582,
+        "FIM":  46485,
         "NOME":  "SIDIA NARA MASOERO CAMPOS MENDES",
         "TELEFONE":  "9 9966-1466",
         "PLACA VEÍCULO":  "PBP 9866"
@@ -90312,7 +90312,7 @@
     {
         "NÚMERO":  42346,
         "GRUPO":  1,
-        "SALDO":  95,
+        "SALDO":  31,
         "INÍCIO":  45987,
         "FIM":  46884,
         "NOME":  "GISLAINE H.",
@@ -90352,9 +90352,9 @@
     {
         "NÚMERO":  42350,
         "GRUPO":  1,
-        "SALDO":  124,
-        "INÍCIO":  44852,
-        "FIM":  49745,
+        "SALDO":  68,
+        "INÍCIO":  46224,
+        "FIM":  50318,
         "NOME":  "ALICE MESQUITA DE CASTRO",
         "TELEFONE":  "61996364696",
         "PLACA VEÍCULO":  ""
@@ -90392,9 +90392,9 @@
     {
         "NÚMERO":  42354,
         "GRUPO":  1,
-        "SALDO":  26,
+        "SALDO":  28,
         "INÍCIO":  45648,
-        "FIM":  49542,
+        "FIM":  47444,
         "NOME":  "MARIANA DO E.S.M SANTAREM",
         "TELEFONE":  "9 8119-9724",
         "PLACA VEÍCULO":  "PBF 2180"
@@ -90472,7 +90472,7 @@
     {
         "NÚMERO":  42362,
         "GRUPO":  1,
-        "SALDO":  43,
+        "SALDO":  5,
         "INÍCIO":  45819,
         "FIM":  46816,
         "NOME":  "MARCIA LATIFE ELUAN KALUME",
@@ -90502,7 +90502,7 @@
     {
         "NÚMERO":  42365,
         "GRUPO":  1,
-        "SALDO":  61,
+        "SALDO":  18,
         "INÍCIO":  46017,
         "FIM":  50111,
         "NOME":  "VALCIDES DE ARAUJO",
@@ -90542,7 +90542,7 @@
     {
         "NÚMERO":  42369,
         "GRUPO":  1,
-        "SALDO":  111,
+        "SALDO":  81,
         "INÍCIO":  45437,
         "FIM":  47233,
         "NOME":  "ELOISE SOLON RIBEIRO DE OLIVEIRA",
@@ -90592,7 +90592,7 @@
     {
         "NÚMERO":  42374,
         "GRUPO":  1,
-        "SALDO":  77,
+        "SALDO":  64,
         "INÍCIO":  45643,
         "FIM":  47539,
         "NOME":  "NATALIA NUNES DE SILVEIRA",
@@ -90602,7 +90602,7 @@
     {
         "NÚMERO":  42375,
         "GRUPO":  1,
-        "SALDO":  225,
+        "SALDO":  96,
         "INÍCIO":  45654,
         "FIM":  49748,
         "NOME":  "ATICO",
@@ -90672,9 +90672,9 @@
     {
         "NÚMERO":  42382,
         "GRUPO":  1,
-        "SALDO":  45,
+        "SALDO":  56,
         "INÍCIO":  45646,
-        "FIM":  46243,
+        "FIM":  47242,
         "NOME":  "RAQUEL DAMASCENO DO BONFIM",
         "TELEFONE":  "61999834370",
         "PLACA VEÍCULO":  "PAB 0207"
@@ -90702,7 +90702,7 @@
     {
         "NÚMERO":  42385,
         "GRUPO":  1,
-        "SALDO":  90,
+        "SALDO":  43,
         "INÍCIO":  45645,
         "FIM":  46642,
         "NOME":  "ATICO DE MELO PEREIRA",
@@ -90792,7 +90792,7 @@
     {
         "NÚMERO":  42394,
         "GRUPO":  1,
-        "SALDO":  51,
+        "SALDO":  38,
         "INÍCIO":  45959,
         "FIM":  46856,
         "NOME":  "PATRIC",
@@ -90822,7 +90822,7 @@
     {
         "NÚMERO":  42397,
         "GRUPO":  1,
-        "SALDO":  101,
+        "SALDO":  75,
         "INÍCIO":  45626,
         "FIM":  48521,
         "NOME":  "VANESSA BUKAMOTO N. MENDES",
@@ -90842,9 +90842,9 @@
     {
         "NÚMERO":  42399,
         "GRUPO":  1,
-        "SALDO":  139,
-        "INÍCIO":  46181,
-        "FIM":  50275,
+        "SALDO":  53,
+        "INÍCIO":  46223,
+        "FIM":  50317,
         "NOME":  "CAROLINA SARDI FONTES",
         "TELEFONE":  "61999710934",
         "PLACA VEÍCULO":  "PBL 0297"
@@ -90872,9 +90872,9 @@
     {
         "NÚMERO":  42402,
         "GRUPO":  1,
-        "SALDO":  85,
+        "SALDO":  208,
         "INÍCIO":  45654,
-        "FIM":  48449,
+        "FIM":  46351,
         "NOME":  "ALDERICO LIMA",
         "TELEFONE":  "61981736066",
         "PLACA VEÍCULO":  "SSO8J26"
@@ -90902,9 +90902,9 @@
     {
         "NÚMERO":  42405,
         "GRUPO":  1,
-        "SALDO":  8,
+        "SALDO":  61,
         "INÍCIO":  45631,
-        "FIM":  48426,
+        "FIM":  46328,
         "NOME":  "ACCIOLY PIRES",
         "TELEFONE":  "61991150927",
         "PLACA VEÍCULO":  "SGN2E88"
@@ -91002,7 +91002,7 @@
     {
         "NÚMERO":  42415,
         "GRUPO":  1,
-        "SALDO":  59,
+        "SALDO":  53,
         "INÍCIO":  46088,
         "FIM":  50182,
         "NOME":  "ANTONIO VALDIR OLIVEIRA FILHO",
@@ -91232,7 +91232,7 @@
     {
         "NÚMERO":  42438,
         "GRUPO":  1,
-        "SALDO":  83,
+        "SALDO":  57,
         "INÍCIO":  45534,
         "FIM":  48429,
         "NOME":  "RODRIGO",
@@ -99702,7 +99702,7 @@
     {
         "NÚMERO":  51435,
         "GRUPO":  1,
-        "SALDO":  66,
+        "SALDO":  27,
         "INÍCIO":  45646,
         "FIM":  49540,
         "NOME":  "Reginaldo L. Minaré (R$ 50,00)",
@@ -109432,9 +109432,9 @@
     {
         "NÚMERO":  52947,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  46,
         "INÍCIO":  45396,
-        "FIM":  47292,
+        "FIM":  48291,
         "NOME":  "NATALIA SILVA BASTOS",
         "TELEFONE":  "61981081234",
         "PLACA VEÍCULO":  "PAY2604"
@@ -111575,7 +111575,7 @@
         "SALDO":  17,
         "INÍCIO":  41794,
         "FIM":  45888,
-        "NOME":  "",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -113032,7 +113032,7 @@
     {
         "NÚMERO":  53326,
         "GRUPO":  1,
-        "SALDO":  82,
+        "SALDO":  56,
         "INÍCIO":  46103,
         "FIM":  50197,
         "NOME":  "JULIANA FERNANDES",
@@ -115222,7 +115222,7 @@
     {
         "NÚMERO":  53546,
         "GRUPO":  1,
-        "SALDO":  76,
+        "SALDO":  50,
         "INÍCIO":  45723,
         "FIM":  49717,
         "NOME":  "Marcelo de Sousa do Nascimento (R$ 50,00)",
@@ -120702,7 +120702,7 @@
     {
         "NÚMERO":  54109,
         "GRUPO":  1,
-        "SALDO":  80,
+        "SALDO":  50,
         "INÍCIO":  44754,
         "FIM":  46750,
         "NOME":  "Tiro Goldenherg",
@@ -120712,9 +120712,9 @@
     {
         "NÚMERO":  54111,
         "GRUPO":  1,
-        "SALDO":  90,
+        "SALDO":  16,
         "INÍCIO":  45055,
-        "FIM":  46651,
+        "FIM":  48649,
         "NOME":  "LETICIA CORTELLAZI GARCIA",
         "TELEFONE":  "61992382984",
         "PLACA VEÍCULO":  "JIH 0212"
@@ -122312,9 +122312,9 @@
     {
         "NÚMERO":  54288,
         "GRUPO":  1,
-        "SALDO":  66,
+        "SALDO":  76,
         "INÍCIO":  45753,
-        "FIM":  46650,
+        "FIM":  47649,
         "NOME":  "IVES YOKOTA",
         "TELEFONE":  "9 9284-2348",
         "PLACA VEÍCULO":  ""
@@ -122562,9 +122562,9 @@
     {
         "NÚMERO":  54313,
         "GRUPO":  1,
-        "SALDO":  21,
+        "SALDO":  82,
         "INÍCIO":  46109,
-        "FIM":  50203,
+        "FIM":  47106,
         "NOME":  "HOMERO BATISTA KZAM/ HELLEN CRISTINA",
         "TELEFONE":  "61981124200",
         "PLACA VEÍCULO":  ""
@@ -122652,9 +122652,9 @@
     {
         "NÚMERO":  54322,
         "GRUPO":  1,
-        "SALDO":  44,
+        "SALDO":  34,
         "INÍCIO":  45491,
-        "FIM":  47387,
+        "FIM":  48386,
         "NOME":  "Priscila dos Santos Fonseca (R$ 50,00)",
         "TELEFONE":  "61 9 9654-1777",
         "PLACA VEÍCULO":  "PAJ 1659"
@@ -123002,7 +123002,7 @@
     {
         "NÚMERO":  54359,
         "GRUPO":  1,
-        "SALDO":  64,
+        "SALDO":  30,
         "INÍCIO":  46127,
         "FIM":  50221,
         "NOME":  "LUCIA HELENA MONTEIRO SOUZA",
@@ -125142,7 +125142,7 @@
     {
         "NÚMERO":  54582,
         "GRUPO":  1,
-        "SALDO":  29,
+        "SALDO":  16,
         "INÍCIO":  45633,
         "FIM":  49727,
         "NOME":  "RAFAEL SILVA CAIXETA",
@@ -126632,9 +126632,9 @@
     {
         "NÚMERO":  54731,
         "GRUPO":  1,
-        "SALDO":  19,
+        "SALDO":  56,
         "INÍCIO":  45884,
-        "FIM":  46581,
+        "FIM":  47580,
         "NOME":  "Valeria Cristina Gonçalves (R$ 50,00)",
         "TELEFONE":  "61 3272-6035",
         "PLACA VEÍCULO":  "PAQ 2366"
@@ -126672,7 +126672,7 @@
     {
         "NÚMERO":  54735,
         "GRUPO":  1,
-        "SALDO":  45,
+        "SALDO":  32,
         "INÍCIO":  46031,
         "FIM":  50125,
         "NOME":  "ALEXANDRE CARDOSO",
@@ -127372,7 +127372,7 @@
     {
         "NÚMERO":  54807,
         "GRUPO":  1,
-        "SALDO":  72,
+        "SALDO":  68,
         "INÍCIO":  45882,
         "FIM":  49976,
         "NOME":  "Stelson Santos  Ponce de  Azevedo",
@@ -129092,7 +129092,7 @@
     {
         "NÚMERO":  54982,
         "GRUPO":  1,
-        "SALDO":  124,
+        "SALDO":  94,
         "INÍCIO":  44473,
         "FIM":  48567,
         "NOME":  "HENRIQUE SIMAO DE SENA",
@@ -129832,7 +129832,7 @@
     {
         "NÚMERO":  55059,
         "GRUPO":  1,
-        "SALDO":  20,
+        "SALDO":  82,
         "INÍCIO":  42319,
         "FIM":  46413,
         "NOME":  "",
@@ -130372,7 +130372,7 @@
     {
         "NÚMERO":  55116,
         "GRUPO":  1,
-        "SALDO":  102,
+        "SALDO":  89,
         "INÍCIO":  45009,
         "FIM":  49103,
         "NOME":  "Francisco da Nóbrega",
@@ -130392,12 +130392,12 @@
     {
         "NÚMERO":  55118,
         "GRUPO":  1,
-        "SALDO":  2,
-        "INÍCIO":  40675,
-        "FIM":  44769,
-        "NOME":  "DEVOLVIDO",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  100,
+        "INÍCIO":  25569,
+        "FIM":  25934,
+        "NOME":  "SÉRGIO RIGHINI",
+        "TELEFONE":  "61981335656",
+        "PLACA VEÍCULO":  "JKE 2722"
     },
     {
         "NÚMERO":  55119,
@@ -131552,7 +131552,7 @@
     {
         "NÚMERO":  55242,
         "GRUPO":  1,
-        "SALDO":  26,
+        "SALDO":  0,
         "INÍCIO":  45780,
         "FIM":  49874,
         "NOME":  "Henrique Caricatti",
@@ -133693,8 +133693,8 @@
         "NÚMERO":  55460,
         "GRUPO":  1,
         "SALDO":  57,
-        "INÍCIO":  45123,
-        "FIM":  50216,
+        "INÍCIO":  46218,
+        "FIM":  50312,
         "NOME":  "MONIQUE BARRETO",
         "TELEFONE":  "61982030599",
         "PLACA VEÍCULO":  ""
@@ -135791,10 +135791,10 @@
     },
     {
         "NÚMERO":  55676,
-        "GRUPO":  3,
+        "GRUPO":  1,
         "SALDO":  61,
-        "INÍCIO":  46027,
-        "FIM":  46207,
+        "INÍCIO":  46225,
+        "FIM":  50319,
         "NOME":  "Iran Ferreira",
         "TELEFONE":  "9.9901-8218",
         "PLACA VEÍCULO":  ""
@@ -136742,9 +136742,9 @@
     {
         "NÚMERO":  55771,
         "GRUPO":  1,
-        "SALDO":  4,
+        "SALDO":  83,
         "INÍCIO":  45667,
-        "FIM":  47463,
+        "FIM":  48462,
         "NOME":  "SAMEA ALVES MUNIZ BUONAFINA",
         "TELEFONE":  "9 9985-9013",
         "PLACA VEÍCULO":  ""
@@ -139722,9 +139722,9 @@
     {
         "NÚMERO":  60424,
         "GRUPO":  1,
-        "SALDO":  78,
+        "SALDO":  105,
         "INÍCIO":  45895,
-        "FIM":  46892,
+        "FIM":  47891,
         "NOME":  "VINICIUS DE MOURA XAVIER",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -141282,9 +141282,9 @@
     {
         "NÚMERO":  60666,
         "GRUPO":  1,
-        "SALDO":  59,
+        "SALDO":  95,
         "INÍCIO":  45374,
-        "FIM":  47270,
+        "FIM":  48269,
         "NOME":  "Célia de Fátima M.F.E Castro",
         "TELEFONE":  "61 9 9831-9320",
         "PLACA VEÍCULO":  "JKF 5815"
@@ -144002,9 +144002,9 @@
     {
         "NÚMERO":  61048,
         "GRUPO":  1,
-        "SALDO":  3,
+        "SALDO":  39,
         "INÍCIO":  45702,
-        "FIM":  46699,
+        "FIM":  47698,
         "NOME":  "FATIMA SEABRA",
         "TELEFONE":  "61985753751",
         "PLACA VEÍCULO":  ""
@@ -152022,7 +152022,7 @@
     {
         "NÚMERO":  62132,
         "GRUPO":  1,
-        "SALDO":  35,
+        "SALDO":  9,
         "INÍCIO":  45633,
         "FIM":  46630,
         "NOME":  "JULIANA B S",
@@ -156992,9 +156992,9 @@
     {
         "NÚMERO":  62783,
         "GRUPO":  1,
-        "SALDO":  23,
-        "INÍCIO":  43857,
-        "FIM":  47951,
+        "SALDO":  123,
+        "INÍCIO":  46246,
+        "FIM":  50340,
         "NOME":  "ALEXANDRE DANCIGER",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -162802,9 +162802,9 @@
     {
         "NÚMERO":  63559,
         "GRUPO":  1,
-        "SALDO":  6,
+        "SALDO":  76,
         "INÍCIO":  45927,
-        "FIM":  50021,
+        "FIM":  46924,
         "NOME":  "GLAUCIA BARTOLAZZI CORREIA",
         "TELEFONE":  "61 3447-3963, 9 9202 5131",
         "PLACA VEÍCULO":  "PAT 9680"
@@ -163532,7 +163532,7 @@
     {
         "NÚMERO":  63638,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  24,
         "INÍCIO":  45738,
         "FIM":  49732,
         "NOME":  "Maria Rita Soares de Andrade (R$ 100,00)",
@@ -164522,9 +164522,9 @@
     {
         "NÚMERO":  63745,
         "GRUPO":  1,
-        "SALDO":  14,
+        "SALDO":  12,
         "INÍCIO":  45542,
-        "FIM":  48237,
+        "FIM":  49236,
         "NOME":  "Celio Biavati Filho",
         "TELEFONE":  "61 9 8131-8508",
         "PLACA VEÍCULO":  "OVT 6565"
@@ -164672,9 +164672,9 @@
     {
         "NÚMERO":  63762,
         "GRUPO":  1,
-        "SALDO":  16,
+        "SALDO":  103,
         "INÍCIO":  45887,
-        "FIM":  46884,
+        "FIM":  47883,
         "NOME":  "Luciana S.L Andrade (R$ 100,00)",
         "TELEFONE":  "61 9 8124-1461",
         "PLACA VEÍCULO":  "OVR 3873"
@@ -165072,7 +165072,7 @@
     {
         "NÚMERO":  63805,
         "GRUPO":  1,
-        "SALDO":  34,
+        "SALDO":  8,
         "INÍCIO":  45891,
         "FIM":  47887,
         "NOME":  "Erica Ferraz Rodrigues de Carvalho (R$ 100,00)",
@@ -165582,7 +165582,7 @@
     {
         "NÚMERO":  63861,
         "GRUPO":  1,
-        "SALDO":  102,
+        "SALDO":  89,
         "INÍCIO":  45842,
         "FIM":  47838,
         "NOME":  "Edilene Patricia Dias",
@@ -167762,7 +167762,7 @@
     {
         "NÚMERO":  64089,
         "GRUPO":  1,
-        "SALDO":  60,
+        "SALDO":  21,
         "INÍCIO":  44847,
         "FIM":  48941,
         "NOME":  "Raphael Nogueira Batista Stravss (R$ 100,00)",
@@ -167822,9 +167822,9 @@
     {
         "NÚMERO":  64095,
         "GRUPO":  1,
-        "SALDO":  53,
-        "INÍCIO":  46158,
-        "FIM":  50252,
+        "SALDO":  88,
+        "INÍCIO":  46229,
+        "FIM":  47226,
         "NOME":  "Maria Helena Motta Cardoso (R$ 100,00)",
         "TELEFONE":  "61 9 9215-9080",
         "PLACA VEÍCULO":  "PBK 0431"
@@ -167962,7 +167962,7 @@
     {
         "NÚMERO":  64109,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  67,
         "INÍCIO":  45491,
         "FIM":  47487,
         "NOME":  "Tânia Maria Carvalho Benn",
@@ -168412,7 +168412,7 @@
     {
         "NÚMERO":  64154,
         "GRUPO":  1,
-        "SALDO":  86,
+        "SALDO":  43,
         "INÍCIO":  45823,
         "FIM":  49817,
         "NOME":  "P. Lustosa de F.",
@@ -171352,7 +171352,7 @@
     {
         "NÚMERO":  64448,
         "GRUPO":  1,
-        "SALDO":  108,
+        "SALDO":  69,
         "INÍCIO":  45652,
         "FIM":  48547,
         "NOME":  "MARIO HENRIQUE ALVES",
@@ -171442,7 +171442,7 @@
     {
         "NÚMERO":  64457,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  106,
         "INÍCIO":  46130,
         "FIM":  50224,
         "NOME":  "LUCIANA",
@@ -172012,9 +172012,9 @@
     {
         "NÚMERO":  64514,
         "GRUPO":  1,
-        "SALDO":  100,
-        "INÍCIO":  25569,
-        "FIM":  25934,
+        "SALDO":  45,
+        "INÍCIO":  46166,
+        "FIM":  50260,
         "NOME":  "RENATO SOUZA",
         "TELEFONE":  "61992217007",
         "PLACA VEÍCULO":  "UZZ8B89"
@@ -172102,7 +172102,7 @@
     {
         "NÚMERO":  64523,
         "GRUPO":  1,
-        "SALDO":  104,
+        "SALDO":  91,
         "INÍCIO":  45355,
         "FIM":  48350,
         "NOME":  "MARCELO ALSI SQUARISI",
@@ -172192,7 +172192,7 @@
     {
         "NÚMERO":  64532,
         "GRUPO":  1,
-        "SALDO":  90,
+        "SALDO":  64,
         "INÍCIO":  46075,
         "FIM":  47072,
         "NOME":  "JOSEMARA BARBOSA MILAGRES",
@@ -172412,7 +172412,7 @@
     {
         "NÚMERO":  64554,
         "GRUPO":  1,
-        "SALDO":  99,
+        "SALDO":  43,
         "INÍCIO":  45827,
         "FIM":  47723,
         "NOME":  "Fábio Augusto Santana Hage",
@@ -173142,7 +173142,7 @@
     {
         "NÚMERO":  64627,
         "GRUPO":  1,
-        "SALDO":  73,
+        "SALDO":  99,
         "INÍCIO":  46206,
         "FIM":  50300,
         "NOME":  "PELO DE CÁSSIO M. L. OLIVEIRA",
@@ -173462,7 +173462,7 @@
     {
         "NÚMERO":  64659,
         "GRUPO":  1,
-        "SALDO":  46,
+        "SALDO":  20,
         "INÍCIO":  45487,
         "FIM":  47383,
         "NOME":  "ELISA CRISTINA DIAS",
@@ -173502,7 +173502,7 @@
     {
         "NÚMERO":  64663,
         "GRUPO":  1,
-        "SALDO":  51,
+        "SALDO":  25,
         "INÍCIO":  45369,
         "FIM":  49463,
         "NOME":  "Gazrar do Rim Bernardes",
@@ -174195,8 +174195,8 @@
         "SALDO":  65,
         "INÍCIO":  46060,
         "FIM":  47057,
-        "NOME":  "REGERIO DIAS",
-        "TELEFONE":  "61996261971",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
+        "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
     {
@@ -177302,7 +177302,7 @@
     {
         "NÚMERO":  65045,
         "GRUPO":  1,
-        "SALDO":  98,
+        "SALDO":  29,
         "INÍCIO":  46013,
         "FIM":  50107,
         "NOME":  "Paulo André de Carvalho Galvão",
@@ -177512,9 +177512,9 @@
     {
         "NÚMERO":  65066,
         "GRUPO":  1,
-        "SALDO":  44,
+        "SALDO":  97,
         "INÍCIO":  45638,
-        "FIM":  48633,
+        "FIM":  49632,
         "NOME":  "Fernanda Adjuto",
         "TELEFONE":  "61 9 8499-2511",
         "PLACA VEÍCULO":  ""
@@ -177802,7 +177802,7 @@
     {
         "NÚMERO":  65095,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  41,
         "INÍCIO":  46171,
         "FIM":  50265,
         "NOME":  "Edney de Resende Moura Filho",
@@ -177852,7 +177852,7 @@
     {
         "NÚMERO":  65100,
         "GRUPO":  1,
-        "SALDO":  79,
+        "SALDO":  66,
         "INÍCIO":  45512,
         "FIM":  49406,
         "NOME":  "Vanessa Pimentel Simeão",
@@ -179072,7 +179072,7 @@
     {
         "NÚMERO":  65223,
         "GRUPO":  1,
-        "SALDO":  84,
+        "SALDO":  71,
         "INÍCIO":  45841,
         "FIM":  49835,
         "NOME":  "PATRICIA MARIA DA SILVA CARVALHO",
@@ -179882,7 +179882,7 @@
     {
         "NÚMERO":  65305,
         "GRUPO":  1,
-        "SALDO":  108,
+        "SALDO":  74,
         "INÍCIO":  45843,
         "FIM":  48838,
         "NOME":  "CARLOS CIDADE",
@@ -180202,9 +180202,9 @@
     {
         "NÚMERO":  65337,
         "GRUPO":  1,
-        "SALDO":  24,
+        "SALDO":  28,
         "INÍCIO":  41996,
-        "FIM":  46090,
+        "FIM":  47089,
         "NOME":  "",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -180442,7 +180442,7 @@
     {
         "NÚMERO":  65361,
         "GRUPO":  1,
-        "SALDO":  77,
+        "SALDO":  47,
         "INÍCIO":  45253,
         "FIM":  49347,
         "NOME":  "SUSANA REGINA S RANGEL",
@@ -180522,7 +180522,7 @@
     {
         "NÚMERO":  65369,
         "GRUPO":  1,
-        "SALDO":  51,
+        "SALDO":  25,
         "INÍCIO":  45801,
         "FIM":  49895,
         "NOME":  "Eulália Machado de Carvalho",
@@ -180812,7 +180812,7 @@
     {
         "NÚMERO":  65398,
         "GRUPO":  1,
-        "SALDO":  67,
+        "SALDO":  37,
         "INÍCIO":  45732,
         "FIM":  49626,
         "NOME":  "Claudia de Francesco de Angelo Caldas",
@@ -181142,9 +181142,9 @@
     {
         "NÚMERO":  65431,
         "GRUPO":  1,
-        "SALDO":  14,
+        "SALDO":  26,
         "INÍCIO":  44362,
-        "FIM":  47357,
+        "FIM":  48356,
         "NOME":  "AMANDA LUIZA A. CARNEIRO",
         "TELEFONE":  "61 9 8182-5909",
         "PLACA VEÍCULO":  "JJA 6620"
@@ -181532,7 +181532,7 @@
     {
         "NÚMERO":  65470,
         "GRUPO":  1,
-        "SALDO":  113,
+        "SALDO":  79,
         "INÍCIO":  45582,
         "FIM":  48577,
         "NOME":  "Aldenira Maria Piedade de Faria",
@@ -181662,7 +181662,7 @@
     {
         "NÚMERO":  65483,
         "GRUPO":  1,
-        "SALDO":  9,
+        "SALDO":  33,
         "INÍCIO":  45847,
         "FIM":  47643,
         "NOME":  "Silvana Soares",
@@ -182612,7 +182612,7 @@
     {
         "NÚMERO":  65578,
         "GRUPO":  1,
-        "SALDO":  46,
+        "SALDO":  33,
         "INÍCIO":  45443,
         "FIM":  47439,
         "NOME":  "Eliane Geter",
@@ -184142,9 +184142,9 @@
     {
         "NÚMERO":  65731,
         "GRUPO":  1,
-        "SALDO":  22,
+        "SALDO":  122,
         "INÍCIO":  45339,
-        "FIM":  46236,
+        "FIM":  47235,
         "NOME":  "Arnoldo Camanho de Assis",
         "TELEFONE":  "61 9 9909-3816",
         "PLACA VEÍCULO":  "JIT 1340"
@@ -184492,9 +184492,9 @@
     {
         "NÚMERO":  65766,
         "GRUPO":  1,
-        "SALDO":  16,
+        "SALDO":  86,
         "INÍCIO":  45065,
-        "FIM":  47960,
+        "FIM":  48959,
         "NOME":  "Morgana Mota Pereira",
         "TELEFONE":  "61 9 8175-4002",
         "PLACA VEÍCULO":  "JJI 6576"
@@ -185012,9 +185012,9 @@
     {
         "NÚMERO":  65818,
         "GRUPO":  1,
-        "SALDO":  38,
+        "SALDO":  100,
         "INÍCIO":  46173,
-        "FIM":  50267,
+        "FIM":  47170,
         "NOME":  "JUSSARA FALCAO",
         "TELEFONE":  "98116-2477",
         "PLACA VEÍCULO":  ""
@@ -185072,9 +185072,9 @@
     {
         "NÚMERO":  65824,
         "GRUPO":  1,
-        "SALDO":  48,
-        "INÍCIO":  45470,
-        "FIM":  49264,
+        "SALDO":  96,
+        "INÍCIO":  46228,
+        "FIM":  50322,
         "NOME":  "ELAINE CRISTINA DE FREITAS",
         "TELEFONE":  "61981115035",
         "PLACA VEÍCULO":  ""
@@ -185562,9 +185562,9 @@
     {
         "NÚMERO":  65873,
         "GRUPO":  1,
-        "SALDO":  16,
+        "SALDO":  90,
         "INÍCIO":  45082,
-        "FIM":  47078,
+        "FIM":  48077,
         "NOME":  "Talita Gumz Barrenechea",
         "TELEFONE":  "61 9 8129-6711",
         "PLACA VEÍCULO":  ""
@@ -185612,7 +185612,7 @@
     {
         "NÚMERO":  65878,
         "GRUPO":  1,
-        "SALDO":  61,
+        "SALDO":  35,
         "INÍCIO":  46069,
         "FIM":  50163,
         "NOME":  "PAULO SIQUEIRA",
@@ -186502,7 +186502,7 @@
     {
         "NÚMERO":  65968,
         "GRUPO":  1,
-        "SALDO":  48,
+        "SALDO":  22,
         "INÍCIO":  45605,
         "FIM":  48600,
         "NOME":  "Carlos Ricardo Caichiolo",
@@ -186872,7 +186872,7 @@
     {
         "NÚMERO":  66005,
         "GRUPO":  1,
-        "SALDO":  48,
+        "SALDO":  18,
         "INÍCIO":  45692,
         "FIM":  49786,
         "NOME":  "PATRICIA BARBOSA ALMEIDA",
@@ -186922,7 +186922,7 @@
     {
         "NÚMERO":  66010,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  29,
         "INÍCIO":  44925,
         "FIM":  49019,
         "NOME":  "Daniel Petriz de Assis",
@@ -186952,7 +186952,7 @@
     {
         "NÚMERO":  66013,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  80,
         "INÍCIO":  46063,
         "FIM":  50157,
         "NOME":  "Cristina dos Reis E. Rasia",
@@ -186992,7 +186992,7 @@
     {
         "NÚMERO":  66017,
         "GRUPO":  1,
-        "SALDO":  45,
+        "SALDO":  19,
         "INÍCIO":  45589,
         "FIM":  49583,
         "NOME":  "Sandra Maria Vaz Dias",
@@ -187142,7 +187142,7 @@
     {
         "NÚMERO":  66032,
         "GRUPO":  1,
-        "SALDO":  102,
+        "SALDO":  94,
         "INÍCIO":  44656,
         "FIM":  48750,
         "NOME":  "RENATA L. R. P. ARAUJO",
@@ -187202,7 +187202,7 @@
     {
         "NÚMERO":  66038,
         "GRUPO":  1,
-        "SALDO":  47,
+        "SALDO":  34,
         "INÍCIO":  45903,
         "FIM":  49997,
         "NOME":  "DERCIO GUEDES DE SOUZA",
@@ -187692,7 +187692,7 @@
     {
         "NÚMERO":  66087,
         "GRUPO":  1,
-        "SALDO":  82,
+        "SALDO":  52,
         "INÍCIO":  44522,
         "FIM":  48516,
         "NOME":  "LIANA W. BETTIOL",
@@ -187892,9 +187892,9 @@
     {
         "NÚMERO":  66107,
         "GRUPO":  1,
-        "SALDO":  55,
+        "SALDO":  52,
         "INÍCIO":  45814,
-        "FIM":  47710,
+        "FIM":  48709,
         "NOME":  "Denise Costa",
         "TELEFONE":  "61 9213-5748",
         "PLACA VEÍCULO":  "PBZ 3400"
@@ -188472,9 +188472,9 @@
     {
         "NÚMERO":  66165,
         "GRUPO":  1,
-        "SALDO":  29,
+        "SALDO":  49,
         "INÍCIO":  45471,
-        "FIM":  49465,
+        "FIM":  46368,
         "NOME":  "Junia Laender Peréz",
         "TELEFONE":  "32733122, 61 9 9119-7913",
         "PLACA VEÍCULO":  "JHA 9342"
@@ -188532,7 +188532,7 @@
     {
         "NÚMERO":  66171,
         "GRUPO":  1,
-        "SALDO":  84,
+        "SALDO":  37,
         "INÍCIO":  45941,
         "FIM":  47837,
         "NOME":  "PRISCILA SOUZA SARMENTO ALVES",
@@ -188572,9 +188572,9 @@
     {
         "NÚMERO":  66175,
         "GRUPO":  1,
-        "SALDO":  17,
+        "SALDO":  66,
         "INÍCIO":  46127,
-        "FIM":  49122,
+        "FIM":  47024,
         "NOME":  "JOSE ANTONIO MENDES FERNANDES",
         "TELEFONE":  "61995552323",
         "PLACA VEÍCULO":  ""
@@ -188642,7 +188642,7 @@
     {
         "NÚMERO":  66182,
         "GRUPO":  1,
-        "SALDO":  113,
+        "SALDO":  87,
         "INÍCIO":  46052,
         "FIM":  50146,
         "NOME":  "Maria Helena de Paula Pinto",
@@ -188762,7 +188762,7 @@
     {
         "NÚMERO":  66194,
         "GRUPO":  1,
-        "SALDO":  147,
+        "SALDO":  113,
         "INÍCIO":  44467,
         "FIM":  47362,
         "NOME":  "HELIO  F. HERINGER",
@@ -189112,9 +189112,9 @@
     {
         "NÚMERO":  66229,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  97,
         "INÍCIO":  46180,
-        "FIM":  50274,
+        "FIM":  47177,
         "NOME":  "EDSON CHAVES DA SILVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -189272,9 +189272,9 @@
     {
         "NÚMERO":  66245,
         "GRUPO":  1,
-        "SALDO":  42,
+        "SALDO":  73,
         "INÍCIO":  45932,
-        "FIM":  48927,
+        "FIM":  49926,
         "NOME":  "Maria Eulalia Franco",
         "TELEFONE":  "61 3053-7636, 9 9994-1136",
         "PLACA VEÍCULO":  "PAY 2906"
@@ -189332,7 +189332,7 @@
     {
         "NÚMERO":  66251,
         "GRUPO":  1,
-        "SALDO":  47,
+        "SALDO":  34,
         "INÍCIO":  45151,
         "FIM":  49245,
         "NOME":  "SEIRE PAREJA",
@@ -189372,9 +189372,9 @@
     {
         "NÚMERO":  66255,
         "GRUPO":  1,
-        "SALDO":  87,
+        "SALDO":  101,
         "INÍCIO":  46097,
-        "FIM":  49092,
+        "FIM":  50091,
         "NOME":  "Elisson Fernandes de Castro",
         "TELEFONE":  "9 9975-2172",
         "PLACA VEÍCULO":  "PAN 2098"
@@ -189842,7 +189842,7 @@
     {
         "NÚMERO":  66302,
         "GRUPO":  1,
-        "SALDO":  58,
+        "SALDO":  20,
         "INÍCIO":  45510,
         "FIM":  49604,
         "NOME":  "LEANDRO AUGUSTO",
@@ -189872,7 +189872,7 @@
     {
         "NÚMERO":  66305,
         "GRUPO":  1,
-        "SALDO":  178,
+        "SALDO":  152,
         "INÍCIO":  45796,
         "FIM":  49790,
         "NOME":  "Maria de Fátima Bessa Valim",
@@ -189882,7 +189882,7 @@
     {
         "NÚMERO":  66306,
         "GRUPO":  1,
-        "SALDO":  94,
+        "SALDO":  51,
         "INÍCIO":  45739,
         "FIM":  48634,
         "NOME":  "FABIANO FERNANDES",
@@ -190112,7 +190112,7 @@
     {
         "NÚMERO":  66329,
         "GRUPO":  1,
-        "SALDO":  97,
+        "SALDO":  84,
         "INÍCIO":  46042,
         "FIM":  48038,
         "NOME":  "Dulce Andrigueto",
@@ -190152,9 +190152,9 @@
     {
         "NÚMERO":  66333,
         "GRUPO":  1,
-        "SALDO":  19,
+        "SALDO":  93,
         "INÍCIO":  45826,
-        "FIM":  46823,
+        "FIM":  47822,
         "NOME":  "SILVIA SALEMO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -190252,7 +190252,7 @@
     {
         "NÚMERO":  66343,
         "GRUPO":  1,
-        "SALDO":  68,
+        "SALDO":  30,
         "INÍCIO":  45344,
         "FIM":  46241,
         "NOME":  "MARCELLO CAPONE",
@@ -190392,7 +190392,7 @@
     {
         "NÚMERO":  66357,
         "GRUPO":  1,
-        "SALDO":  88,
+        "SALDO":  54,
         "INÍCIO":  45952,
         "FIM":  46949,
         "NOME":  "RAFAEL FERREIRA ROCHA MONTEIRO",
@@ -190562,7 +190562,7 @@
     {
         "NÚMERO":  66374,
         "GRUPO":  1,
-        "SALDO":  80,
+        "SALDO":  67,
         "INÍCIO":  44900,
         "FIM":  48994,
         "NOME":  "Jussara Dutra Izac",
@@ -190932,7 +190932,7 @@
     {
         "NÚMERO":  66411,
         "GRUPO":  1,
-        "SALDO":  53,
+        "SALDO":  19,
         "INÍCIO":  46182,
         "FIM":  50276,
         "NOME":  "Rafaela Bittencourt Mattos Guimarães",
@@ -191912,7 +191912,7 @@
     {
         "NÚMERO":  66510,
         "GRUPO":  1,
-        "SALDO":  197,
+        "SALDO":  115,
         "INÍCIO":  45528,
         "FIM":  46425,
         "NOME":  "Luiz Antonio de S. Cordeiro",
@@ -192022,7 +192022,7 @@
     {
         "NÚMERO":  66521,
         "GRUPO":  1,
-        "SALDO":  74,
+        "SALDO":  14,
         "INÍCIO":  45351,
         "FIM":  47247,
         "NOME":  "ANDREIA M.",
@@ -192182,7 +192182,7 @@
     {
         "NÚMERO":  66537,
         "GRUPO":  1,
-        "SALDO":  89,
+        "SALDO":  76,
         "INÍCIO":  46149,
         "FIM":  50243,
         "NOME":  "Irene Moreira Taitson",
@@ -192342,9 +192342,9 @@
     {
         "NÚMERO":  66553,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  101,
         "INÍCIO":  46165,
-        "FIM":  47162,
+        "FIM":  48161,
         "NOME":  "ANDRE LUIS SCHULZ",
         "TELEFONE":  "9 8115 3345",
         "PLACA VEÍCULO":  "PAR 0237"
@@ -192422,7 +192422,7 @@
     {
         "NÚMERO":  66561,
         "GRUPO":  1,
-        "SALDO":  21,
+        "SALDO":  91,
         "INÍCIO":  45489,
         "FIM":  49583,
         "NOME":  "Ana Márcia de Oliveira Fonseca",
@@ -192902,9 +192902,9 @@
     {
         "NÚMERO":  66609,
         "GRUPO":  1,
-        "SALDO":  2,
+        "SALDO":  76,
         "INÍCIO":  46029,
-        "FIM":  47026,
+        "FIM":  48025,
         "NOME":  "CAMILA CARDOSO M.",
         "TELEFONE":  "9 8193-0112",
         "PLACA VEÍCULO":  "PAW 8F04"
@@ -193292,9 +193292,9 @@
     {
         "NÚMERO":  66648,
         "GRUPO":  1,
-        "SALDO":  50,
+        "SALDO":  94,
         "INÍCIO":  45689,
-        "FIM":  47585,
+        "FIM":  48584,
         "NOME":  "Andrea de Almeida de Paim de Andrade",
         "TELEFONE":  "61 9 9985-2699",
         "PLACA VEÍCULO":  "POB 6512"
@@ -193792,9 +193792,9 @@
     {
         "NÚMERO":  66698,
         "GRUPO":  1,
-        "SALDO":  15,
+        "SALDO":  55,
         "INÍCIO":  45720,
-        "FIM":  49714,
+        "FIM":  46617,
         "NOME":  "FLAVIA BEZERRA",
         "TELEFONE":  "9 9235-9359",
         "PLACA VEÍCULO":  "PAM 9873"
@@ -194222,7 +194222,7 @@
     {
         "NÚMERO":  66741,
         "GRUPO":  1,
-        "SALDO":  35,
+        "SALDO":  22,
         "INÍCIO":  45570,
         "FIM":  46467,
         "NOME":  "Juliana Silva Pereira Batista",
@@ -194692,9 +194692,9 @@
     {
         "NÚMERO":  66788,
         "GRUPO":  1,
-        "SALDO":  4,
+        "SALDO":  65,
         "INÍCIO":  44919,
-        "FIM":  46915,
+        "FIM":  47914,
         "NOME":  "Valdemar de Almeida Rodrigues",
         "TELEFONE":  "61 9 9215-4868",
         "PLACA VEÍCULO":  "JIY 9006, PAZ 3963"
@@ -195212,7 +195212,7 @@
     {
         "NÚMERO":  66840,
         "GRUPO":  1,
-        "SALDO":  98,
+        "SALDO":  33,
         "INÍCIO":  45729,
         "FIM":  48724,
         "NOME":  "ICIANA TACAYAICY",
@@ -195642,7 +195642,7 @@
     {
         "NÚMERO":  66883,
         "GRUPO":  1,
-        "SALDO":  89,
+        "SALDO":  63,
         "INÍCIO":  45814,
         "FIM":  47710,
         "NOME":  "DEBORA PERILLD FERRITE",
@@ -195762,9 +195762,9 @@
     {
         "NÚMERO":  66895,
         "GRUPO":  1,
-        "SALDO":  74,
+        "SALDO":  55,
         "INÍCIO":  45885,
-        "FIM":  46782,
+        "FIM":  47781,
         "NOME":  "Roberto Jr",
         "TELEFONE":  "9 92695404",
         "PLACA VEÍCULO":  "REF 9F44"
@@ -197792,9 +197792,9 @@
     {
         "NÚMERO":  67098,
         "GRUPO":  1,
-        "SALDO":  38,
+        "SALDO":  112,
         "INÍCIO":  45850,
-        "FIM":  47746,
+        "FIM":  48745,
         "NOME":  "Maria Leticia C.A Reis",
         "TELEFONE":  "61 9 9985-8462",
         "PLACA VEÍCULO":  "PBN 1553"
@@ -197842,7 +197842,7 @@
     {
         "NÚMERO":  67103,
         "GRUPO":  1,
-        "SALDO":  100,
+        "SALDO":  87,
         "INÍCIO":  45150,
         "FIM":  49144,
         "NOME":  "LILIAN BARBOSA LIMA ABOUDIB",
@@ -198022,7 +198022,7 @@
     {
         "NÚMERO":  67121,
         "GRUPO":  1,
-        "SALDO":  72,
+        "SALDO":  59,
         "INÍCIO":  45156,
         "FIM":  49150,
         "NOME":  "EDUARDO FELIPE DAHER",
@@ -198182,7 +198182,7 @@
     {
         "NÚMERO":  67137,
         "GRUPO":  1,
-        "SALDO":  50,
+        "SALDO":  20,
         "INÍCIO":  46145,
         "FIM":  50239,
         "NOME":  "Livia Gismondi (R$ 100,00)",
@@ -198212,9 +198212,9 @@
     {
         "NÚMERO":  67140,
         "GRUPO":  1,
-        "SALDO":  36,
-        "INÍCIO":  45203,
-        "FIM":  48897,
+        "SALDO":  80,
+        "INÍCIO":  46229,
+        "FIM":  50323,
         "NOME":  "DARSON DE LA TORRE",
         "TELEFONE":  "61999960499",
         "PLACA VEÍCULO":  ""
@@ -198882,9 +198882,9 @@
     {
         "NÚMERO":  67207,
         "GRUPO":  1,
-        "SALDO":  11,
+        "SALDO":  9,
         "INÍCIO":  45823,
-        "FIM":  49617,
+        "FIM":  46520,
         "NOME":  "Alex C.Alves(R$ 100,00)",
         "TELEFONE":  "61 9 92941-8787",
         "PLACA VEÍCULO":  "JIE 1942"
@@ -199252,7 +199252,7 @@
     {
         "NÚMERO":  67244,
         "GRUPO":  1,
-        "SALDO":  41,
+        "SALDO":  15,
         "INÍCIO":  44593,
         "FIM":  48587,
         "NOME":  "Iraneth Weiler",
@@ -199292,9 +199292,9 @@
     {
         "NÚMERO":  67248,
         "GRUPO":  1,
-        "SALDO":  15,
+        "SALDO":  35,
         "INÍCIO":  44960,
-        "FIM":  49054,
+        "FIM":  50053,
         "NOME":  "REBECA",
         "TELEFONE":  "9 8405-8858",
         "PLACA VEÍCULO":  ""
@@ -199312,9 +199312,9 @@
     {
         "NÚMERO":  67250,
         "GRUPO":  1,
-        "SALDO":  18,
+        "SALDO":  92,
         "INÍCIO":  45464,
-        "FIM":  49358,
+        "FIM":  46261,
         "NOME":  "Claudia Regina Fiuza de Alencastro",
         "TELEFONE":  "61999711234",
         "PLACA VEÍCULO":  "PGI 5555"
@@ -199352,9 +199352,9 @@
     {
         "NÚMERO":  67254,
         "GRUPO":  1,
-        "SALDO":  86,
+        "SALDO":  121,
         "INÍCIO":  45652,
-        "FIM":  47648,
+        "FIM":  48647,
         "NOME":  "Rosangela Bittar",
         "TELEFONE":  "61 9 8151-7314",
         "PLACA VEÍCULO":  "PAD 0971"
@@ -199502,7 +199502,7 @@
     {
         "NÚMERO":  67269,
         "GRUPO":  1,
-        "SALDO":  94,
+        "SALDO":  42,
         "INÍCIO":  46051,
         "FIM":  49046,
         "NOME":  "Márcio Priscilla Monteiro Porfírio",
@@ -199562,7 +199562,7 @@
     {
         "NÚMERO":  67275,
         "GRUPO":  1,
-        "SALDO":  74,
+        "SALDO":  48,
         "INÍCIO":  45438,
         "FIM":  48233,
         "NOME":  "JADER DE P. ALVES",
@@ -199622,9 +199622,9 @@
     {
         "NÚMERO":  67281,
         "GRUPO":  1,
-        "SALDO":  92,
+        "SALDO":  97,
         "INÍCIO":  46008,
-        "FIM":  47904,
+        "FIM":  48903,
         "NOME":  "Carlos Eduardo Freire",
         "TELEFONE":  "61 3468-2222, 61999822575",
         "PLACA VEÍCULO":  "OZW 4500"
@@ -199712,7 +199712,7 @@
     {
         "NÚMERO":  67290,
         "GRUPO":  1,
-        "SALDO":  145,
+        "SALDO":  119,
         "INÍCIO":  45827,
         "FIM":  47823,
         "NOME":  "MICHELE",
@@ -200222,7 +200222,7 @@
     {
         "NÚMERO":  67341,
         "GRUPO":  1,
-        "SALDO":  33,
+        "SALDO":  20,
         "INÍCIO":  44794,
         "FIM":  46790,
         "NOME":  "Everton Vieira Vargas",
@@ -200722,7 +200722,7 @@
     {
         "NÚMERO":  67391,
         "GRUPO":  1,
-        "SALDO":  1,
+        "SALDO":  85,
         "INÍCIO":  45728,
         "FIM":  48423,
         "NOME":  "YURA FERNANDES",
@@ -200802,9 +200802,9 @@
     {
         "NÚMERO":  67399,
         "GRUPO":  1,
-        "SALDO":  70,
+        "SALDO":  79,
         "INÍCIO":  45711,
-        "FIM":  49605,
+        "FIM":  46508,
         "NOME":  "Ian Lawrence Webester",
         "TELEFONE":  "61 9 8173-9920",
         "PLACA VEÍCULO":  "PYT 9273"
@@ -200832,7 +200832,7 @@
     {
         "NÚMERO":  67402,
         "GRUPO":  1,
-        "SALDO":  79,
+        "SALDO":  27,
         "INÍCIO":  45957,
         "FIM":  46954,
         "NOME":  "Liliana Soares de Sousa Milhomens Campelo",
@@ -200852,7 +200852,7 @@
     {
         "NÚMERO":  67404,
         "GRUPO":  1,
-        "SALDO":  52,
+        "SALDO":  39,
         "INÍCIO":  45865,
         "FIM":  49959,
         "NOME":  "Yong Jin Choi",
@@ -200982,7 +200982,7 @@
     {
         "NÚMERO":  67417,
         "GRUPO":  1,
-        "SALDO":  36,
+        "SALDO":  2,
         "INÍCIO":  44423,
         "FIM":  48417,
         "NOME":  "SILVIA FERNANDA SANTOS",
@@ -201022,9 +201022,9 @@
     {
         "NÚMERO":  67421,
         "GRUPO":  1,
-        "SALDO":  24,
+        "SALDO":  61,
         "INÍCIO":  43304,
-        "FIM":  46299,
+        "FIM":  47298,
         "NOME":  "Antonio Paulo Vogel de Medeiros",
         "TELEFONE":  "61992023365",
         "PLACA VEÍCULO":  "PBG 2266"
@@ -201032,7 +201032,7 @@
     {
         "NÚMERO":  67422,
         "GRUPO":  1,
-        "SALDO":  144,
+        "SALDO":  118,
         "INÍCIO":  45436,
         "FIM":  46333,
         "NOME":  "Valéria S. Sette Briiggemann",
@@ -201072,9 +201072,9 @@
     {
         "NÚMERO":  67426,
         "GRUPO":  1,
-        "SALDO":  34,
+        "SALDO":  32,
         "INÍCIO":  45739,
-        "FIM":  49633,
+        "FIM":  46536,
         "NOME":  "Laura Alvares da Silva Campos",
         "TELEFONE":  "61 996029931",
         "PLACA VEÍCULO":  "PAD 4755"
@@ -201212,7 +201212,7 @@
     {
         "NÚMERO":  67440,
         "GRUPO":  1,
-        "SALDO":  125,
+        "SALDO":  43,
         "INÍCIO":  46019,
         "FIM":  50113,
         "NOME":  "Priscilla Ribas Krall",
@@ -201222,7 +201222,7 @@
     {
         "NÚMERO":  67441,
         "GRUPO":  1,
-        "SALDO":  170,
+        "SALDO":  185,
         "INÍCIO":  45824,
         "FIM":  48619,
         "NOME":  "Pedro Eugênio Azevedo Lima",
@@ -201582,7 +201582,7 @@
     {
         "NÚMERO":  67477,
         "GRUPO":  1,
-        "SALDO":  62,
+        "SALDO":  23,
         "INÍCIO":  46215,
         "FIM":  50309,
         "NOME":  "Maria Gabriela N.O (R$100,00)",
@@ -201622,7 +201622,7 @@
     {
         "NÚMERO":  67481,
         "GRUPO":  1,
-        "SALDO":  43,
+        "SALDO":  9,
         "INÍCIO":  46110,
         "FIM":  50204,
         "NOME":  "Marcio Almeida (R$ 100,00)",
@@ -201682,9 +201682,9 @@
     {
         "NÚMERO":  67487,
         "GRUPO":  1,
-        "SALDO":  83,
-        "INÍCIO":  45643,
-        "FIM":  49737,
+        "SALDO":  57,
+        "INÍCIO":  46232,
+        "FIM":  50326,
         "NOME":  "Leticia Gentil",
         "TELEFONE":  "61981999446",
         "PLACA VEÍCULO":  "JIY 5311"
@@ -201752,7 +201752,7 @@
     {
         "NÚMERO":  67494,
         "GRUPO":  1,
-        "SALDO":  49.01,
+        "SALDO":  23.01,
         "INÍCIO":  44613,
         "FIM":  48707,
         "NOME":  "Elzuila Maria Bastos",
@@ -202162,7 +202162,7 @@
     {
         "NÚMERO":  67536,
         "GRUPO":  1,
-        "SALDO":  102,
+        "SALDO":  89,
         "INÍCIO":  46093,
         "FIM":  47090,
         "NOME":  "MARCIA ABRAHAS MOURA",
@@ -202262,7 +202262,7 @@
     {
         "NÚMERO":  67546,
         "GRUPO":  1,
-        "SALDO":  85,
+        "SALDO":  33,
         "INÍCIO":  45640,
         "FIM":  49434,
         "NOME":  "EDSON MACHADO",
@@ -202362,9 +202362,9 @@
     {
         "NÚMERO":  67557,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  65,
         "INÍCIO":  45584,
-        "FIM":  49378,
+        "FIM":  46281,
         "NOME":  "Flavia Saraiva Franco",
         "TELEFONE":  "61 9 8165-7309, 9 8165-7309",
         "PLACA VEÍCULO":  "PBE 3500"
@@ -202472,7 +202472,7 @@
     {
         "NÚMERO":  67568,
         "GRUPO":  1,
-        "SALDO":  55,
+        "SALDO":  17,
         "INÍCIO":  45206,
         "FIM":  49100,
         "NOME":  "paulo",
@@ -202642,9 +202642,9 @@
     {
         "NÚMERO":  67585,
         "GRUPO":  1,
-        "SALDO":  201,
+        "SALDO":  273,
         "INÍCIO":  45653,
-        "FIM":  49647,
+        "FIM":  47549,
         "NOME":  "Ricardo T.",
         "TELEFONE":  "61 9 9901-7141",
         "PLACA VEÍCULO":  "PAO 7306"
@@ -202802,7 +202802,7 @@
     {
         "NÚMERO":  67601,
         "GRUPO":  1,
-        "SALDO":  105,
+        "SALDO":  79,
         "INÍCIO":  46034,
         "FIM":  47031,
         "NOME":  "Monica Azevedo Lannes Ribeiro",
@@ -202872,7 +202872,7 @@
     {
         "NÚMERO":  67608,
         "GRUPO":  1,
-        "SALDO":  61,
+        "SALDO":  48,
         "INÍCIO":  43554,
         "FIM":  47648,
         "NOME":  "Zilene",
@@ -202962,7 +202962,7 @@
     {
         "NÚMERO":  67617,
         "GRUPO":  1,
-        "SALDO":  24,
+        "SALDO":  11,
         "INÍCIO":  44541,
         "FIM":  48435,
         "NOME":  "Maria Luiza Torres Caldas",
@@ -202992,9 +202992,9 @@
     {
         "NÚMERO":  67620,
         "GRUPO":  1,
-        "SALDO":  20,
+        "SALDO":  77,
         "INÍCIO":  45862,
-        "FIM":  49956,
+        "FIM":  46859,
         "NOME":  "Maria Lourdes Marques Zilli",
         "TELEFONE":  "61 9 9982-5857",
         "PLACA VEÍCULO":  "JKI 5288"
@@ -203052,7 +203052,7 @@
     {
         "NÚMERO":  67626,
         "GRUPO":  1,
-        "SALDO":  55,
+        "SALDO":  25,
         "INÍCIO":  46141,
         "FIM":  50235,
         "NOME":  "Adriano Dantas",
@@ -203382,7 +203382,7 @@
     {
         "NÚMERO":  67660,
         "GRUPO":  1,
-        "SALDO":  63,
+        "SALDO":  138,
         "INÍCIO":  46102,
         "FIM":  50196,
         "NOME":  "DEVOLVIDO",
@@ -203792,7 +203792,7 @@
     {
         "NÚMERO":  67701,
         "GRUPO":  1,
-        "SALDO":  96,
+        "SALDO":  27,
         "INÍCIO":  45716,
         "FIM":  49810,
         "NOME":  "Marcos Chagas",
@@ -203822,7 +203822,7 @@
     {
         "NÚMERO":  67705,
         "GRUPO":  1,
-        "SALDO":  96,
+        "SALDO":  70,
         "INÍCIO":  45563,
         "FIM":  49557,
         "NOME":  "ANA MARIA C CAVALCANTI",
@@ -204012,9 +204012,9 @@
     {
         "NÚMERO":  67725,
         "GRUPO":  1,
-        "SALDO":  37,
+        "SALDO":  45,
         "INÍCIO":  45911,
-        "FIM":  48806,
+        "FIM":  46708,
         "NOME":  "Maria Helena Stein",
         "TELEFONE":  "61 9 8112-2007",
         "PLACA VEÍCULO":  "PAK 1670"
@@ -204032,7 +204032,7 @@
     {
         "NÚMERO":  67727,
         "GRUPO":  1,
-        "SALDO":  18,
+        "SALDO":  5,
         "INÍCIO":  46012,
         "FIM":  50106,
         "NOME":  "POLIANA GUSMÃO BOMFIM NAVES",
@@ -204062,7 +204062,7 @@
     {
         "NÚMERO":  67730,
         "GRUPO":  1,
-        "SALDO":  116,
+        "SALDO":  77,
         "INÍCIO":  46157,
         "FIM":  50251,
         "NOME":  "Ailda Oliveira C.",
@@ -204082,7 +204082,7 @@
     {
         "NÚMERO":  67732,
         "GRUPO":  1,
-        "SALDO":  83,
+        "SALDO":  23,
         "INÍCIO":  45920,
         "FIM":  47916,
         "NOME":  "Mario Alberto Osller Malagutti",
@@ -204182,7 +204182,7 @@
     {
         "NÚMERO":  67742,
         "GRUPO":  1,
-        "SALDO":  73,
+        "SALDO":  17,
         "INÍCIO":  44898,
         "FIM":  48992,
         "NOME":  "Amanda Lins C.C Costa",
@@ -204272,7 +204272,7 @@
     {
         "NÚMERO":  67751,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  41,
         "INÍCIO":  45766,
         "FIM":  49860,
         "NOME":  "Maria Margarete Ferreira",
@@ -204522,9 +204522,9 @@
     {
         "NÚMERO":  67776,
         "GRUPO":  1,
-        "SALDO":  12,
+        "SALDO":  52,
         "INÍCIO":  45266,
-        "FIM":  48161,
+        "FIM":  49160,
         "NOME":  "MARCELO DE ALMEIDA OLIVEIRA",
         "TELEFONE":  "61 9 8138 4282, 61 9 8149-7922",
         "PLACA VEÍCULO":  "PAH 0657"
@@ -204672,9 +204672,9 @@
     {
         "NÚMERO":  67791,
         "GRUPO":  1,
-        "SALDO":  15,
+        "SALDO":  34,
         "INÍCIO":  45702,
-        "FIM":  47698,
+        "FIM":  48697,
         "NOME":  "Érica Fadini Mello de Brito",
         "TELEFONE":  "61 9 9967-6288",
         "PLACA VEÍCULO":  "OZW 9227"
@@ -204682,7 +204682,7 @@
     {
         "NÚMERO":  67792,
         "GRUPO":  1,
-        "SALDO":  136,
+        "SALDO":  102,
         "INÍCIO":  44942,
         "FIM":  46838,
         "NOME":  "Pedro Henrique Brenner Busch",
@@ -205042,9 +205042,9 @@
     {
         "NÚMERO":  67828,
         "GRUPO":  1,
-        "SALDO":  7,
+        "SALDO":  64,
         "INÍCIO":  45834,
-        "FIM":  49628,
+        "FIM":  47530,
         "NOME":  "Eduardo Augusto Martins",
         "TELEFONE":  "61 9 9279-6869",
         "PLACA VEÍCULO":  "JHN 3060"
@@ -205342,9 +205342,9 @@
     {
         "NÚMERO":  67858,
         "GRUPO":  1,
-        "SALDO":  23,
-        "INÍCIO":  44604,
-        "FIM":  48698,
+        "SALDO":  63,
+        "INÍCIO":  46230,
+        "FIM":  50324,
         "NOME":  "Alexandre Rosa",
         "TELEFONE":  "61 9 8441-2061",
         "PLACA VEÍCULO":  "PAV 9442"
@@ -205672,7 +205672,7 @@
     {
         "NÚMERO":  67891,
         "GRUPO":  1,
-        "SALDO":  46,
+        "SALDO":  116,
         "INÍCIO":  45585,
         "FIM":  49479,
         "NOME":  "GEORGIA ALENCAR B.",
@@ -205692,7 +205692,7 @@
     {
         "NÚMERO":  67893,
         "GRUPO":  1,
-        "SALDO":  18,
+        "SALDO":  0,
         "INÍCIO":  46116,
         "FIM":  50210,
         "NOME":  "Mariana Palermo de Souza Barbosa",
@@ -205742,9 +205742,9 @@
     {
         "NÚMERO":  67898,
         "GRUPO":  1,
-        "SALDO":  19,
+        "SALDO":  81,
         "INÍCIO":  45400,
-        "FIM":  47396,
+        "FIM":  48395,
         "NOME":  "Talita Cabral",
         "TELEFONE":  "61 9 9189-5595",
         "PLACA VEÍCULO":  "AGZ 8448"
@@ -206072,9 +206072,9 @@
     {
         "NÚMERO":  67932,
         "GRUPO":  1,
-        "SALDO":  36,
+        "SALDO":  118,
         "INÍCIO":  46052,
-        "FIM":  46949,
+        "FIM":  49946,
         "NOME":  "Frederick Marck Vieira",
         "TELEFONE":  "61 9 9985-4066",
         "PLACA VEÍCULO":  "PAN 0816"
@@ -206392,7 +206392,7 @@
     {
         "NÚMERO":  67964,
         "GRUPO":  1,
-        "SALDO":  76,
+        "SALDO":  50,
         "INÍCIO":  45478,
         "FIM":  48473,
         "NOME":  "ACYLINO JOSE DOS SANTOS NETO",
@@ -207162,7 +207162,7 @@
     {
         "NÚMERO":  68042,
         "GRUPO":  1,
-        "SALDO":  135,
+        "SALDO":  62,
         "INÍCIO":  45626,
         "FIM":  46423,
         "NOME":  "Henrique César Ferreira de Andrade (R$ 100,00)",
@@ -207242,7 +207242,7 @@
     {
         "NÚMERO":  68050,
         "GRUPO":  1,
-        "SALDO":  111,
+        "SALDO":  55,
         "INÍCIO":  45774,
         "FIM":  48769,
         "NOME":  "ELISA CRISTINA D",
@@ -207292,9 +207292,9 @@
     {
         "NÚMERO":  68055,
         "GRUPO":  1,
-        "SALDO":  21,
+        "SALDO":  95,
         "INÍCIO":  46206,
-        "FIM":  50300,
+        "FIM":  47203,
         "NOME":  "RODRIGO DE BRITO MACHADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -207382,7 +207382,7 @@
     {
         "NÚMERO":  68064,
         "GRUPO":  1,
-        "SALDO":  53,
+        "SALDO":  19,
         "INÍCIO":  45430,
         "FIM":  49424,
         "NOME":  "Regina Lucia Cavalcante Tavares (R$ 100,00)",
@@ -207502,9 +207502,9 @@
     {
         "NÚMERO":  68076,
         "GRUPO":  1,
-        "SALDO":  94,
+        "SALDO":  138,
         "INÍCIO":  45642,
-        "FIM":  46539,
+        "FIM":  47538,
         "NOME":  "Beatriz Ventura Teixeira Coimbra (R$ 100,00)",
         "TELEFONE":  "61 9 9971-8455",
         "PLACA VEÍCULO":  "PAW 7973"
@@ -207922,7 +207922,7 @@
     {
         "NÚMERO":  68118,
         "GRUPO":  1,
-        "SALDO":  52,
+        "SALDO":  22,
         "INÍCIO":  46002,
         "FIM":  46999,
         "NOME":  "Helen Luaj Bicalho Echebarria (R$ 100,00)",
@@ -208102,7 +208102,7 @@
     {
         "NÚMERO":  68136,
         "GRUPO":  1,
-        "SALDO":  98,
+        "SALDO":  85,
         "INÍCIO":  45989,
         "FIM":  48984,
         "NOME":  "Rafael Estelita Bastos Ribeiro (R$ 100,00)",
@@ -208212,9 +208212,9 @@
     {
         "NÚMERO":  68147,
         "GRUPO":  1,
-        "SALDO":  1,
+        "SALDO":  71,
         "INÍCIO":  45461,
-        "FIM":  47457,
+        "FIM":  48456,
         "NOME":  "Tamara Pires Maximo Odon (R$ 100,00)",
         "TELEFONE":  "995589479",
         "PLACA VEÍCULO":  "PBB 3982"
@@ -208242,9 +208242,9 @@
     {
         "NÚMERO":  68150,
         "GRUPO":  1,
-        "SALDO":  44,
+        "SALDO":  118,
         "INÍCIO":  45596,
-        "FIM":  48491,
+        "FIM":  49490,
         "NOME":  "Daniela Roriz Tormin (R$ 100,00)",
         "TELEFONE":  "61 9 9136-5306",
         "PLACA VEÍCULO":  "JHV 4401"
@@ -208313,8 +208313,8 @@
         "NÚMERO":  68157,
         "GRUPO":  1,
         "SALDO":  110,
-        "INÍCIO":  44867,
-        "FIM":  49760,
+        "INÍCIO":  46251,
+        "FIM":  50345,
         "NOME":  "Fabiana Duft de Matta (R$ 100,00)",
         "TELEFONE":  "61 9 9287-8010",
         "PLACA VEÍCULO":  "JDQ 3343"
@@ -208732,7 +208732,7 @@
     {
         "NÚMERO":  68199,
         "GRUPO":  1,
-        "SALDO":  89,
+        "SALDO":  87,
         "INÍCIO":  45435,
         "FIM":  49529,
         "NOME":  "Keiko Ishida (R$ 100,00)",
@@ -208952,9 +208952,9 @@
     {
         "NÚMERO":  68221,
         "GRUPO":  1,
-        "SALDO":  18,
+        "SALDO":  92,
         "INÍCIO":  46036,
-        "FIM":  50130,
+        "FIM":  47033,
         "NOME":  "MARIZA NUNES SILVEIRA",
         "TELEFONE":  "61984099400",
         "PLACA VEÍCULO":  ""
@@ -209022,9 +209022,9 @@
     {
         "NÚMERO":  68228,
         "GRUPO":  1,
-        "SALDO":  51,
+        "SALDO":  87,
         "INÍCIO":  45723,
-        "FIM":  46620,
+        "FIM":  47619,
         "NOME":  "RICHELE PONCHI",
         "TELEFONE":  "9 8166-5257",
         "PLACA VEÍCULO":  "JGY 1621"
@@ -209062,7 +209062,7 @@
     {
         "NÚMERO":  68232,
         "GRUPO":  1,
-        "SALDO":  46,
+        "SALDO":  20,
         "INÍCIO":  44710,
         "FIM":  48804,
         "NOME":  "Soraya Tabet Souto Maior (R$ 100,00)",
@@ -209102,7 +209102,7 @@
     {
         "NÚMERO":  68236,
         "GRUPO":  1,
-        "SALDO":  64,
+        "SALDO":  12,
         "INÍCIO":  45960,
         "FIM":  46957,
         "NOME":  "Mairma Alves de Farias",
@@ -209312,9 +209312,9 @@
     {
         "NÚMERO":  68257,
         "GRUPO":  1,
-        "SALDO":  89,
+        "SALDO":  98,
         "INÍCIO":  45905,
-        "FIM":  47901,
+        "FIM":  48900,
         "NOME":  "Paula Rachel Bittencourt e Silva",
         "TELEFONE":  "61 9 9244-9105",
         "PLACA VEÍCULO":  "PAQ 3899"
@@ -209552,7 +209552,7 @@
     {
         "NÚMERO":  68281,
         "GRUPO":  1,
-        "SALDO":  144,
+        "SALDO":  118,
         "INÍCIO":  44719,
         "FIM":  46615,
         "NOME":  "Adriana Queiroz de Carvalho",
@@ -209562,7 +209562,7 @@
     {
         "NÚMERO":  68282,
         "GRUPO":  1,
-        "SALDO":  49,
+        "SALDO":  7,
         "INÍCIO":  44794,
         "FIM":  47789,
         "NOME":  "Jorge A. Najjim",
@@ -209573,8 +209573,8 @@
         "NÚMERO":  68283,
         "GRUPO":  1,
         "SALDO":  74,
-        "INÍCIO":  45520,
-        "FIM":  46317,
+        "INÍCIO":  46251,
+        "FIM":  50345,
         "NOME":  "Vinicius de Moura Xavier",
         "TELEFONE":  "61 9 9963-0377",
         "PLACA VEÍCULO":  "PAQ 1309"
@@ -209602,7 +209602,7 @@
     {
         "NÚMERO":  68286,
         "GRUPO":  1,
-        "SALDO":  71,
+        "SALDO":  58,
         "INÍCIO":  45634,
         "FIM":  47530,
         "NOME":  "Maria Emília Cambraia Guimaro Siqueira",
@@ -209642,7 +209642,7 @@
     {
         "NÚMERO":  68291,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  41,
         "INÍCIO":  46123,
         "FIM":  48119,
         "NOME":  "Aline T.A.C. Careira (R$ 100,00)",
@@ -209812,7 +209812,7 @@
     {
         "NÚMERO":  68308,
         "GRUPO":  1,
-        "SALDO":  29,
+        "SALDO":  16,
         "INÍCIO":  45042,
         "FIM":  49036,
         "NOME":  "Juliana Viana Anila Chagas",
@@ -209932,7 +209932,7 @@
     {
         "NÚMERO":  68320,
         "GRUPO":  1,
-        "SALDO":  120,
+        "SALDO":  107,
         "INÍCIO":  43319,
         "FIM":  47313,
         "NOME":  "Juliana Salum Rangel",
@@ -210012,7 +210012,7 @@
     {
         "NÚMERO":  68328,
         "GRUPO":  1,
-        "SALDO":  73,
+        "SALDO":  21,
         "INÍCIO":  45119,
         "FIM":  49013,
         "NOME":  "Andréa Almeida Andrade",
@@ -210112,7 +210112,7 @@
     {
         "NÚMERO":  68338,
         "GRUPO":  1,
-        "SALDO":  120,
+        "SALDO":  86,
         "INÍCIO":  43317,
         "FIM":  46312,
         "NOME":  "Maria T de A. Gastal",
@@ -210142,7 +210142,7 @@
     {
         "NÚMERO":  68341,
         "GRUPO":  1,
-        "SALDO":  63,
+        "SALDO":  33,
         "INÍCIO":  45634,
         "FIM":  49528,
         "NOME":  "Viviane Freire",
@@ -210335,9 +210335,9 @@
         "SALDO":  111,
         "INÍCIO":  45787,
         "FIM":  46784,
-        "NOME":  "Humberto Rezende do Carmo (R$ 100,00)",
-        "TELEFONE":  "61 9 8183-9499",
-        "PLACA VEÍCULO":  "PAF 8834"
+        "NOME":  "CANCELADO - DESCARTADO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
     },
     {
         "NÚMERO":  68362,
@@ -210462,9 +210462,9 @@
     {
         "NÚMERO":  68374,
         "GRUPO":  1,
-        "SALDO":  11,
+        "SALDO":  9,
         "INÍCIO":  45905,
-        "FIM":  49899,
+        "FIM":  46802,
         "NOME":  "Francisco Sousa (R$100,00)",
         "TELEFONE":  "61 992147445",
         "PLACA VEÍCULO":  "PAQ 1423"
@@ -210582,7 +210582,7 @@
     {
         "NÚMERO":  68386,
         "GRUPO":  1,
-        "SALDO":  62,
+        "SALDO":  23,
         "INÍCIO":  46203,
         "FIM":  50297,
         "NOME":  "RITA PEREIRA",
@@ -210632,9 +210632,9 @@
     {
         "NÚMERO":  68391,
         "GRUPO":  1,
-        "SALDO":  22,
+        "SALDO":  0,
         "INÍCIO":  45919,
-        "FIM":  47915,
+        "FIM":  48914,
         "NOME":  "FERNANDA RIBEIRO",
         "TELEFONE":  "981199860",
         "PLACA VEÍCULO":  "PAX8119"
@@ -211362,7 +211362,7 @@
     {
         "NÚMERO":  68464,
         "GRUPO":  1,
-        "SALDO":  101,
+        "SALDO":  67,
         "INÍCIO":  46200,
         "FIM":  50294,
         "NOME":  "Zuleica Telles",
@@ -211502,9 +211502,9 @@
     {
         "NÚMERO":  68478,
         "GRUPO":  1,
-        "SALDO":  47,
+        "SALDO":  129,
         "INÍCIO":  45587,
-        "FIM":  48582,
+        "FIM":  46484,
         "NOME":  "Eduardo Gomes de Souza (R$ 100,00)",
         "TELEFONE":  "61 999945537",
         "PLACA VEÍCULO":  "PBD 2701"
@@ -211672,7 +211672,7 @@
     {
         "NÚMERO":  68495,
         "GRUPO":  1,
-        "SALDO":  58,
+        "SALDO":  45,
         "INÍCIO":  46065,
         "FIM":  50159,
         "NOME":  "Heliana Maria Dantas",
@@ -211732,7 +211732,7 @@
     {
         "NÚMERO":  68501,
         "GRUPO":  1,
-        "SALDO":  68,
+        "SALDO":  25,
         "INÍCIO":  45381,
         "FIM":  49375,
         "NOME":  "LARISSA NASCENTE GUIMARAES",
@@ -211942,9 +211942,9 @@
     {
         "NÚMERO":  68522,
         "GRUPO":  1,
-        "SALDO":  7,
+        "SALDO":  14,
         "INÍCIO":  45465,
-        "FIM":  46462,
+        "FIM":  47461,
         "NOME":  "Simone Kelli",
         "TELEFONE":  "61992159004",
         "PLACA VEÍCULO":  "JID 7625"
@@ -211952,9 +211952,9 @@
     {
         "NÚMERO":  68523,
         "GRUPO":  1,
-        "SALDO":  60,
+        "SALDO":  87,
         "INÍCIO":  45581,
-        "FIM":  48576,
+        "FIM":  49575,
         "NOME":  "LUIS FERNANDO DE ARAUJO VIEIRA",
         "TELEFONE":  "9 9267-9004",
         "PLACA VEÍCULO":  ""
@@ -212212,7 +212212,7 @@
     {
         "NÚMERO":  68549,
         "GRUPO":  1,
-        "SALDO":  92,
+        "SALDO":  79,
         "INÍCIO":  46027,
         "FIM":  50121,
         "NOME":  "Mariano Cesar Marques",
@@ -212242,7 +212242,7 @@
     {
         "NÚMERO":  68552,
         "GRUPO":  1,
-        "SALDO":  100,
+        "SALDO":  70,
         "INÍCIO":  45465,
         "FIM":  47361,
         "NOME":  "Ruth K. T. Pereira",
@@ -212572,9 +212572,9 @@
     {
         "NÚMERO":  68585,
         "GRUPO":  1,
-        "SALDO":  99,
+        "SALDO":  100,
         "INÍCIO":  45956,
-        "FIM":  47752,
+        "FIM":  48751,
         "NOME":  "Ruy Almeida",
         "TELEFONE":  "61 9 8121-1704",
         "PLACA VEÍCULO":  "PBC 2358"
@@ -212882,7 +212882,7 @@
     {
         "NÚMERO":  68616,
         "GRUPO":  1,
-        "SALDO":  79,
+        "SALDO":  41,
         "INÍCIO":  45805,
         "FIM":  47801,
         "NOME":  "Lidia M P Moraes (R$100,00)",
@@ -213102,7 +213102,7 @@
     {
         "NÚMERO":  68638,
         "GRUPO":  1,
-        "SALDO":  99,
+        "SALDO":  73,
         "INÍCIO":  45899,
         "FIM":  48894,
         "NOME":  "Henrique Villa (100,00)",
@@ -213242,9 +213242,9 @@
     {
         "NÚMERO":  68653,
         "GRUPO":  1,
-        "SALDO":  76,
+        "SALDO":  54,
         "INÍCIO":  46166,
-        "FIM":  50260,
+        "FIM":  47163,
         "NOME":  "DANIEL B R CORREA",
         "TELEFONE":  "61992894850",
         "PLACA VEÍCULO":  ""
@@ -213452,9 +213452,9 @@
     {
         "NÚMERO":  68674,
         "GRUPO":  1,
-        "SALDO":  19,
+        "SALDO":  89,
         "INÍCIO":  45960,
-        "FIM":  47956,
+        "FIM":  48955,
         "NOME":  "Edilson Barbosa (R$85,00)",
         "TELEFONE":  "61995551752",
         "PLACA VEÍCULO":  "PAK 5462"
@@ -213482,9 +213482,9 @@
     {
         "NÚMERO":  68677,
         "GRUPO":  1,
-        "SALDO":  232,
-        "INÍCIO":  45613,
-        "FIM":  47309,
+        "SALDO":  185,
+        "INÍCIO":  46220,
+        "FIM":  50314,
         "NOME":  "Irma de Assis (R$ 100,00)",
         "TELEFONE":  "61999036502",
         "PLACA VEÍCULO":  ""
@@ -213532,9 +213532,9 @@
     {
         "NÚMERO":  68682,
         "GRUPO":  1,
-        "SALDO":  27,
-        "INÍCIO":  45522,
-        "FIM":  46519,
+        "SALDO":  101,
+        "INÍCIO":  46230,
+        "FIM":  50324,
         "NOME":  "José Rui Carneiro",
         "TELEFONE":  "9 9575-8970",
         "PLACA VEÍCULO":  "RED 7E93"
@@ -213562,9 +213562,9 @@
     {
         "NÚMERO":  68685,
         "GRUPO":  1,
-        "SALDO":  27,
+        "SALDO":  77,
         "INÍCIO":  45696,
-        "FIM":  46593,
+        "FIM":  48591,
         "NOME":  "João Pitella Junior (R$100,00)",
         "TELEFONE":  "61996496506",
         "PLACA VEÍCULO":  "JKI5273"
@@ -213652,9 +213652,9 @@
     {
         "NÚMERO":  68694,
         "GRUPO":  1,
-        "SALDO":  74,
+        "SALDO":  17,
         "INÍCIO":  45666,
-        "FIM":  46563,
+        "FIM":  47562,
         "NOME":  "ISABELA DIAS",
         "TELEFONE":  "61999051506",
         "PLACA VEÍCULO":  ""
@@ -213782,7 +213782,7 @@
     {
         "NÚMERO":  68707,
         "GRUPO":  1,
-        "SALDO":  101,
+        "SALDO":  75,
         "INÍCIO":  45727,
         "FIM":  48722,
         "NOME":  "FREDERICO LOPES COSTA",
@@ -213922,7 +213922,7 @@
     {
         "NÚMERO":  68721,
         "GRUPO":  1,
-        "SALDO":  22,
+        "SALDO":  96,
         "INÍCIO":  45282,
         "FIM":  47278,
         "NOME":  "SHIRLEY COSTA",
@@ -213942,7 +213942,7 @@
     {
         "NÚMERO":  68723,
         "GRUPO":  1,
-        "SALDO":  86,
+        "SALDO":  56,
         "INÍCIO":  44605,
         "FIM":  46601,
         "NOME":  "Alexandre Jorge Pontos Laranjeira",
@@ -214022,7 +214022,7 @@
     {
         "NÚMERO":  68731,
         "GRUPO":  1,
-        "SALDO":  52,
+        "SALDO":  26,
         "INÍCIO":  45421,
         "FIM":  46318,
         "NOME":  "Bruno Lima de Oliver",
@@ -214062,7 +214062,7 @@
     {
         "NÚMERO":  68735,
         "GRUPO":  1,
-        "SALDO":  25,
+        "SALDO":  19,
         "INÍCIO":  46209,
         "FIM":  50303,
         "NOME":  "Filipe Pons",
@@ -214112,7 +214112,7 @@
     {
         "NÚMERO":  68740,
         "GRUPO":  1,
-        "SALDO":  89,
+        "SALDO":  76,
         "INÍCIO":  46133,
         "FIM":  50227,
         "NOME":  "Tania Magaly Nogueira",
@@ -214132,9 +214132,9 @@
     {
         "NÚMERO":  68742,
         "GRUPO":  1,
-        "SALDO":  47,
+        "SALDO":  113,
         "INÍCIO":  45969,
-        "FIM":  46966,
+        "FIM":  47965,
         "NOME":  "Wagner de Siqueira Pinto",
         "TELEFONE":  "61992588476",
         "PLACA VEÍCULO":  "PBA 2926"
@@ -214162,9 +214162,9 @@
     {
         "NÚMERO":  68745,
         "GRUPO":  1,
-        "SALDO":  1,
+        "SALDO":  88,
         "INÍCIO":  45899,
-        "FIM":  49993,
+        "FIM":  46896,
         "NOME":  "Aline Bicalho Moreira Lima (R$85,00)",
         "TELEFONE":  "61991497701",
         "PLACA VEÍCULO":  "PAX 7274"
@@ -214312,9 +214312,9 @@
     {
         "NÚMERO":  68760,
         "GRUPO":  1,
-        "SALDO":  126,
+        "SALDO":  157,
         "INÍCIO":  46118,
-        "FIM":  48114,
+        "FIM":  49113,
         "NOME":  "Oscar César Brandão (100,00)",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -214392,7 +214392,7 @@
     {
         "NÚMERO":  68768,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  62,
         "INÍCIO":  45614,
         "FIM":  48609,
         "NOME":  "Josenilda de Melo Albuquerque (R$100,00)",
@@ -214462,7 +214462,7 @@
     {
         "NÚMERO":  68775,
         "GRUPO":  1,
-        "SALDO":  88,
+        "SALDO":  58,
         "INÍCIO":  45626,
         "FIM":  49720,
         "NOME":  "Wanir Nascimento (R$100,00)",
@@ -214542,9 +214542,9 @@
     {
         "NÚMERO":  68783,
         "GRUPO":  1,
-        "SALDO":  19,
+        "SALDO":  43,
         "INÍCIO":  45934,
-        "FIM":  46931,
+        "FIM":  47930,
         "NOME":  "Nereide A. Herrera",
         "TELEFONE":  "61984868384",
         "PLACA VEÍCULO":  ""
@@ -214662,7 +214662,7 @@
     {
         "NÚMERO":  68795,
         "GRUPO":  1,
-        "SALDO":  56,
+        "SALDO":  26,
         "INÍCIO":  45486,
         "FIM":  49480,
         "NOME":  "Leticia Serejo de Jesus",
@@ -214672,9 +214672,9 @@
     {
         "NÚMERO":  68796,
         "GRUPO":  1,
-        "SALDO":  81,
+        "SALDO":  83,
         "INÍCIO":  45444,
-        "FIM":  48239,
+        "FIM":  49238,
         "NOME":  "Clara Setsuko Ando",
         "TELEFONE":  "61991870833",
         "PLACA VEÍCULO":  "PAC 4628"
@@ -214972,7 +214972,7 @@
     {
         "NÚMERO":  68826,
         "GRUPO":  1,
-        "SALDO":  11,
+        "SALDO":  0,
         "INÍCIO":  46037,
         "FIM":  50131,
         "NOME":  "Mônica de Araújo Alvares da Silva",
@@ -215322,9 +215322,9 @@
     {
         "NÚMERO":  68861,
         "GRUPO":  1,
-        "SALDO":  102,
-        "INÍCIO":  43825,
-        "FIM":  47919,
+        "SALDO":  85,
+        "INÍCIO":  46243,
+        "FIM":  50337,
         "NOME":  "Aristófanes Fontoura de Holanda",
         "TELEFONE":  "61 9 9974-0198",
         "PLACA VEÍCULO":  "PAV 5472"
@@ -215452,9 +215452,9 @@
     {
         "NÚMERO":  68874,
         "GRUPO":  1,
-        "SALDO":  43,
+        "SALDO":  114,
         "INÍCIO":  45616,
-        "FIM":  47412,
+        "FIM":  49410,
         "NOME":  "Alessandra Costa Borges (R$ 100,00)",
         "TELEFONE":  "61 9 9212-2544",
         "PLACA VEÍCULO":  "PAS 3701"
@@ -215462,9 +215462,9 @@
     {
         "NÚMERO":  68875,
         "GRUPO":  1,
-        "SALDO":  22,
+        "SALDO":  96,
         "INÍCIO":  45819,
-        "FIM":  49913,
+        "FIM":  46816,
         "NOME":  "JOHN KENNDY",
         "TELEFONE":  "99971-2148",
         "PLACA VEÍCULO":  ""
@@ -215632,7 +215632,7 @@
     {
         "NÚMERO":  68893,
         "GRUPO":  1,
-        "SALDO":  88,
+        "SALDO":  23,
         "INÍCIO":  45699,
         "FIM":  47695,
         "NOME":  "Valéria P. G. F (R$ 100,00)",
@@ -216232,9 +216232,9 @@
     {
         "NÚMERO":  68953,
         "GRUPO":  1,
-        "SALDO":  29,
-        "INÍCIO":  44746,
-        "FIM":  49839,
+        "SALDO":  79,
+        "INÍCIO":  46249,
+        "FIM":  50343,
         "NOME":  "Monica Oliveira",
         "TELEFONE":  "61 9 9981-0781",
         "PLACA VEÍCULO":  "PAJ 0510"
@@ -216382,7 +216382,7 @@
     {
         "NÚMERO":  68968,
         "GRUPO":  1,
-        "SALDO":  46,
+        "SALDO":  33,
         "INÍCIO":  46073,
         "FIM":  50167,
         "NOME":  "Mariana Toti",
@@ -216862,7 +216862,7 @@
     {
         "NÚMERO":  80014,
         "GRUPO":  1,
-        "SALDO":  64,
+        "SALDO":  4,
         "INÍCIO":  46111,
         "FIM":  50205,
         "NOME":  "JOAO GONÇALVES RIBEIRO",
@@ -217062,9 +217062,9 @@
     {
         "NÚMERO":  80034,
         "GRUPO":  1,
-        "SALDO":  32,
+        "SALDO":  76,
         "INÍCIO":  45512,
-        "FIM":  46509,
+        "FIM":  47508,
         "NOME":  "FLAVIA MARIA DE CASTRO M.",
         "TELEFONE":  "61999749513",
         "PLACA VEÍCULO":  "REF 9D38"
@@ -217382,9 +217382,9 @@
     {
         "NÚMERO":  80067,
         "GRUPO":  1,
-        "SALDO":  4,
+        "SALDO":  15,
         "INÍCIO":  46091,
-        "FIM":  50085,
+        "FIM":  46988,
         "NOME":  "JONNE RUBIA OLIVEIRA",
         "TELEFONE":  "61996582871",
         "PLACA VEÍCULO":  "UC0B32"
@@ -217392,9 +217392,9 @@
     {
         "NÚMERO":  80068,
         "GRUPO":  1,
-        "SALDO":  32,
+        "SALDO":  119,
         "INÍCIO":  45369,
-        "FIM":  49363,
+        "FIM":  46266,
         "NOME":  "ATUALIZAÇÃO DE CADASTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -217462,7 +217462,7 @@
     {
         "NÚMERO":  80075,
         "GRUPO":  1,
-        "SALDO":  98,
+        "SALDO":  42,
         "INÍCIO":  45378,
         "FIM":  47174,
         "NOME":  "LORENNA CARLLA LIMA SILVA",
@@ -217972,7 +217972,7 @@
     {
         "NÚMERO":  80127,
         "GRUPO":  1,
-        "SALDO":  85,
+        "SALDO":  51,
         "INÍCIO":  45359,
         "FIM":  47155,
         "NOME":  "MARCELO AUGUSTO DA C. CASTELO BRANCO",
@@ -218202,9 +218202,9 @@
     {
         "NÚMERO":  80150,
         "GRUPO":  1,
-        "SALDO":  4,
+        "SALDO":  44,
         "INÍCIO":  45303,
-        "FIM":  46300,
+        "FIM":  47299,
         "NOME":  "ROSSANA TRAVASSOS BENCK",
         "TELEFONE":  "61981142002",
         "PLACA VEÍCULO":  "REK 6I41"
@@ -218352,7 +218352,7 @@
     {
         "NÚMERO":  80165,
         "GRUPO":  1,
-        "SALDO":  127,
+        "SALDO":  21,
         "INÍCIO":  45500,
         "FIM":  48495,
         "NOME":  "PAULO COARACY",
@@ -218362,7 +218362,7 @@
     {
         "NÚMERO":  80166,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  54,
         "INÍCIO":  45757,
         "FIM":  48652,
         "NOME":  "WILMA MARIA COELHO",
@@ -218902,7 +218902,7 @@
     {
         "NÚMERO":  80220,
         "GRUPO":  1,
-        "SALDO":  90,
+        "SALDO":  43,
         "INÍCIO":  46165,
         "FIM":  50259,
         "NOME":  "RODRIGO DIAS",
@@ -219092,7 +219092,7 @@
     {
         "NÚMERO":  80239,
         "GRUPO":  1,
-        "SALDO":  103,
+        "SALDO":  69,
         "INÍCIO":  46173,
         "FIM":  50267,
         "NOME":  "Liliane Gomes de Barros",
@@ -219222,7 +219222,7 @@
     {
         "NÚMERO":  80252,
         "GRUPO":  1,
-        "SALDO":  69,
+        "SALDO":  39,
         "INÍCIO":  45509,
         "FIM":  49603,
         "NOME":  "REJANE DE FATIMA SANTANA",
@@ -219232,7 +219232,7 @@
     {
         "NÚMERO":  80253,
         "GRUPO":  1,
-        "SALDO":  127,
+        "SALDO":  101,
         "INÍCIO":  45529,
         "FIM":  47525,
         "NOME":  "CRISTINA J. AYROSA",
@@ -219412,9 +219412,9 @@
     {
         "NÚMERO":  80271,
         "GRUPO":  1,
-        "SALDO":  112.01,
-        "INÍCIO":  45353,
-        "FIM":  50046,
+        "SALDO":  86,
+        "INÍCIO":  46237,
+        "FIM":  50331,
         "NOME":  "ANA BEATRIZ B MELLO RODRIGUES",
         "TELEFONE":  "61995286565",
         "PLACA VEÍCULO":  "PAQ5000"
@@ -219462,7 +219462,7 @@
     {
         "NÚMERO":  80276,
         "GRUPO":  1,
-        "SALDO":  98,
+        "SALDO":  59,
         "INÍCIO":  43368,
         "FIM":  46363,
         "NOME":  "Susana Moura Macedo (R$ 50,00)",
@@ -220332,7 +220332,7 @@
     {
         "NÚMERO":  80363,
         "GRUPO":  1,
-        "SALDO":  108,
+        "SALDO":  82,
         "INÍCIO":  45345,
         "FIM":  49239,
         "NOME":  "ALYSSON SOUSA MOURA",
@@ -220522,9 +220522,9 @@
     {
         "NÚMERO":  80382,
         "GRUPO":  1,
-        "SALDO":  62,
+        "SALDO":  52,
         "INÍCIO":  46158,
-        "FIM":  47155,
+        "FIM":  48154,
         "NOME":  "CAROLINA PEREIRA LUCENA DE OLIVEIRA",
         "TELEFONE":  "61992491887",
         "PLACA VEÍCULO":  ""
@@ -220662,7 +220662,7 @@
     {
         "NÚMERO":  80396,
         "GRUPO":  1,
-        "SALDO":  87,
+        "SALDO":  24,
         "INÍCIO":  46029,
         "FIM":  48824,
         "NOME":  "ANA MARQUES (R$100,00)",
@@ -220782,9 +220782,9 @@
     {
         "NÚMERO":  80408,
         "GRUPO":  1,
-        "SALDO":  104,
-        "INÍCIO":  45345,
-        "FIM":  46242,
+        "SALDO":  78,
+        "INÍCIO":  46244,
+        "FIM":  50338,
         "NOME":  "AILCLE DE O . C",
         "TELEFONE":  "61999654549",
         "PLACA VEÍCULO":  "REG3J59"
@@ -221252,9 +221252,9 @@
     {
         "NÚMERO":  80455,
         "GRUPO":  1,
-        "SALDO":  80,
-        "INÍCIO":  46160,
-        "FIM":  50254,
+        "SALDO":  72,
+        "INÍCIO":  46226,
+        "FIM":  50320,
         "NOME":  "ANA CRISTINA ROCHA COSTA ANDRADE",
         "TELEFONE":  "61991153955",
         "PLACA VEÍCULO":  ""
@@ -221652,7 +221652,7 @@
     {
         "NÚMERO":  80495,
         "GRUPO":  1,
-        "SALDO":  80,
+        "SALDO":  67,
         "INÍCIO":  46021,
         "FIM":  47018,
         "NOME":  "SILVIO JOSE VENTUROLI FILHO",
@@ -221832,7 +221832,7 @@
     {
         "NÚMERO":  80513,
         "GRUPO":  1,
-        "SALDO":  44,
+        "SALDO":  31,
         "INÍCIO":  46020,
         "FIM":  50114,
         "NOME":  "HINDENBURG RABELHO",
@@ -221882,7 +221882,7 @@
     {
         "NÚMERO":  80518,
         "GRUPO":  1,
-        "SALDO":  48,
+        "SALDO":  35,
         "INÍCIO":  46041,
         "FIM":  50135,
         "NOME":  "STELSON SANTOS PONCEDE AZEVEDO",
@@ -221962,9 +221962,9 @@
     {
         "NÚMERO":  80526,
         "GRUPO":  1,
-        "SALDO":  16,
+        "SALDO":  36,
         "INÍCIO":  46074,
-        "FIM":  47071,
+        "FIM":  48070,
         "NOME":  "THAIZ GONÇALVES DE SOUSA",
         "TELEFONE":  "61981150702",
         "PLACA VEÍCULO":  "RQM5D83"
@@ -222022,7 +222022,7 @@
     {
         "NÚMERO":  80532,
         "GRUPO":  1,
-        "SALDO":  85,
+        "SALDO":  59,
         "INÍCIO":  46074,
         "FIM":  49069,
         "NOME":  "MARIA LUIS GOUÇALVES OLIVEIRA",
@@ -222032,7 +222032,7 @@
     {
         "NÚMERO":  80533,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  54,
         "INÍCIO":  46054,
         "FIM":  50148,
         "NOME":  "PEDRO CASTILHO LIMA",
@@ -222132,7 +222132,7 @@
     {
         "NÚMERO":  80543,
         "GRUPO":  1,
-        "SALDO":  41,
+        "SALDO":  28,
         "INÍCIO":  46080,
         "FIM":  47077,
         "NOME":  "MARIA ALINE B.",
@@ -222382,7 +222382,7 @@
     {
         "NÚMERO":  80568,
         "GRUPO":  1,
-        "SALDO":  97,
+        "SALDO":  54,
         "INÍCIO":  46062,
         "FIM":  50156,
         "NOME":  "MARIANA  MACHADO HECHT",
@@ -222782,7 +222782,7 @@
     {
         "NÚMERO":  80608,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  63,
         "INÍCIO":  46053,
         "FIM":  47050,
         "NOME":  "CRISTINA MASCARENHAS R$100,00",
@@ -222892,7 +222892,7 @@
     {
         "NÚMERO":  80619,
         "GRUPO":  1,
-        "SALDO":  61,
+        "SALDO":  35,
         "INÍCIO":  46133,
         "FIM":  50227,
         "NOME":  "NORBEY LONDONO",
@@ -223002,7 +223002,7 @@
     {
         "NÚMERO":  80630,
         "GRUPO":  1,
-        "SALDO":  114,
+        "SALDO":  68,
         "INÍCIO":  46102,
         "FIM":  50196,
         "NOME":  "TEREZINHA DE FÁTIMA S. EVANGELISTA",
@@ -223012,9 +223012,9 @@
     {
         "NÚMERO":  80631,
         "GRUPO":  1,
-        "SALDO":  48,
+        "SALDO":  49,
         "INÍCIO":  46180,
-        "FIM":  50274,
+        "FIM":  47177,
         "NOME":  "LOURIVAL NAVES DE CARVALHO",
         "TELEFONE":  "61981242214",
         "PLACA VEÍCULO":  "UIX3J89"
@@ -223032,7 +223032,7 @@
     {
         "NÚMERO":  80633,
         "GRUPO":  1,
-        "SALDO":  75,
+        "SALDO":  62,
         "INÍCIO":  46091,
         "FIM":  50185,
         "NOME":  "JOSÉ WILSON DA MOTA FERREIRA",
@@ -223362,7 +223362,7 @@
     {
         "NÚMERO":  80666,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  67,
         "INÍCIO":  46136,
         "FIM":  47133,
         "NOME":  "GLADANIEL PALMEIRA DE CARVALHO",
@@ -223502,9 +223502,9 @@
     {
         "NÚMERO":  80680,
         "GRUPO":  1,
-        "SALDO":  27,
+        "SALDO":  97,
         "INÍCIO":  46131,
-        "FIM":  50225,
+        "FIM":  47128,
         "NOME":  "VEMA MMLS GAMAMSICI",
         "TELEFONE":  "61999845555",
         "PLACA VEÍCULO":  ""
@@ -223512,7 +223512,7 @@
     {
         "NÚMERO":  80681,
         "GRUPO":  1,
-        "SALDO":  26,
+        "SALDO":  0,
         "INÍCIO":  46068,
         "FIM":  50162,
         "NOME":  "CAMILLO RIGHNI",
@@ -223692,7 +223692,7 @@
     {
         "NÚMERO":  80699,
         "GRUPO":  1,
-        "SALDO":  80,
+        "SALDO":  2,
         "INÍCIO":  46110,
         "FIM":  48106,
         "NOME":  "RODRIGO DA SILVA",
@@ -223882,7 +223882,7 @@
     {
         "NÚMERO":  80718,
         "GRUPO":  1,
-        "SALDO":  88,
+        "SALDO":  75,
         "INÍCIO":  46188,
         "FIM":  50282,
         "NOME":  "ELIANE RORIZ MACEDO",
@@ -223962,7 +223962,7 @@
     {
         "NÚMERO":  80726,
         "GRUPO":  1,
-        "SALDO":  48,
+        "SALDO":  9,
         "INÍCIO":  46122,
         "FIM":  50216,
         "NOME":  "SGÁRCIA T. F. DE MOREIRA",
@@ -225262,7 +225262,7 @@
     {
         "NÚMERO":  80856,
         "GRUPO":  1,
-        "SALDO":  39,
+        "SALDO":  9,
         "INÍCIO":  46158,
         "FIM":  47155,
         "NOME":  "RAFAEL CORDEIRO ALCANTARA",
@@ -226722,7 +226722,7 @@
     {
         "NÚMERO":  81002,
         "GRUPO":  1,
-        "SALDO":  79,
+        "SALDO":  77,
         "INÍCIO":  46047,
         "FIM":  47044,
         "NOME":  "RAQUEL M.M BARROS BRIZOLIM",
@@ -226742,9 +226742,9 @@
     {
         "NÚMERO":  81004,
         "GRUPO":  1,
-        "SALDO":  87,
-        "INÍCIO":  45744,
-        "FIM":  48339,
+        "SALDO":  93,
+        "INÍCIO":  46248,
+        "FIM":  50342,
         "NOME":  "DENISE P.",
         "TELEFONE":  "999823198",
         "PLACA VEÍCULO":  "PBO 6921"
@@ -227222,9 +227222,9 @@
     {
         "NÚMERO":  81052,
         "GRUPO":  1,
-        "SALDO":  62,
+        "SALDO":  94,
         "INÍCIO":  46044,
-        "FIM":  47041,
+        "FIM":  48040,
         "NOME":  "GERLENA MARIA SANTANA DE SIQUEIRA",
         "TELEFONE":  "9 8115-0607",
         "PLACA VEÍCULO":  "RED 2A83"
@@ -227392,7 +227392,7 @@
     {
         "NÚMERO":  81069,
         "GRUPO":  1,
-        "SALDO":  122,
+        "SALDO":  96,
         "INÍCIO":  45494,
         "FIM":  49488,
         "NOME":  "ANTONIO CESAR GONÇALVES MENIN",
@@ -227972,7 +227972,7 @@
     {
         "NÚMERO":  81127,
         "GRUPO":  1,
-        "SALDO":  42,
+        "SALDO":  16,
         "INÍCIO":  45315,
         "FIM":  48210,
         "NOME":  "Alexandre Vianna",
@@ -228312,7 +228312,7 @@
     {
         "NÚMERO":  81161,
         "GRUPO":  1,
-        "SALDO":  46,
+        "SALDO":  8,
         "INÍCIO":  45914,
         "FIM":  46911,
         "NOME":  "NICOLAS FERREIRA DO NASCIMENTO",
@@ -229762,7 +229762,7 @@
     {
         "NÚMERO":  81306,
         "GRUPO":  1,
-        "SALDO":  66,
+        "SALDO":  21,
         "INÍCIO":  46204,
         "FIM":  50298,
         "NOME":  "GRAZIELLE ROSES MARQUES",
@@ -229842,7 +229842,7 @@
     {
         "NÚMERO":  81314,
         "GRUPO":  1,
-        "SALDO":  32,
+        "SALDO":  48,
         "INÍCIO":  46092,
         "FIM":  50186,
         "NOME":  "ANDRESSA GOMES",
@@ -230642,11 +230642,11 @@
     {
         "NÚMERO":  81394,
         "GRUPO":  1,
-        "SALDO":  0,
-        "INÍCIO":  42469,
-        "FIM":  46563,
-        "NOME":  "ATUALIZAÇÃO DE CADASTRO",
-        "TELEFONE":  "",
+        "SALDO":  32,
+        "INÍCIO":  46222,
+        "FIM":  50316,
+        "NOME":  "ISADORA DE CASTRO SELOS (R$100,00)",
+        "TELEFONE":  "61996848487",
         "PLACA VEÍCULO":  ""
     },
     {
@@ -230802,7 +230802,7 @@
     {
         "NÚMERO":  81410,
         "GRUPO":  1,
-        "SALDO":  115,
+        "SALDO":  87,
         "INÍCIO":  46203,
         "FIM":  50297,
         "NOME":  "LEILA MUSTAFÁ DE ARAÚJO",
@@ -230892,12 +230892,12 @@
     {
         "NÚMERO":  81419,
         "GRUPO":  1,
-        "SALDO":  0,
-        "INÍCIO":  42485,
-        "FIM":  46579,
-        "NOME":  "ATUALIZAÇÃO DE CADASTRO",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  111,
+        "INÍCIO":  46226,
+        "FIM":  50320,
+        "NOME":  "HUMBERTO R. DO CARMO",
+        "TELEFONE":  "61981839499",
+        "PLACA VEÍCULO":  "PAF 8837"
     },
     {
         "NÚMERO":  81420,
@@ -231102,12 +231102,12 @@
     {
         "NÚMERO":  81440,
         "GRUPO":  1,
-        "SALDO":  0,
-        "INÍCIO":  42454,
-        "FIM":  46548,
-        "NOME":  "ATUALIZAÇÃO DE CADASTRO",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "SALDO":  40,
+        "INÍCIO":  46224,
+        "FIM":  47221,
+        "NOME":  "MARIA DAS GRAÇAS ESTRELA (R$50,00)",
+        "TELEFONE":  "61992159175",
+        "PLACA VEÍCULO":  "PAE3112"
     },
     {
         "NÚMERO":  81441,
@@ -232122,7 +232122,7 @@
     {
         "NÚMERO":  81543,
         "GRUPO":  1,
-        "SALDO":  133,
+        "SALDO":  81,
         "INÍCIO":  45073,
         "FIM":  49167,
         "NOME":  "IELI CARNEIRO",
@@ -232242,9 +232242,9 @@
     {
         "NÚMERO":  81555,
         "GRUPO":  1,
-        "SALDO":  4,
+        "SALDO":  70,
         "INÍCIO":  45094,
-        "FIM":  48089,
+        "FIM":  49088,
         "NOME":  "RAFAEL C MARTINS",
         "TELEFONE":  "6198364083",
         "PLACA VEÍCULO":  ""
@@ -232782,9 +232782,9 @@
     {
         "NÚMERO":  81610,
         "GRUPO":  1,
-        "SALDO":  118,
-        "INÍCIO":  44743,
-        "FIM":  49736,
+        "SALDO":  45,
+        "INÍCIO":  46244,
+        "FIM":  50338,
         "NOME":  "Alessandra Miguens Ribeiro",
         "TELEFONE":  "61 9 8407-6743",
         "PLACA VEÍCULO":  "PAW 7627"
@@ -232812,9 +232812,9 @@
     {
         "NÚMERO":  81613,
         "GRUPO":  1,
-        "SALDO":  27,
+        "SALDO":  101,
         "INÍCIO":  46152,
-        "FIM":  50246,
+        "FIM":  47149,
         "NOME":  "DISPONIVEL PARA USO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -232832,9 +232832,9 @@
     {
         "NÚMERO":  81615,
         "GRUPO":  1,
-        "SALDO":  44,
+        "SALDO":  34,
         "INÍCIO":  46101,
-        "FIM":  50195,
+        "FIM":  47098,
         "NOME":  "MARCIO DE CARVALHO LEITE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -233142,7 +233142,7 @@
     {
         "NÚMERO":  81646,
         "GRUPO":  1,
-        "SALDO":  125,
+        "SALDO":  82,
         "INÍCIO":  45090,
         "FIM":  49184,
         "NOME":  "ATUALIZAÇÃO DE CADASTRO",
@@ -233162,7 +233162,7 @@
     {
         "NÚMERO":  81648,
         "GRUPO":  1,
-        "SALDO":  115,
+        "SALDO":  51,
         "INÍCIO":  45528,
         "FIM":  48423,
         "NOME":  "Luciano Antunes Maciosi",
@@ -234012,9 +234012,9 @@
     {
         "NÚMERO":  81733,
         "GRUPO":  1,
-        "SALDO":  9,
-        "INÍCIO":  45168,
-        "FIM":  49062,
+        "SALDO":  66,
+        "INÍCIO":  46229,
+        "FIM":  50323,
         "NOME":  "JULIANA FRANCO",
         "TELEFONE":  "61992646070",
         "PLACA VEÍCULO":  "JEW 4777"
@@ -234132,9 +234132,9 @@
     {
         "NÚMERO":  81745,
         "GRUPO":  1,
-        "SALDO":  19,
-        "INÍCIO":  45222,
-        "FIM":  46219,
+        "SALDO":  76,
+        "INÍCIO":  46220,
+        "FIM":  50314,
         "NOME":  "JOSE CARLOS VIANA",
         "TELEFONE":  "6199858215",
         "PLACA VEÍCULO":  "PAE1612"
@@ -234352,7 +234352,7 @@
     {
         "NÚMERO":  81767,
         "GRUPO":  1,
-        "SALDO":  34,
+        "SALDO":  0,
         "INÍCIO":  46088,
         "FIM":  50182,
         "NOME":  "RICARDO MACEDO",
@@ -234692,9 +234692,9 @@
     {
         "NÚMERO":  81801,
         "GRUPO":  1,
-        "SALDO":  100,
+        "SALDO":  101,
         "INÍCIO":  46028,
-        "FIM":  48923,
+        "FIM":  49922,
         "NOME":  "CELESTE STEFAIST NUNES",
         "TELEFONE":  "61998585315",
         "PLACA VEÍCULO":  "REF0E87"
@@ -234762,9 +234762,9 @@
     {
         "NÚMERO":  81808,
         "GRUPO":  1,
-        "SALDO":  11,
+        "SALDO":  79,
         "INÍCIO":  45462,
-        "FIM":  48457,
+        "FIM":  46359,
         "NOME":  "VICTOR BERNARDO CARVALHO DANTAS",
         "TELEFONE":  "61992652477",
         "PLACA VEÍCULO":  "OVV6787"
@@ -234772,7 +234772,7 @@
     {
         "NÚMERO":  81809,
         "GRUPO":  1,
-        "SALDO":  21,
+        "SALDO":  8,
         "INÍCIO":  45663,
         "FIM":  49757,
         "NOME":  "VERUSKA FRANÇA XAVIER",
@@ -235282,9 +235282,9 @@
     {
         "NÚMERO":  81860,
         "GRUPO":  1,
-        "SALDO":  19,
+        "SALDO":  41,
         "INÍCIO":  45905,
-        "FIM":  46602,
+        "FIM":  49599,
         "NOME":  "Josebel Costa do Nascimento",
         "TELEFONE":  "61 9 9976-0960",
         "PLACA VEÍCULO":  "PBJ 1111"
@@ -235542,7 +235542,7 @@
     {
         "NÚMERO":  81886,
         "GRUPO":  1,
-        "SALDO":  208,
+        "SALDO":  174,
         "INÍCIO":  45522,
         "FIM":  47518,
         "NOME":  "NILSON M MOREIRA",
@@ -235752,9 +235752,9 @@
     {
         "NÚMERO":  81907,
         "GRUPO":  1,
-        "SALDO":  26,
+        "SALDO":  42,
         "INÍCIO":  45548,
-        "FIM":  46545,
+        "FIM":  47544,
         "NOME":  "HERALDO SANTOS CUNHA",
         "TELEFONE":  "61999820701",
         "PLACA VEÍCULO":  ""
@@ -236032,7 +236032,7 @@
     {
         "NÚMERO":  81935,
         "GRUPO":  1,
-        "SALDO":  54,
+        "SALDO":  28,
         "INÍCIO":  45430,
         "FIM":  49524,
         "NOME":  "MALU A. M MILENE",
@@ -236152,7 +236152,7 @@
     {
         "NÚMERO":  81947,
         "GRUPO":  1,
-        "SALDO":  95,
+        "SALDO":  115,
         "INÍCIO":  45685,
         "FIM":  47681,
         "NOME":  "SILA MARIA MARQUES PINTO",
@@ -236342,9 +236342,9 @@
     {
         "NÚMERO":  81966,
         "GRUPO":  1,
-        "SALDO":  55,
+        "SALDO":  31,
         "INÍCIO":  46078,
-        "FIM":  49073,
+        "FIM":  50072,
         "NOME":  "JOSÉ GAMARSKI",
         "TELEFONE":  "61999855293",
         "PLACA VEÍCULO":  "PBV7162"
@@ -236352,7 +236352,7 @@
     {
         "NÚMERO":  81967,
         "GRUPO":  1,
-        "SALDO":  89,
+        "SALDO":  24,
         "INÍCIO":  46078,
         "FIM":  48074,
         "NOME":  "ATUALIZAÇÃO DE CADASTRO",
@@ -236602,9 +236602,9 @@
     {
         "NÚMERO":  81993,
         "GRUPO":  1,
-        "SALDO":  57,
+        "SALDO":  55,
         "INÍCIO":  45788,
-        "FIM":  46685,
+        "FIM":  47684,
         "NOME":  "LEONARDO VASCONCELOS",
         "TELEFONE":  "61985580007",
         "PLACA VEÍCULO":  "PKR7338"
@@ -237952,7 +237952,7 @@
     {
         "NÚMERO":  82128,
         "GRUPO":  1,
-        "SALDO":  90,
+        "SALDO":  64,
         "INÍCIO":  45549,
         "FIM":  48444,
         "NOME":  "CANCELADO QRA FEZ 2° VIA",
@@ -238092,7 +238092,7 @@
     {
         "NÚMERO":  82142,
         "GRUPO":  1,
-        "SALDO":  14,
+        "SALDO":  1,
         "INÍCIO":  46190,
         "FIM":  50284,
         "NOME":  "ANA MARIA GOMES",
@@ -238172,7 +238172,7 @@
     {
         "NÚMERO":  82150,
         "GRUPO":  1,
-        "SALDO":  110,
+        "SALDO":  97,
         "INÍCIO":  45659,
         "FIM":  46556,
         "NOME":  "ROBERTO DUARTE PONTUAL DE LEMOS",
@@ -238222,7 +238222,7 @@
     {
         "NÚMERO":  82155,
         "GRUPO":  1,
-        "SALDO":  21,
+        "SALDO":  0,
         "INÍCIO":  45765,
         "FIM":  49859,
         "NOME":  "MARINA BECKER REIFCHVEIDER",
@@ -238312,7 +238312,7 @@
     {
         "NÚMERO":  82164,
         "GRUPO":  1,
-        "SALDO":  81,
+        "SALDO":  95,
         "INÍCIO":  45562,
         "FIM":  49256,
         "NOME":  "LIANA MARIA DAVID",
@@ -238362,9 +238362,9 @@
     {
         "NÚMERO":  82169,
         "GRUPO":  1,
-        "SALDO":  46,
+        "SALDO":  146,
         "INÍCIO":  46008,
-        "FIM":  47005,
+        "FIM":  48004,
         "NOME":  "FABIO AVILA DE CASTRO",
         "TELEFONE":  "9 9989-5645",
         "PLACA VEÍCULO":  "PBQ 0284"
@@ -239012,7 +239012,7 @@
     {
         "NÚMERO":  82234,
         "GRUPO":  1,
-        "SALDO":  41,
+        "SALDO":  28,
         "INÍCIO":  46000,
         "FIM":  50094,
         "NOME":  "LARA AZEVEDO SETTE",
@@ -239032,7 +239032,7 @@
     {
         "NÚMERO":  82236,
         "GRUPO":  1,
-        "SALDO":  77,
+        "SALDO":  78,
         "INÍCIO":  46011,
         "FIM":  50105,
         "NOME":  "MIRANETHY MIRANDA SILVA",
@@ -239052,9 +239052,9 @@
     {
         "NÚMERO":  82238,
         "GRUPO":  1,
-        "SALDO":  81,
+        "SALDO":  35,
         "INÍCIO":  46020,
-        "FIM":  50014,
+        "FIM":  46917,
         "NOME":  "JOSIAS MATOS DE ARAUJO",
         "TELEFONE":  "61996742828",
         "PLACA VEÍCULO":  "RES6H59"
@@ -239092,7 +239092,7 @@
     {
         "NÚMERO":  82242,
         "GRUPO":  1,
-        "SALDO":  116,
+        "SALDO":  77,
         "INÍCIO":  45953,
         "FIM":  46950,
         "NOME":  "MONICA CRISTINA CALLAI",
@@ -239102,9 +239102,9 @@
     {
         "NÚMERO":  82243,
         "GRUPO":  1,
-        "SALDO":  6,
+        "SALDO":  16,
         "INÍCIO":  45978,
-        "FIM":  46775,
+        "FIM":  48773,
         "NOME":  "CÂNDIDA NIUTELLE",
         "TELEFONE":  "61981220542",
         "PLACA VEÍCULO":  "JHXGA81"
@@ -239112,7 +239112,7 @@
     {
         "NÚMERO":  82244,
         "GRUPO":  1,
-        "SALDO":  53,
+        "SALDO":  40,
         "INÍCIO":  46021,
         "FIM":  47018,
         "NOME":  "CARLOS ALBERTO",
@@ -239132,7 +239132,7 @@
     {
         "NÚMERO":  82246,
         "GRUPO":  1,
-        "SALDO":  48,
+        "SALDO":  35,
         "INÍCIO":  45970,
         "FIM":  50064,
         "NOME":  "VIVIAN NOGUEIRA DE CASTRO (R$100,00)",
@@ -239162,7 +239162,7 @@
     {
         "NÚMERO":  82249,
         "GRUPO":  1,
-        "SALDO":  69,
+        "SALDO":  35,
         "INÍCIO":  45984,
         "FIM":  49878,
         "NOME":  "RODRIGO GOMES R$100,00",
@@ -239172,9 +239172,9 @@
     {
         "NÚMERO":  82250,
         "GRUPO":  1,
-        "SALDO":  49,
+        "SALDO":  54,
         "INÍCIO":  45971,
-        "FIM":  46868,
+        "FIM":  47867,
         "NOME":  "ESTEVÃO AMORESE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -239182,9 +239182,9 @@
     {
         "NÚMERO":  82251,
         "GRUPO":  1,
-        "SALDO":  12,
+        "SALDO":  78,
         "INÍCIO":  46012,
-        "FIM":  50106,
+        "FIM":  47009,
         "NOME":  "KONL MOTSANATO(R$100,00)",
         "TELEFONE":  "61991766471",
         "PLACA VEÍCULO":  "SGN3EST"
@@ -239192,7 +239192,7 @@
     {
         "NÚMERO":  82252,
         "GRUPO":  1,
-        "SALDO":  67,
+        "SALDO":  15,
         "INÍCIO":  45939,
         "FIM":  50033,
         "NOME":  "LUCAS SILVA PAZ RESENDE",
@@ -239202,7 +239202,7 @@
     {
         "NÚMERO":  82253,
         "GRUPO":  1,
-        "SALDO":  42,
+        "SALDO":  29,
         "INÍCIO":  45937,
         "FIM":  47933,
         "NOME":  "SOLANGE GUIMARÃES COSTA",
@@ -239232,7 +239232,7 @@
     {
         "NÚMERO":  82256,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  80,
         "INÍCIO":  45935,
         "FIM":  50029,
         "NOME":  "MAX KOPPER",
@@ -239242,7 +239242,7 @@
     {
         "NÚMERO":  82257,
         "GRUPO":  1,
-        "SALDO":  34,
+        "SALDO":  95,
         "INÍCIO":  45935,
         "FIM":  47931,
         "NOME":  "LUÍS GUSTAVO FERREIRA",
@@ -239255,14 +239255,14 @@
         "SALDO":  33,
         "INÍCIO":  45934,
         "FIM":  49928,
-        "NOME":  "ATUALIZAÇÃO DE CADASTRO",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
+        "NOME":  "BRUNO BRIGIDO",
+        "TELEFONE":  "61999992403",
+        "PLACA VEÍCULO":  "QSP2E86"
     },
     {
         "NÚMERO":  82259,
         "GRUPO":  1,
-        "SALDO":  67,
+        "SALDO":  54,
         "INÍCIO":  45932,
         "FIM":  47828,
         "NOME":  "HELIO MEIRA DE SÁ",
@@ -239522,7 +239522,7 @@
     {
         "NÚMERO":  82285,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  6,
         "INÍCIO":  45132,
         "FIM":  48127,
         "NOME":  "paulo renato centeno holvorcem",
@@ -239752,7 +239752,7 @@
     {
         "NÚMERO":  82308,
         "GRUPO":  1,
-        "SALDO":  120,
+        "SALDO":  56,
         "INÍCIO":  45586,
         "FIM":  49580,
         "NOME":  "CHRISTIANE ALMEIDA",
@@ -239822,7 +239822,7 @@
     {
         "NÚMERO":  82315,
         "GRUPO":  1,
-        "SALDO":  123,
+        "SALDO":  85,
         "INÍCIO":  45809,
         "FIM":  47805,
         "NOME":  "Maria Augusta Oliveira Figueiredo",
@@ -239932,7 +239932,7 @@
     {
         "NÚMERO":  82326,
         "GRUPO":  1,
-        "SALDO":  92,
+        "SALDO":  40,
         "INÍCIO":  45487,
         "FIM":  49481,
         "NOME":  "DIANA ARAUJO",
@@ -240062,7 +240062,7 @@
     {
         "NÚMERO":  82340,
         "GRUPO":  1,
-        "SALDO":  110,
+        "SALDO":  19,
         "INÍCIO":  46101,
         "FIM":  50195,
         "NOME":  "INDENISE VIEIRA",
@@ -240072,9 +240072,9 @@
     {
         "NÚMERO":  82341,
         "GRUPO":  1,
-        "SALDO":  67,
+        "SALDO":  77,
         "INÍCIO":  45647,
-        "FIM":  46544,
+        "FIM":  47543,
         "NOME":  "Laisa V. Freire",
         "TELEFONE":  "61 9 9556-5120",
         "PLACA VEÍCULO":  "PAG 0876"
@@ -240282,7 +240282,7 @@
     {
         "NÚMERO":  82362,
         "GRUPO":  1,
-        "SALDO":  28,
+        "SALDO":  15,
         "INÍCIO":  44901,
         "FIM":  48995,
         "NOME":  "Monica Oliveira",
@@ -240392,9 +240392,9 @@
     {
         "NÚMERO":  82373,
         "GRUPO":  1,
-        "SALDO":  70,
+        "SALDO":  93,
         "INÍCIO":  45870,
-        "FIM":  48865,
+        "FIM":  49864,
         "NOME":  "Raphael Gomes de Araújo",
         "TELEFONE":  "61 9 9137-6593",
         "PLACA VEÍCULO":  "KUZ 3116"
@@ -240612,7 +240612,7 @@
     {
         "NÚMERO":  82395,
         "GRUPO":  1,
-        "SALDO":  81,
+        "SALDO":  68,
         "INÍCIO":  44822,
         "FIM":  47817,
         "NOME":  "Ilda Ribeiro Peles",
@@ -240652,7 +240652,7 @@
     {
         "NÚMERO":  82399,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  67,
         "INÍCIO":  46102,
         "FIM":  47099,
         "NOME":  "Renato D Moreira",
@@ -240732,7 +240732,7 @@
     {
         "NÚMERO":  82408,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  10,
         "INÍCIO":  45942,
         "FIM":  50036,
         "NOME":  "ALICE GUSMÃO",
@@ -241112,9 +241112,9 @@
     {
         "NÚMERO":  82447,
         "GRUPO":  1,
-        "SALDO":  51,
+        "SALDO":  99,
         "INÍCIO":  46087,
-        "FIM":  47084,
+        "FIM":  48083,
         "NOME":  "VINICIUS EDUARDO SILVA PRADO",
         "TELEFONE":  "9 8114-1212",
         "PLACA VEÍCULO":  ""
@@ -241242,9 +241242,9 @@
     {
         "NÚMERO":  82460,
         "GRUPO":  1,
-        "SALDO":  47,
-        "INÍCIO":  45567,
-        "FIM":  49161,
+        "SALDO":  109,
+        "INÍCIO":  46223,
+        "FIM":  47220,
         "NOME":  "EDGAR LONGE FILHO",
         "TELEFONE":  "9 9984-7762",
         "PLACA VEÍCULO":  ""
@@ -241292,9 +241292,9 @@
     {
         "NÚMERO":  82465,
         "GRUPO":  1,
-        "SALDO":  19,
+        "SALDO":  69,
         "INÍCIO":  44914,
-        "FIM":  49008,
+        "FIM":  50007,
         "NOME":  "PAULO E IONE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -241322,9 +241322,9 @@
     {
         "NÚMERO":  82468,
         "GRUPO":  1,
-        "SALDO":  71,
+        "SALDO":  76,
         "INÍCIO":  45813,
-        "FIM":  47709,
+        "FIM":  48708,
         "NOME":  "LUCIANA PEPE BARRADAS",
         "TELEFONE":  "99982-7514",
         "PLACA VEÍCULO":  "PAQ 7978"
@@ -241522,9 +241522,9 @@
     {
         "NÚMERO":  82488,
         "GRUPO":  1,
-        "SALDO":  3,
+        "SALDO":  65,
         "INÍCIO":  45532,
-        "FIM":  46429,
+        "FIM":  47428,
         "NOME":  "TERESA CRISTINA DE LINS OLIVEIRA",
         "TELEFONE":  "9 9228-0897",
         "PLACA VEÍCULO":  "JKF 8566"
@@ -241542,9 +241542,9 @@
     {
         "NÚMERO":  82490,
         "GRUPO":  1,
-        "SALDO":  51,
-        "INÍCIO":  46025,
-        "FIM":  46822,
+        "SALDO":  59,
+        "INÍCIO":  46249,
+        "FIM":  50343,
         "NOME":  "TANIA MARIUA GONTIJO COSTA",
         "TELEFONE":  "9 9927-6039",
         "PLACA VEÍCULO":  ""
@@ -241802,7 +241802,7 @@
     {
         "NÚMERO":  82517,
         "GRUPO":  1,
-        "SALDO":  121,
+        "SALDO":  39,
         "INÍCIO":  45800,
         "FIM":  47796,
         "NOME":  "Mariza Nunes Silveira (R$50,00)",
@@ -241982,9 +241982,9 @@
     {
         "NÚMERO":  82535,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  90,
         "INÍCIO":  43365,
-        "FIM":  47359,
+        "FIM":  48358,
         "NOME":  "Maria do Carmo M. Guimarães",
         "TELEFONE":  "61 9 9963-8741",
         "PLACA VEÍCULO":  "JKJ 3210"
@@ -242452,9 +242452,9 @@
     {
         "NÚMERO":  82582,
         "GRUPO":  1,
-        "SALDO":  10,
+        "SALDO":  102,
         "INÍCIO":  45488,
-        "FIM":  48383,
+        "FIM":  46285,
         "NOME":  "Marilia G. Almeida (R$ 50,00)",
         "TELEFONE":  "61 9 9983-7639",
         "PLACA VEÍCULO":  "ODI 0108"
@@ -242772,9 +242772,9 @@
     {
         "NÚMERO":  82614,
         "GRUPO":  1,
-        "SALDO":  23,
+        "SALDO":  8,
         "INÍCIO":  45780,
-        "FIM":  47676,
+        "FIM":  48675,
         "NOME":  "LIVIA N.S PINTO",
         "TELEFONE":  "9 9981 5765",
         "PLACA VEÍCULO":  "PDD 9326"
@@ -242782,7 +242782,7 @@
     {
         "NÚMERO":  82615,
         "GRUPO":  1,
-        "SALDO":  76,
+        "SALDO":  46,
         "INÍCIO":  45390,
         "FIM":  48185,
         "NOME":  "MARIA TEREZA M.T W.",
@@ -242882,7 +242882,7 @@
     {
         "NÚMERO":  82625,
         "GRUPO":  1,
-        "SALDO":  62,
+        "SALDO":  49,
         "INÍCIO":  46059,
         "FIM":  50153,
         "NOME":  "Sérgio de Castro (R$ 50,00)",
@@ -243072,7 +243072,7 @@
     {
         "NÚMERO":  82644,
         "GRUPO":  1,
-        "SALDO":  67,
+        "SALDO":  41,
         "INÍCIO":  45673,
         "FIM":  48268,
         "NOME":  "ANA MARIA COSTA SAMPAIO MAGALHAES",
@@ -243162,7 +243162,7 @@
     {
         "NÚMERO":  82653,
         "GRUPO":  1,
-        "SALDO":  85,
+        "SALDO":  42,
         "INÍCIO":  45689,
         "FIM":  49583,
         "NOME":  "JASMIN MARTIN",
@@ -243372,9 +243372,9 @@
     {
         "NÚMERO":  82674,
         "GRUPO":  1,
-        "SALDO":  21,
+        "SALDO":  108,
         "INÍCIO":  45465,
-        "FIM":  49459,
+        "FIM":  46362,
         "NOME":  "Ivan da Costa (R$ 50,00)",
         "TELEFONE":  "61 9 8124-2307",
         "PLACA VEÍCULO":  "JHS 2391"
@@ -244012,7 +244012,7 @@
     {
         "NÚMERO":  82738,
         "GRUPO":  1,
-        "SALDO":  109,
+        "SALDO":  41,
         "INÍCIO":  45374,
         "FIM":  49368,
         "NOME":  "Cristiane A. C de Jesus",
@@ -244102,7 +244102,7 @@
     {
         "NÚMERO":  82747,
         "GRUPO":  1,
-        "SALDO":  93,
+        "SALDO":  63,
         "INÍCIO":  46094,
         "FIM":  50188,
         "NOME":  "Marcio Brandeni Lima (R$ 50,00)",
@@ -244212,7 +244212,7 @@
     {
         "NÚMERO":  82758,
         "GRUPO":  1,
-        "SALDO":  83,
+        "SALDO":  57,
         "INÍCIO":  46028,
         "FIM":  48024,
         "NOME":  "FERNANDA SANTOS ANDRADE",
@@ -244452,7 +244452,7 @@
     {
         "NÚMERO":  82782,
         "GRUPO":  1,
-        "SALDO":  31,
+        "SALDO":  18,
         "INÍCIO":  46052,
         "FIM":  50146,
         "NOME":  "DANIELA O .M FONSECA",
@@ -244472,9 +244472,9 @@
     {
         "NÚMERO":  82784,
         "GRUPO":  1,
-        "SALDO":  80,
-        "INÍCIO":  46155,
-        "FIM":  50249,
+        "SALDO":  67,
+        "INÍCIO":  46251,
+        "FIM":  50345,
         "NOME":  "Sandra Jimena A Costa Chadarro",
         "TELEFONE":  "61999772295",
         "PLACA VEÍCULO":  "PAZ 5206"
@@ -244642,7 +244642,7 @@
     {
         "NÚMERO":  82801,
         "GRUPO":  1,
-        "SALDO":  42,
+        "SALDO":  16,
         "INÍCIO":  45937,
         "FIM":  49931,
         "NOME":  "Laura Campos (R$50,00)",
@@ -245282,9 +245282,9 @@
     {
         "NÚMERO":  82865,
         "GRUPO":  1,
-        "SALDO":  24,
+        "SALDO":  72,
         "INÍCIO":  45703,
-        "FIM":  46500,
+        "FIM":  47499,
         "NOME":  "ELSA LUCIA MAIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -245652,9 +245652,9 @@
     {
         "NÚMERO":  82902,
         "GRUPO":  1,
-        "SALDO":  41,
+        "SALDO":  38,
         "INÍCIO":  46206,
-        "FIM":  50300,
+        "FIM":  48202,
         "NOME":  "JULIANA DE MIRANDA GUERRA",
         "TELEFONE":  "9 8105-5858",
         "PLACA VEÍCULO":  "PRU 3730"
@@ -245692,7 +245692,7 @@
     {
         "NÚMERO":  82906,
         "GRUPO":  1,
-        "SALDO":  59,
+        "SALDO":  20,
         "INÍCIO":  45866,
         "FIM":  49960,
         "NOME":  "BRUNO ROCHA BOTELHO",
@@ -245702,7 +245702,7 @@
     {
         "NÚMERO":  82907,
         "GRUPO":  1,
-        "SALDO":  87,
+        "SALDO":  74,
         "INÍCIO":  45282,
         "FIM":  46279,
         "NOME":  "ANTONIO ALBERTO",
@@ -245782,7 +245782,7 @@
     {
         "NÚMERO":  82915,
         "GRUPO":  1,
-        "SALDO":  70,
+        "SALDO":  18,
         "INÍCIO":  46054,
         "FIM":  49049,
         "NOME":  "Maria de Sousa Martins (50,00)",
@@ -246132,7 +246132,7 @@
     {
         "NÚMERO":  82950,
         "GRUPO":  1,
-        "SALDO":  2,
+        "SALDO":  39,
         "INÍCIO":  44550,
         "FIM":  48644,
         "NOME":  "RODRIGO F. R. ALVES",
@@ -246382,9 +246382,9 @@
     {
         "NÚMERO":  82975,
         "GRUPO":  1,
-        "SALDO":  25,
+        "SALDO":  61,
         "INÍCIO":  45517,
-        "FIM":  47513,
+        "FIM":  48512,
         "NOME":  "RAQUEL S CHIARELLI",
         "TELEFONE":  "61981347008",
         "PLACA VEÍCULO":  "PBD 2523"
@@ -246412,7 +246412,7 @@
     {
         "NÚMERO":  82978,
         "GRUPO":  1,
-        "SALDO":  86,
+        "SALDO":  100,
         "INÍCIO":  45423,
         "FIM":  49517,
         "NOME":  "RUBEM AMORESE",
@@ -246762,7 +246762,7 @@
     {
         "NÚMERO":  83013,
         "GRUPO":  1,
-        "SALDO":  71,
+        "SALDO":  33,
         "INÍCIO":  45281,
         "FIM":  49375,
         "NOME":  "Maria Jose P Rabelo e Assis Santana",
@@ -246832,9 +246832,9 @@
     {
         "NÚMERO":  83020,
         "GRUPO":  1,
-        "SALDO":  23,
+        "SALDO":  58,
         "INÍCIO":  45398,
-        "FIM":  47094,
+        "FIM":  48093,
         "NOME":  "Milene Salustiano de Ulhôa",
         "TELEFONE":  "61 9 9986-1622",
         "PLACA VEÍCULO":  "JKD 2259"
@@ -246842,9 +246842,9 @@
     {
         "NÚMERO":  83021,
         "GRUPO":  1,
-        "SALDO":  85,
+        "SALDO":  129,
         "INÍCIO":  45520,
-        "FIM":  49514,
+        "FIM":  46417,
         "NOME":  "Silvia Lins e Lincoln",
         "TELEFONE":  "61999014451",
         "PLACA VEÍCULO":  "JGQ 0201"
@@ -246905,7 +246905,7 @@
         "SALDO":  138,
         "INÍCIO":  45422,
         "FIM":  46319,
-        "NOME":  "CARLOS JORGE DA ROCHA",
+        "NOME":  "DEVOLVIDO/ CANCELADO - DESCARTE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -246925,9 +246925,9 @@
         "SALDO":  21,
         "INÍCIO":  46179,
         "FIM":  47176,
-        "NOME":  "SERGIO RACHID SAAB",
-        "TELEFONE":  "61991153396",
-        "PLACA VEÍCULO":  "ROAGA62"
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
     },
     {
         "NÚMERO":  83030,
@@ -247232,9 +247232,9 @@
     {
         "NÚMERO":  83060,
         "GRUPO":  1,
-        "SALDO":  10,
-        "INÍCIO":  45601,
-        "FIM":  47297,
+        "SALDO":  98,
+        "INÍCIO":  46247,
+        "FIM":  50341,
         "NOME":  "Denise N. Machado",
         "TELEFONE":  "61 9 8189-3960",
         "PLACA VEÍCULO":  "PBC 6076"
@@ -247512,9 +247512,9 @@
     {
         "NÚMERO":  83088,
         "GRUPO":  1,
-        "SALDO":  55,
+        "SALDO":  40,
         "INÍCIO":  45655,
-        "FIM":  49649,
+        "FIM":  46552,
         "NOME":  "NAYARA PINTO",
         "TELEFONE":  "61999685443",
         "PLACA VEÍCULO":  ""
@@ -247712,9 +247712,9 @@
     {
         "NÚMERO":  83108,
         "GRUPO":  1,
-        "SALDO":  49,
+        "SALDO":  47,
         "INÍCIO":  45768,
-        "FIM":  49662,
+        "FIM":  46565,
         "NOME":  "JAQUELINE DE SENA NUNES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -248142,9 +248142,9 @@
     {
         "NÚMERO":  83151,
         "GRUPO":  1,
-        "SALDO":  6,
+        "SALDO":  34,
         "INÍCIO":  45436,
-        "FIM":  47432,
+        "FIM":  48431,
         "NOME":  "THIAGO ZAMBONATO FREITAS LIMA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -248352,7 +248352,7 @@
     {
         "NÚMERO":  83172,
         "GRUPO":  1,
-        "SALDO":  52,
+        "SALDO":  22,
         "INÍCIO":  46002,
         "FIM":  46999,
         "NOME":  "Marcus Vinicius",
@@ -248552,7 +248552,7 @@
     {
         "NÚMERO":  83192,
         "GRUPO":  1,
-        "SALDO":  59,
+        "SALDO":  46,
         "INÍCIO":  46172,
         "FIM":  50266,
         "NOME":  "Gabriela de Athayde Dubox Bahia",
@@ -248892,7 +248892,7 @@
     {
         "NÚMERO":  83226,
         "GRUPO":  1,
-        "SALDO":  115,
+        "SALDO":  87,
         "INÍCIO":  45319,
         "FIM":  48314,
         "NOME":  "Érika Stefane de Oliveira Salustiano",
@@ -249572,7 +249572,7 @@
     {
         "NÚMERO":  83294,
         "GRUPO":  1,
-        "SALDO":  31,
+        "SALDO":  18,
         "INÍCIO":  45657,
         "FIM":  47653,
         "NOME":  "Gabriela Oliveira Telles de Vasconcellos",
@@ -249692,9 +249692,9 @@
     {
         "NÚMERO":  83306,
         "GRUPO":  1,
-        "SALDO":  102,
+        "SALDO":  82,
         "INÍCIO":  46003,
-        "FIM":  46800,
+        "FIM":  47799,
         "NOME":  "YAMA SENNA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -249902,7 +249902,7 @@
     {
         "NÚMERO":  83328,
         "GRUPO":  1,
-        "SALDO":  97,
+        "SALDO":  45,
         "INÍCIO":  46160,
         "FIM":  48156,
         "NOME":  "JARBAS CABRAL F.",
@@ -250292,7 +250292,7 @@
     {
         "NÚMERO":  83367,
         "GRUPO":  1,
-        "SALDO":  44,
+        "SALDO":  14,
         "INÍCIO":  45517,
         "FIM":  48512,
         "NOME":  "ALEXANDRE H MIOSSO",
@@ -250312,7 +250312,7 @@
     {
         "NÚMERO":  83369,
         "GRUPO":  1,
-        "SALDO":  120,
+        "SALDO":  42,
         "INÍCIO":  45584,
         "FIM":  48479,
         "NOME":  "CAROLINE DE C.",
@@ -250322,9 +250322,9 @@
     {
         "NÚMERO":  83370,
         "GRUPO":  1,
-        "SALDO":  43,
+        "SALDO":  104,
         "INÍCIO":  45605,
-        "FIM":  47401,
+        "FIM":  48400,
         "NOME":  "ANAINA C.",
         "TELEFONE":  "61996589653",
         "PLACA VEÍCULO":  ""
@@ -250552,7 +250552,7 @@
     {
         "NÚMERO":  83395,
         "GRUPO":  1,
-        "SALDO":  92,
+        "SALDO":  58,
         "INÍCIO":  45982,
         "FIM":  47978,
         "NOME":  "Vinicius de Oliveira Lima (R$ 50,00)",
@@ -251182,7 +251182,7 @@
     {
         "NÚMERO":  83458,
         "GRUPO":  1,
-        "SALDO":  40,
+        "SALDO":  2,
         "INÍCIO":  45451,
         "FIM":  49545,
         "NOME":  "WAGNER MARTINS DE MORAIS",
@@ -251272,7 +251272,7 @@
     {
         "NÚMERO":  83467,
         "GRUPO":  1,
-        "SALDO":  5,
+        "SALDO":  79,
         "INÍCIO":  46062,
         "FIM":  50156,
         "NOME":  "ALEXANDRE ALVES",
@@ -251382,9 +251382,9 @@
     {
         "NÚMERO":  83478,
         "GRUPO":  1,
-        "SALDO":  84,
-        "INÍCIO":  45423,
-        "FIM":  49217,
+        "SALDO":  94,
+        "INÍCIO":  46240,
+        "FIM":  50334,
         "NOME":  "RIANNI BERTOLDO",
         "TELEFONE":  "9 9224-2025",
         "PLACA VEÍCULO":  "PAU 5779"
@@ -251422,9 +251422,9 @@
     {
         "NÚMERO":  83482,
         "GRUPO":  1,
-        "SALDO":  51,
+        "SALDO":  100,
         "INÍCIO":  45562,
-        "FIM":  48357,
+        "FIM":  49356,
         "NOME":  "Rodrigo del Forge (R$ 50,00)",
         "TELEFONE":  "61 9 9202-7568",
         "PLACA VEÍCULO":  "PAK 0630"
@@ -251442,7 +251442,7 @@
     {
         "NÚMERO":  83484,
         "GRUPO":  1,
-        "SALDO":  70,
+        "SALDO":  37,
         "INÍCIO":  45737,
         "FIM":  47733,
         "NOME":  "ANDRE MANZONI",
@@ -251682,7 +251682,7 @@
     {
         "NÚMERO":  88713,
         "GRUPO":  1,
-        "SALDO":  58,
+        "SALDO":  32,
         "INÍCIO":  46120,
         "FIM":  48116,
         "NOME":  "GUILHERME MARQUES FENSTERSEIFER",
@@ -253953,8 +253953,8 @@
         "NÚMERO":  90226,
         "GRUPO":  3,
         "SALDO":  34,
-        "INÍCIO":  45915,
-        "FIM":  49092,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "PAULO CESAR VECCHI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -256513,8 +256513,8 @@
         "NÚMERO":  90482,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46072,
-        "FIM":  46252,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "Rita de Cassia de Andrade Reis Mota",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -258213,8 +258213,8 @@
         "NÚMERO":  90652,
         "GRUPO":  3,
         "SALDO":  4,
-        "INÍCIO":  46028,
-        "FIM":  46208,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "RENATO VIEIRA DE FARIA",
         "TELEFONE":  "61 9 9909-6232",
         "PLACA VEÍCULO":  ""
@@ -265402,7 +265402,7 @@
     {
         "NÚMERO":  91371,
         "GRUPO":  3,
-        "SALDO":  49,
+        "SALDO":  36,
         "INÍCIO":  46160,
         "FIM":  46340,
         "NOME":  "RENATA VERMELHO B.",
@@ -266625,7 +266625,7 @@
         "SALDO":  4,
         "INÍCIO":  46065,
         "FIM":  46245,
-        "NOME":  "Claudia Lopes Pereira Lourenco de Almeida",
+        "NOME":  "DEVOLVIDO/ CANCELADO - DESCARTE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -267572,7 +267572,7 @@
     {
         "NÚMERO":  91588,
         "GRUPO":  3,
-        "SALDO":  4,
+        "SALDO":  0,
         "INÍCIO":  46183,
         "FIM":  46363,
         "NOME":  "MARILZA SATYRO DE MEDEIROS",
@@ -267913,8 +267913,8 @@
         "NÚMERO":  91622,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46178,
-        "FIM":  46358,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "Natalia de Oliveira Lima",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -275635,8 +275635,8 @@
         "SALDO":  20,
         "INÍCIO":  46216,
         "FIM":  46396,
-        "NOME":  "CHARLES LUSTOSA SILVESTRE",
-        "TELEFONE":  "61 9 9994-9944",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
+        "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
     {
@@ -276672,9 +276672,9 @@
     {
         "NÚMERO":  92503,
         "GRUPO":  3,
-        "SALDO":  59,
-        "INÍCIO":  46207,
-        "FIM":  46387,
+        "SALDO":  30,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "Patricia Maia",
         "TELEFONE":  "61 992608496",
         "PLACA VEÍCULO":  "PAS-5661"
@@ -276753,9 +276753,9 @@
         "NÚMERO":  92511,
         "GRUPO":  3,
         "SALDO":  1,
-        "INÍCIO":  46055,
-        "FIM":  46235,
-        "NOME":  "GLAUCE MEDEIROS MENIN",
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "RICARDO DA COSTA MARTINELLI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -278683,8 +278683,8 @@
         "NÚMERO":  92707,
         "GRUPO":  3,
         "SALDO":  24,
-        "INÍCIO":  46043,
-        "FIM":  47222,
+        "INÍCIO":  46247,
+        "FIM":  46427,
         "NOME":  "MARIANA OZAKI MARRA DA COSTA",
         "TELEFONE":  "99816-1088",
         "PLACA VEÍCULO":  ""
@@ -279363,8 +279363,8 @@
         "NÚMERO":  92775,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46035,
-        "FIM":  46215,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "REGINA CELIA DIAS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -281592,9 +281592,9 @@
     {
         "NÚMERO":  92999,
         "GRUPO":  3,
-        "SALDO":  43,
-        "INÍCIO":  46212,
-        "FIM":  46392,
+        "SALDO":  30,
+        "INÍCIO":  46219,
+        "FIM":  46399,
         "NOME":  "PATRICIA GONÇALVES DE CARVALHO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -283754,7 +283754,7 @@
         "GRUPO":  3,
         "SALDO":  6,
         "INÍCIO":  46217,
-        "FIM":  46397,
+        "FIM":  47396,
         "NOME":  "Raquel Candido de Moura",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -284992,9 +284992,9 @@
     {
         "NÚMERO":  93339,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46065,
-        "FIM":  46245,
+        "SALDO":  35,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "RAISSA MARTINS PINHEIRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -285823,8 +285823,8 @@
         "NÚMERO":  93422,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46056,
-        "FIM":  46236,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "Loreny Gimenes Giugliano",
         "TELEFONE":  "61 9 9981-0154",
         "PLACA VEÍCULO":  ""
@@ -286933,8 +286933,8 @@
         "NÚMERO":  93534,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46211,
-        "FIM":  46391,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "CARLOS ALBERTO ROSAL DE AVILA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -286993,8 +286993,8 @@
         "NÚMERO":  93540,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46018,
-        "FIM":  46198,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "MARIA VICTORIA LINS PEDROSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -288965,7 +288965,7 @@
         "SALDO":  3,
         "INÍCIO":  45754,
         "FIM":  45934,
-        "NOME":  "JULIA FERREIRA DE MESQUITA",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -289643,8 +289643,8 @@
         "NÚMERO":  93806,
         "GRUPO":  3,
         "SALDO":  10,
-        "INÍCIO":  46043,
-        "FIM":  46223,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "THIAGO SILVA SERRAT DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -290943,8 +290943,8 @@
         "NÚMERO":  93937,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46051,
-        "FIM":  46231,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "Livia Gisele",
         "TELEFONE":  "9 8407-6466",
         "PLACA VEÍCULO":  ""
@@ -292215,7 +292215,7 @@
         "SALDO":  0,
         "INÍCIO":  45860,
         "FIM":  46040,
-        "NOME":  "ANTONIO JORGE SOARES DE SOUZA",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -293212,9 +293212,9 @@
     {
         "NÚMERO":  94166,
         "GRUPO":  3,
-        "SALDO":  13,
+        "SALDO":  24,
         "INÍCIO":  46156,
-        "FIM":  47335,
+        "FIM":  48334,
         "NOME":  "DENISE LOPES BEZERRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -293543,8 +293543,8 @@
         "NÚMERO":  94199,
         "GRUPO":  3,
         "SALDO":  84,
-        "INÍCIO":  46181,
-        "FIM":  46361,
+        "INÍCIO":  46219,
+        "FIM":  46399,
         "NOME":  "CAIO GUIMARAES MARQUES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -293593,8 +293593,8 @@
         "NÚMERO":  94204,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45959,
-        "FIM":  46139,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "ANA REGINA SALGADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -294673,8 +294673,8 @@
         "NÚMERO":  94312,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45980,
-        "FIM":  46160,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "MARINA MONTE MOR DAVID PONS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -295013,8 +295013,8 @@
         "NÚMERO":  94346,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46095,
-        "FIM":  47274,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "MARINA BATISTA KAMINSKI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -295163,8 +295163,8 @@
         "NÚMERO":  94361,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46049,
-        "FIM":  46229,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "JULIANO ACCIOLY T.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -295283,8 +295283,8 @@
         "NÚMERO":  94373,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45960,
-        "FIM":  46140,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "ESTELA RIEHL DE MAGALHAES ARRUDA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -295413,8 +295413,8 @@
         "NÚMERO":  94386,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46049,
-        "FIM":  46229,
+        "INÍCIO":  46243,
+        "FIM":  47422,
         "NOME":  "JOSIANNE DE MENEZES LIMA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -295682,9 +295682,9 @@
     {
         "NÚMERO":  94414,
         "GRUPO":  3,
-        "SALDO":  1,
+        "SALDO":  21,
         "INÍCIO":  46189,
-        "FIM":  46369,
+        "FIM":  47368,
         "NOME":  "JOAO PAULO SACAKURA MARQUES LIMA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -296282,9 +296282,9 @@
     {
         "NÚMERO":  94476,
         "GRUPO":  3,
-        "SALDO":  7,
+        "SALDO":  15,
         "INÍCIO":  45516,
-        "FIM":  47694,
+        "FIM":  46595,
         "NOME":  "GABRIEL GUIMARAES SOBRAL",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -296502,9 +296502,9 @@
     {
         "NÚMERO":  94498,
         "GRUPO":  3,
-        "SALDO":  12,
+        "SALDO":  6,
         "INÍCIO":  46125,
-        "FIM":  48303,
+        "FIM":  49302,
         "NOME":  "LIANA APARECIDA DE ARAUJO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -296572,9 +296572,9 @@
     {
         "NÚMERO":  94505,
         "GRUPO":  3,
-        "SALDO":  7,
+        "SALDO":  44,
         "INÍCIO":  46175,
-        "FIM":  46355,
+        "FIM":  47354,
         "NOME":  "BRUNO CESAR GONÇALVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -296802,7 +296802,7 @@
     {
         "NÚMERO":  94528,
         "GRUPO":  3,
-        "SALDO":  13,
+        "SALDO":  0,
         "INÍCIO":  46160,
         "FIM":  46340,
         "NOME":  "HELCIA TORRES DOS SANTOS",
@@ -297785,7 +297785,7 @@
         "SALDO":  0,
         "INÍCIO":  46196,
         "FIM":  46376,
-        "NOME":  "ELIZABETH MENDES CARDOSO",
+        "NOME":  "CANCELADO QRA FEZ  2 VIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -298353,8 +298353,8 @@
         "NÚMERO":  94684,
         "GRUPO":  3,
         "SALDO":  14,
-        "INÍCIO":  46065,
-        "FIM":  46245,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "ANDRE CARVALHO DE ROURE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -299213,8 +299213,8 @@
         "NÚMERO":  94770,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46174,
-        "FIM":  46354,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "ALCINDO SARDINHA BRAZ",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -299583,8 +299583,8 @@
         "NÚMERO":  94807,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46147,
-        "FIM":  46327,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "CARLOS ROBERTO ALVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -299722,7 +299722,7 @@
     {
         "NÚMERO":  94821,
         "GRUPO":  3,
-        "SALDO":  45,
+        "SALDO":  15,
         "INÍCIO":  46108,
         "FIM":  48286,
         "NOME":  "VIRGINIA GUTMACHER GALVAO BUENO WADHY REBEHY",
@@ -299763,8 +299763,8 @@
         "NÚMERO":  94825,
         "GRUPO":  3,
         "SALDO":  3,
-        "INÍCIO":  46104,
-        "FIM":  47283,
+        "INÍCIO":  46250,
+        "FIM":  46430,
         "NOME":  "STEFANE DO VALE CANUTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -299813,8 +299813,8 @@
         "NÚMERO":  94830,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46178,
-        "FIM":  46358,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "RICARDO ALLAN LIMA DE MEDEIROS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -300243,8 +300243,8 @@
         "NÚMERO":  94873,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  44683,
-        "FIM":  45083,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "DANIELLA COUTINHO FREITAS DE ALMEIDA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -300655,7 +300655,7 @@
         "SALDO":  13,
         "INÍCIO":  46137,
         "FIM":  46317,
-        "NOME":  "SOFIA COSTA CARVALHO",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -300863,10 +300863,10 @@
         "NÚMERO":  94935,
         "GRUPO":  3,
         "SALDO":  45,
-        "INÍCIO":  46207,
-        "FIM":  47386,
-        "NOME":  "JOSE THEODORO",
-        "TELEFONE":  "98105-1235",
+        "INÍCIO":  46245,
+        "FIM":  46425,
+        "NOME":  "CANCELADO QRA FEZ OUTRO - DESCARTE",
+        "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
     {
@@ -300935,7 +300935,7 @@
         "SALDO":  0,
         "INÍCIO":  45022,
         "FIM":  45202,
-        "NOME":  "EDUARDO FELIPE CARNEIRO DE CAMPOS",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -301083,8 +301083,8 @@
         "NÚMERO":  94957,
         "GRUPO":  3,
         "SALDO":  1,
-        "INÍCIO":  46177,
-        "FIM":  46357,
+        "INÍCIO":  46243,
+        "FIM":  46423,
         "NOME":  "ANTONIO MATOSO FILHO",
         "TELEFONE":  "99292-6422",
         "PLACA VEÍCULO":  ""
@@ -301313,8 +301313,8 @@
         "NÚMERO":  94980,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46050,
-        "FIM":  46230,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "THIAGO VAZ DE MELLO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -301913,8 +301913,8 @@
         "NÚMERO":  95041,
         "GRUPO":  3,
         "SALDO":  25,
-        "INÍCIO":  46139,
-        "FIM":  46319,
+        "INÍCIO":  46240,
+        "FIM":  46420,
         "NOME":  "CINTHIA VIDAL SARAIVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -302035,7 +302035,7 @@
         "SALDO":  20,
         "INÍCIO":  44782,
         "FIM":  45182,
-        "NOME":  "ANNE VALERIA ALBERNAZ JORDAO",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -302635,7 +302635,7 @@
         "SALDO":  9,
         "INÍCIO":  46210,
         "FIM":  46390,
-        "NOME":  "MARIA LUISA CANDOTTI",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -303153,8 +303153,8 @@
         "NÚMERO":  95166,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46041,
-        "FIM":  46221,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "GEISA TOLLER CORREIA ROMÃO",
         "TELEFONE":  "61999385522",
         "PLACA VEÍCULO":  ""
@@ -303192,9 +303192,9 @@
     {
         "NÚMERO":  95170,
         "GRUPO":  3,
-        "SALDO":  4,
-        "INÍCIO":  45922,
-        "FIM":  46102,
+        "SALDO":  0,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "CECILIA VIRMOND PRATES CORREIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -303223,8 +303223,8 @@
         "NÚMERO":  95173,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46084,
-        "FIM":  46264,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "HELENA TONIAL NUNES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -303273,8 +303273,8 @@
         "NÚMERO":  95178,
         "GRUPO":  3,
         "SALDO":  9,
-        "INÍCIO":  45825,
-        "FIM":  49002,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "CECILIA VIRMOND P.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -303723,8 +303723,8 @@
         "NÚMERO":  95223,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46042,
-        "FIM":  46222,
+        "INÍCIO":  46226,
+        "FIM":  46406,
         "NOME":  "JUSSARA DE MEDEIROS F.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -303825,7 +303825,7 @@
         "SALDO":  0,
         "INÍCIO":  46109,
         "FIM":  46289,
-        "NOME":  "ANGELA MARIA VIEIRA LOBO FURTADO",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -303902,9 +303902,9 @@
     {
         "NÚMERO":  95241,
         "GRUPO":  3,
-        "SALDO":  22,
+        "SALDO":  3,
         "INÍCIO":  46169,
-        "FIM":  46349,
+        "FIM":  47348,
         "NOME":  "ISABELLA SMOLKA DE FARIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -304043,8 +304043,8 @@
         "NÚMERO":  95255,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46163,
-        "FIM":  46343,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "ANA RAYANE DE MELO MOTA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -304152,7 +304152,7 @@
     {
         "NÚMERO":  95266,
         "GRUPO":  3,
-        "SALDO":  30,
+        "SALDO":  17,
         "INÍCIO":  45882,
         "FIM":  47061,
         "NOME":  "KELLEN LIVIA SANTANA",
@@ -304442,7 +304442,7 @@
     {
         "NÚMERO":  95295,
         "GRUPO":  3,
-        "SALDO":  53,
+        "SALDO":  40,
         "INÍCIO":  46199,
         "FIM":  46379,
         "NOME":  "LUIZ FELIPE BESSA SANTOS",
@@ -304493,8 +304493,8 @@
         "NÚMERO":  95300,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46162,
-        "FIM":  46342,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "KATIA GERTRUD BULLUS MELLO SCHMIDT",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -304582,7 +304582,7 @@
     {
         "NÚMERO":  95309,
         "GRUPO":  3,
-        "SALDO":  13,
+        "SALDO":  0,
         "INÍCIO":  45912,
         "FIM":  47091,
         "NOME":  "CAROLINA PEREIRA P.",
@@ -305312,9 +305312,9 @@
     {
         "NÚMERO":  95382,
         "GRUPO":  3,
-        "SALDO":  3,
+        "SALDO":  90,
         "INÍCIO":  46148,
-        "FIM":  48326,
+        "FIM":  49325,
         "NOME":  "HENRIQUE BALDUINO MACHADO MOREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -305603,8 +305603,8 @@
         "NÚMERO":  95411,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46216,
-        "FIM":  46396,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "VICTOR MANUEL MARGON MARIN",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -305733,8 +305733,8 @@
         "NÚMERO":  95424,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46214,
-        "FIM":  46394,
+        "INÍCIO":  46234,
+        "FIM":  46414,
         "NOME":  "EDUARDA ALENCAR GOMES DE CAMPOS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -306563,8 +306563,8 @@
         "NÚMERO":  95507,
         "GRUPO":  3,
         "SALDO":  9,
-        "INÍCIO":  46170,
-        "FIM":  46350,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "LUCAS SALGADO DE ALENCAR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -306843,8 +306843,8 @@
         "NÚMERO":  95535,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45798,
-        "FIM":  45978,
+        "INÍCIO":  46221,
+        "FIM":  46401,
         "NOME":  "MARCOS VINICIUS PINHEIRO DIB",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -307213,10 +307213,10 @@
         "NÚMERO":  95572,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46175,
-        "FIM":  46355,
-        "NOME":  "LUCIANA DE SOUZA PINTO ALVARENGA ROSSI",
-        "TELEFONE":  "9 8120-0051",
+        "INÍCIO":  46239,
+        "FIM":  46419,
+        "NOME":  "FREDERICO DE ARAUJO TELES FILHO",
+        "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
     {
@@ -307903,8 +307903,8 @@
         "NÚMERO":  95641,
         "GRUPO":  3,
         "SALDO":  23,
-        "INÍCIO":  46057,
-        "FIM":  46237,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "MARIA GORETH SILVA RIBEIRO GARCIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -308002,9 +308002,9 @@
     {
         "NÚMERO":  95651,
         "GRUPO":  3,
-        "SALDO":  2,
-        "INÍCIO":  45765,
-        "FIM":  46944,
+        "SALDO":  39,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "JOSE GERVASO ABRAO MEIRELES",
         "TELEFONE":  "9 9908-8500",
         "PLACA VEÍCULO":  ""
@@ -308473,8 +308473,8 @@
         "NÚMERO":  95698,
         "GRUPO":  3,
         "SALDO":  15,
-        "INÍCIO":  46097,
-        "FIM":  46277,
+        "INÍCIO":  46242,
+        "FIM":  46422,
         "NOME":  "NOEMY RISOLETA CABELEIRA DE ARAUJO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -308763,9 +308763,9 @@
         "NÚMERO":  95727,
         "GRUPO":  3,
         "SALDO":  10,
-        "INÍCIO":  46174,
-        "FIM":  46354,
-        "NOME":  "ARTHUR DE SOUZA ARAUJO",
+        "INÍCIO":  46224,
+        "FIM":  46404,
+        "NOME":  "DEVOLVIDO/ CANCELADO - DESCARTE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -309003,8 +309003,8 @@
         "NÚMERO":  95751,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46045,
-        "FIM":  46225,
+        "INÍCIO":  46242,
+        "FIM":  46422,
         "NOME":  "SUELEN SIQUEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  "SGP7C50"
@@ -309272,7 +309272,7 @@
     {
         "NÚMERO":  95778,
         "GRUPO":  3,
-        "SALDO":  109,
+        "SALDO":  28,
         "INÍCIO":  46168,
         "FIM":  47347,
         "NOME":  "FERNANDA SABINO DINIS",
@@ -309343,8 +309343,8 @@
         "NÚMERO":  95785,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46065,
-        "FIM":  46245,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "MAIRA SANTIAGO PEREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -309553,8 +309553,8 @@
         "NÚMERO":  95806,
         "GRUPO":  3,
         "SALDO":  23,
-        "INÍCIO":  46175,
-        "FIM":  46355,
+        "INÍCIO":  46240,
+        "FIM":  46420,
         "NOME":  "SALVIANA RIBEIRO DE PINHO",
         "TELEFONE":  "9 8651-7274",
         "PLACA VEÍCULO":  ""
@@ -310133,8 +310133,8 @@
         "NÚMERO":  95865,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46203,
-        "FIM":  46383,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "ISADORA RENATA BORGES DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -310223,9 +310223,9 @@
         "NÚMERO":  95874,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46055,
-        "FIM":  46235,
-        "NOME":  "RICARDO DA COSTA MARTINELLI",
+        "INÍCIO":  46238,
+        "FIM":  46418,
+        "NOME":  "GLAUCE MEDEIROS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -310332,7 +310332,7 @@
     {
         "NÚMERO":  95885,
         "GRUPO":  3,
-        "SALDO":  14,
+        "SALDO":  1,
         "INÍCIO":  46140,
         "FIM":  46320,
         "NOME":  "PRISCILLA COPPOLA DE SOUZA RODRIGUES",
@@ -310413,8 +310413,8 @@
         "NÚMERO":  95893,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46077,
-        "FIM":  46257,
+        "INÍCIO":  46220,
+        "FIM":  46400,
         "NOME":  "STAEL MOREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -310542,9 +310542,9 @@
     {
         "NÚMERO":  95906,
         "GRUPO":  3,
-        "SALDO":  11,
-        "INÍCIO":  46139,
-        "FIM":  46319,
+        "SALDO":  0,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "RAPHAELLE SIQUEIRA NOBREGA INTERAMINENSE DE CASTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -310733,8 +310733,8 @@
         "NÚMERO":  95925,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45916,
-        "FIM":  46096,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "NICOLE SOARES SOUTO GONÇALVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -310822,7 +310822,7 @@
     {
         "NÚMERO":  95934,
         "GRUPO":  3,
-        "SALDO":  36,
+        "SALDO":  10,
         "INÍCIO":  45987,
         "FIM":  49164,
         "NOME":  "CARLOS EDUARDO FEITOSA",
@@ -310865,7 +310865,7 @@
         "SALDO":  0,
         "INÍCIO":  46188,
         "FIM":  46368,
-        "NOME":  "RODRIGO ALEXANDRE DE DEUS DOMINGUES",
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -311543,9 +311543,9 @@
         "NÚMERO":  96006,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46028,
-        "FIM":  46208,
-        "NOME":  "NATALIA NUNES DA SILVEIRA",
+        "INÍCIO":  46238,
+        "FIM":  46418,
+        "NOME":  "ANTONIO MARCOS DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -312162,7 +312162,7 @@
     {
         "NÚMERO":  96069,
         "GRUPO":  3,
-        "SALDO":  82,
+        "SALDO":  30,
         "INÍCIO":  46197,
         "FIM":  47376,
         "NOME":  "RENATA SILVA PIRES",
@@ -312173,9 +312173,9 @@
         "NÚMERO":  96070,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45807,
-        "FIM":  45987,
-        "NOME":  "PEDRO HENRIQUE SILVEIRA",
+        "INÍCIO":  46251,
+        "FIM":  46431,
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -312253,8 +312253,8 @@
         "NÚMERO":  96078,
         "GRUPO":  3,
         "SALDO":  24,
-        "INÍCIO":  46209,
-        "FIM":  46389,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "BEATRIZ FARAGO AZEVEDO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -312273,8 +312273,8 @@
         "NÚMERO":  96080,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46114,
-        "FIM":  46294,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "ELISABETE BORGES TAVARES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -312332,9 +312332,9 @@
     {
         "NÚMERO":  96086,
         "GRUPO":  3,
-        "SALDO":  30,
-        "INÍCIO":  46213,
-        "FIM":  46393,
+        "SALDO":  35,
+        "INÍCIO":  46218,
+        "FIM":  47397,
         "NOME":  "JOAO CARLOS MAYER S.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -312383,8 +312383,8 @@
         "NÚMERO":  96091,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46058,
-        "FIM":  46238,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "SHANNA NOGUEIRA LIMA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -312395,7 +312395,7 @@
         "SALDO":  0,
         "INÍCIO":  45855,
         "FIM":  46035,
-        "NOME":  "PRISCILA DIAS ALVES",
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -312582,9 +312582,9 @@
     {
         "NÚMERO":  96111,
         "GRUPO":  3,
-        "SALDO":  16,
+        "SALDO":  47,
         "INÍCIO":  46211,
-        "FIM":  46391,
+        "FIM":  48389,
         "NOME":  "FERNANDA HELENA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -312832,7 +312832,7 @@
     {
         "NÚMERO":  96136,
         "GRUPO":  3,
-        "SALDO":  109,
+        "SALDO":  96,
         "INÍCIO":  46153,
         "FIM":  46333,
         "NOME":  "MARCUS ELOI DOS SANTOS",
@@ -312982,9 +312982,9 @@
     {
         "NÚMERO":  96151,
         "GRUPO":  3,
-        "SALDO":  92,
+        "SALDO":  47,
         "INÍCIO":  46205,
-        "FIM":  46385,
+        "FIM":  48383,
         "NOME":  "LAIS KHALED PORTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -313053,8 +313053,8 @@
         "NÚMERO":  96158,
         "GRUPO":  3,
         "SALDO":  6,
-        "INÍCIO":  46139,
-        "FIM":  46319,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "MARCELO GARRIDO DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -313423,9 +313423,9 @@
         "NÚMERO":  96195,
         "GRUPO":  3,
         "SALDO":  13,
-        "INÍCIO":  46161,
-        "FIM":  46341,
-        "NOME":  "FERNANDA CINTRA GOMES REZENDE",
+        "INÍCIO":  46232,
+        "FIM":  46412,
+        "NOME":  "RODRIGO NASCIMENTO BORGES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -313643,8 +313643,8 @@
         "NÚMERO":  96217,
         "GRUPO":  3,
         "SALDO":  40,
-        "INÍCIO":  46188,
-        "FIM":  46368,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "HUGO MARTINS COSTA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -313652,9 +313652,9 @@
     {
         "NÚMERO":  96218,
         "GRUPO":  3,
-        "SALDO":  40,
-        "INÍCIO":  46076,
-        "FIM":  46256,
+        "SALDO":  47,
+        "INÍCIO":  46251,
+        "FIM":  46431,
         "NOME":  "THAIS ALMEIDA NUNES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -313703,8 +313703,8 @@
         "NÚMERO":  96223,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46091,
-        "FIM":  46271,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "FABRICIO LIMA BATISTA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -313783,8 +313783,8 @@
         "NÚMERO":  96231,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46203,
-        "FIM":  46383,
+        "INÍCIO":  46251,
+        "FIM":  46431,
         "NOME":  "WALDOMIRO LUIZ",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -314102,7 +314102,7 @@
     {
         "NÚMERO":  96264,
         "GRUPO":  3,
-        "SALDO":  14,
+        "SALDO":  1,
         "INÍCIO":  46125,
         "FIM":  47304,
         "NOME":  "GABRIEL MENDES GUIMARAES",
@@ -314293,8 +314293,8 @@
         "NÚMERO":  96283,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46042,
-        "FIM":  46222,
+        "INÍCIO":  46224,
+        "FIM":  46404,
         "NOME":  "JOSE DE CASTRO NEVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -314303,8 +314303,8 @@
         "NÚMERO":  96284,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46050,
-        "FIM":  46230,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "ANA PAULA DE AQUINO DANTAS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -314432,9 +314432,9 @@
     {
         "NÚMERO":  96297,
         "GRUPO":  3,
-        "SALDO":  11,
+        "SALDO":  17,
         "INÍCIO":  46178,
-        "FIM":  49355,
+        "FIM":  47257,
         "NOME":  "ANNA BEATRIZ SANGUINETTI REGADAS DE BARROS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -314623,8 +314623,8 @@
         "NÚMERO":  96316,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46091,
-        "FIM":  46271,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "RENATA TAVARES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -314645,7 +314645,7 @@
         "SALDO":  0,
         "INÍCIO":  45548,
         "FIM":  45728,
-        "NOME":  "ANA CAROLINA CARVALHO",
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -314723,8 +314723,8 @@
         "NÚMERO":  96326,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46043,
-        "FIM":  46223,
+        "INÍCIO":  46222,
+        "FIM":  46402,
         "NOME":  "RODRIGO DA SILVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -314762,7 +314762,7 @@
     {
         "NÚMERO":  96330,
         "GRUPO":  3,
-        "SALDO":  53,
+        "SALDO":  40,
         "INÍCIO":  46181,
         "FIM":  47360,
         "NOME":  "EDUARDO RODRIGUES FERREIRA GOMES",
@@ -314953,8 +314953,8 @@
         "NÚMERO":  96349,
         "GRUPO":  3,
         "SALDO":  3,
-        "INÍCIO":  46053,
-        "FIM":  46233,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "CAUA ARAUJO DES ESSANTS",
         "TELEFONE":  "619951749949",
         "PLACA VEÍCULO":  ""
@@ -315003,8 +315003,8 @@
         "NÚMERO":  96354,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46154,
-        "FIM":  46334,
+        "INÍCIO":  46235,
+        "FIM":  46415,
         "NOME":  "NATALIA AMARAL",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -315113,8 +315113,8 @@
         "NÚMERO":  96365,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46134,
-        "FIM":  46314,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "CARLA MARIA SERENO N.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -315233,8 +315233,8 @@
         "NÚMERO":  96377,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46062,
-        "FIM":  46242,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "LAUDIR FRANSCISCO S.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -315255,7 +315255,7 @@
         "SALDO":  4,
         "INÍCIO":  46192,
         "FIM":  46372,
-        "NOME":  "ILTAMAR MENDONÇA",
+        "NOME":  "CANCELADO QRA FEZ 2° VIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -315533,8 +315533,8 @@
         "NÚMERO":  96409,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45656,
-        "FIM":  45836,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "MOEMA GARCIA PRADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -315763,8 +315763,8 @@
         "NÚMERO":  96432,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46060,
-        "FIM":  46240,
+        "INÍCIO":  46226,
+        "FIM":  46406,
         "NOME":  "LILIAM AYAKO MATSUNAGA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -315883,8 +315883,8 @@
         "NÚMERO":  96444,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46062,
-        "FIM":  46242,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "YURI DE JESUS LOPES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -315943,9 +315943,9 @@
         "NÚMERO":  96450,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46216,
-        "FIM":  46396,
-        "NOME":  "PAULO CESAR SALES",
+        "INÍCIO":  46233,
+        "FIM":  46413,
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -316362,9 +316362,9 @@
     {
         "NÚMERO":  96492,
         "GRUPO":  3,
-        "SALDO":  23,
+        "SALDO":  6,
         "INÍCIO":  45778,
-        "FIM":  46957,
+        "FIM":  47956,
         "NOME":  "MICHELLY COSTA FERREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -316552,9 +316552,9 @@
     {
         "NÚMERO":  96511,
         "GRUPO":  3,
-        "SALDO":  3,
-        "INÍCIO":  46211,
-        "FIM":  46391,
+        "SALDO":  28,
+        "INÍCIO":  46230,
+        "FIM":  47309,
         "NOME":  "RUTE DA SILVA MONTINO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -316645,7 +316645,7 @@
         "SALDO":  0,
         "INÍCIO":  45712,
         "FIM":  45892,
-        "NOME":  "ANDRESSA DE SOUSA E SILVA",
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -316713,8 +316713,8 @@
         "NÚMERO":  96527,
         "GRUPO":  3,
         "SALDO":  49,
-        "INÍCIO":  45901,
-        "FIM":  47080,
+        "INÍCIO":  46244,
+        "FIM":  46424,
         "NOME":  "PRISCILA DIAS ALVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -316735,7 +316735,7 @@
         "SALDO":  0,
         "INÍCIO":  45625,
         "FIM":  45805,
-        "NOME":  "ROBERTO VIEIRA",
+        "NOME":  "DEVOLVIDO / CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -316773,8 +316773,8 @@
         "NÚMERO":  96533,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46205,
-        "FIM":  46385,
+        "INÍCIO":  46250,
+        "FIM":  46430,
         "NOME":  "LUIZ FERNANDO PEREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -316983,8 +316983,8 @@
         "NÚMERO":  96554,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46064,
-        "FIM":  46244,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "JOAO HENRIQUE RAMOS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -316993,8 +316993,8 @@
         "NÚMERO":  96555,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46191,
-        "FIM":  46371,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "THAISA JULIANA SOUSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -317023,8 +317023,8 @@
         "NÚMERO":  96558,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46203,
-        "FIM":  46383,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "IVONE DUQUE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -317153,8 +317153,8 @@
         "NÚMERO":  96571,
         "GRUPO":  3,
         "SALDO":  15,
-        "INÍCIO":  46057,
-        "FIM":  46237,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "MATHEUS CARVALHO B.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -317353,8 +317353,8 @@
         "NÚMERO":  96591,
         "GRUPO":  3,
         "SALDO":  12,
-        "INÍCIO":  45840,
-        "FIM":  46020,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "SANDRA CRISTINA ALVES F.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -317562,9 +317562,9 @@
     {
         "NÚMERO":  96612,
         "GRUPO":  3,
-        "SALDO":  13,
-        "INÍCIO":  46057,
-        "FIM":  46237,
+        "SALDO":  33,
+        "INÍCIO":  46238,
+        "FIM":  47417,
         "NOME":  "LUCIANA OLIVEIRA DE ALMEIDA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -317632,7 +317632,7 @@
     {
         "NÚMERO":  96619,
         "GRUPO":  3,
-        "SALDO":  97,
+        "SALDO":  84,
         "INÍCIO":  45833,
         "FIM":  48011,
         "NOME":  "EDGARDO GARCIA",
@@ -317653,8 +317653,8 @@
         "NÚMERO":  96621,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46038,
-        "FIM":  46218,
+        "INÍCIO":  46219,
+        "FIM":  46399,
         "NOME":  "FLAVIA MOREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -317913,8 +317913,8 @@
         "NÚMERO":  96647,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46049,
-        "FIM":  46229,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "JOSE ROBERTO NEVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -318233,8 +318233,8 @@
         "NÚMERO":  96680,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46183,
-        "FIM":  46363,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "RAPHAEL COSTA FRANCO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -318853,8 +318853,8 @@
         "NÚMERO":  96743,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45209,
-        "FIM":  45389,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "FERNANDO LUCAS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -318903,8 +318903,8 @@
         "NÚMERO":  96748,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46213,
-        "FIM":  46393,
+        "INÍCIO":  46220,
+        "FIM":  46400,
         "NOME":  "MICHAELLA AIRES XAVIER",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -319102,9 +319102,9 @@
     {
         "NÚMERO":  96768,
         "GRUPO":  3,
-        "SALDO":  51,
-        "INÍCIO":  45999,
-        "FIM":  46179,
+        "SALDO":  38,
+        "INÍCIO":  46228,
+        "FIM":  46408,
         "NOME":  "RENATA BARROS G.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -319112,7 +319112,7 @@
     {
         "NÚMERO":  96769,
         "GRUPO":  3,
-        "SALDO":  0,
+        "SALDO":  44,
         "INÍCIO":  46189,
         "FIM":  46369,
         "NOME":  "THAIS BARROS",
@@ -319233,8 +319233,8 @@
         "NÚMERO":  96781,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45655,
-        "FIM":  45835,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "LUCAS DE OLIVEIRA C.",
         "TELEFONE":  "61982088506",
         "PLACA VEÍCULO":  ""
@@ -319503,8 +319503,8 @@
         "NÚMERO":  96808,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46063,
-        "FIM":  46243,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "LIVIA PEREIRA COQUEIRO",
         "TELEFONE":  "61984225932",
         "PLACA VEÍCULO":  ""
@@ -319773,8 +319773,8 @@
         "NÚMERO":  96835,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46036,
-        "FIM":  46216,
+        "INÍCIO":  46244,
+        "FIM":  46424,
         "NOME":  "RICARDO LIVIO SANTOS MARQUES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -319782,7 +319782,7 @@
     {
         "NÚMERO":  96837,
         "GRUPO":  3,
-        "SALDO":  19,
+        "SALDO":  93,
         "INÍCIO":  45971,
         "FIM":  47150,
         "NOME":  "MARIANA QUEIROZ BORGES DE ANDRADE",
@@ -319832,9 +319832,9 @@
     {
         "NÚMERO":  96842,
         "GRUPO":  3,
-        "SALDO":  27,
-        "INÍCIO":  46032,
-        "FIM":  49209,
+        "SALDO":  39,
+        "INÍCIO":  46230,
+        "FIM":  47409,
         "NOME":  "CECILIA CARUCIO SOLYMOSSY",
         "TELEFONE":  "61993049294",
         "PLACA VEÍCULO":  ""
@@ -319845,7 +319845,7 @@
         "SALDO":  0,
         "INÍCIO":  46088,
         "FIM":  46268,
-        "NOME":  "RICARDO DANTAS E.",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -320062,9 +320062,9 @@
     {
         "NÚMERO":  96865,
         "GRUPO":  3,
-        "SALDO":  3,
+        "SALDO":  40,
         "INÍCIO":  46210,
-        "FIM":  46390,
+        "FIM":  47389,
         "NOME":  "LUIZA BATISTA JUNQUEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -320103,8 +320103,8 @@
         "NÚMERO":  96869,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46064,
-        "FIM":  46244,
+        "INÍCIO":  46244,
+        "FIM":  46424,
         "NOME":  "PIETRA ORTEGA TOFFOLI",
         "TELEFONE":  "61992396113",
         "PLACA VEÍCULO":  ""
@@ -320553,8 +320553,8 @@
         "NÚMERO":  96915,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46004,
-        "FIM":  46184,
+        "INÍCIO":  46234,
+        "FIM":  46414,
         "NOME":  "DANIEL FERREIRA S.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -320733,8 +320733,8 @@
         "NÚMERO":  96933,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46136,
-        "FIM":  46316,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "MIRNA REGO MELO M.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -320803,8 +320803,8 @@
         "NÚMERO":  96940,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46028,
-        "FIM":  46208,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "ANDRÉ MOREIRA BORDINHON",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -320903,8 +320903,8 @@
         "NÚMERO":  96950,
         "GRUPO":  3,
         "SALDO":  32,
-        "INÍCIO":  45831,
-        "FIM":  48009,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "ROSANA LOBO SOARES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -320943,8 +320943,8 @@
         "NÚMERO":  96954,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45897,
-        "FIM":  46077,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "WILLIAM ROBESPIERRE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -321175,16 +321175,16 @@
         "SALDO":  0,
         "INÍCIO":  46146,
         "FIM":  46326,
-        "NOME":  "VICTOR BANDEIRA",
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
     {
         "NÚMERO":  96979,
         "GRUPO":  3,
-        "SALDO":  88,
-        "INÍCIO":  46193,
-        "FIM":  47372,
+        "SALDO":  80,
+        "INÍCIO":  46225,
+        "FIM":  47404,
         "NOME":  "CAROLINE NERY E M.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -321253,8 +321253,8 @@
         "NÚMERO":  96986,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46196,
-        "FIM":  46376,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "MATEUS CORREA DE CAMARGO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -321372,9 +321372,9 @@
     {
         "NÚMERO":  96999,
         "GRUPO":  3,
-        "SALDO":  29,
-        "INÍCIO":  46202,
-        "FIM":  49379,
+        "SALDO":  24,
+        "INÍCIO":  46247,
+        "FIM":  48425,
         "NOME":  "Clarissa Mendes",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -321393,8 +321393,8 @@
         "NÚMERO":  97001,
         "GRUPO":  3,
         "SALDO":  4,
-        "INÍCIO":  46190,
-        "FIM":  46370,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "SAMUEL ALVES NASCIMENTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -321493,8 +321493,8 @@
         "NÚMERO":  97011,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46019,
-        "FIM":  46199,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "EVARISTO AUGUSTO PINHEIRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -321793,8 +321793,8 @@
         "NÚMERO":  97041,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46055,
-        "FIM":  46235,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "NATALIA NUNES DA SILVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -321953,8 +321953,8 @@
         "NÚMERO":  97057,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46185,
-        "FIM":  46365,
+        "INÍCIO":  46242,
+        "FIM":  46422,
         "NOME":  "ALINE CRISTINA GIUSTI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -321992,7 +321992,7 @@
     {
         "NÚMERO":  97061,
         "GRUPO":  3,
-        "SALDO":  37,
+        "SALDO":  24,
         "INÍCIO":  46050,
         "FIM":  47229,
         "NOME":  "EDUARDO SOARES TANZARELLA",
@@ -322032,9 +322032,9 @@
     {
         "NÚMERO":  97066,
         "GRUPO":  3,
-        "SALDO":  34,
+        "SALDO":  52,
         "INÍCIO":  46204,
-        "FIM":  46384,
+        "FIM":  47383,
         "NOME":  "MARCIA GOMES DE SOUSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322083,8 +322083,8 @@
         "NÚMERO":  97071,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46216,
-        "FIM":  46396,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "VINICIUS GOULART CURY CORREA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322165,7 +322165,7 @@
         "SALDO":  47,
         "INÍCIO":  46085,
         "FIM":  46265,
-        "NOME":  "HÉLIA DENISE CAVALLEIRO DE MACEDO",
+        "NOME":  "HÉLIA DENISE/ CANCELADO QRA FEZ 2 VIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -322203,9 +322203,9 @@
         "NÚMERO":  97083,
         "GRUPO":  3,
         "SALDO":  29,
-        "INÍCIO":  46161,
-        "FIM":  46341,
-        "NOME":  "CARLOS EMANOEL DA COSTA GREENHALGH",
+        "INÍCIO":  46247,
+        "FIM":  46427,
+        "NOME":  "CARLA DE FRANCA SAMPAIO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -322223,8 +322223,8 @@
         "NÚMERO":  97085,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46137,
-        "FIM":  46317,
+        "INÍCIO":  46219,
+        "FIM":  46399,
         "NOME":  "PABLO COELHO FERREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322293,8 +322293,8 @@
         "NÚMERO":  97092,
         "GRUPO":  3,
         "SALDO":  18,
-        "INÍCIO":  46039,
-        "FIM":  46219,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "MURILO GALVÃO GUIOTTI",
         "TELEFONE":  "61981794848",
         "PLACA VEÍCULO":  ""
@@ -322432,9 +322432,9 @@
     {
         "NÚMERO":  97106,
         "GRUPO":  3,
-        "SALDO":  12,
+        "SALDO":  6,
         "INÍCIO":  46181,
-        "FIM":  47360,
+        "FIM":  48359,
         "NOME":  "CINTIA COSTA PEREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322452,9 +322452,9 @@
     {
         "NÚMERO":  97108,
         "GRUPO":  3,
-        "SALDO":  49,
+        "SALDO":  111,
         "INÍCIO":  46041,
-        "FIM":  49218,
+        "FIM":  50217,
         "NOME":  "FILIPE SILVA E MOURA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322483,8 +322483,8 @@
         "NÚMERO":  97111,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46036,
-        "FIM":  46216,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "ERIKA MANGILLANDRE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322493,8 +322493,8 @@
         "NÚMERO":  97112,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46182,
-        "FIM":  46362,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "VICTOR FALCÃO C.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322533,8 +322533,8 @@
         "NÚMERO":  97116,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46127,
-        "FIM":  46307,
+        "INÍCIO":  46251,
+        "FIM":  46431,
         "NOME":  "ORACIO M.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322685,7 +322685,7 @@
         "SALDO":  67,
         "INÍCIO":  46127,
         "FIM":  46307,
-        "NOME":  "FLAVIA JABUR",
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -322693,8 +322693,8 @@
         "NÚMERO":  97133,
         "GRUPO":  3,
         "SALDO":  11,
-        "INÍCIO":  46043,
-        "FIM":  46223,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "AMANDA DE MELO AUSTRIACO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -322994,7 +322994,7 @@
         "GRUPO":  3,
         "SALDO":  0,
         "INÍCIO":  46203,
-        "FIM":  46383,
+        "FIM":  47382,
         "NOME":  "GIORDANO BRUNO BOMTEMPO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -323242,7 +323242,7 @@
     {
         "NÚMERO":  97193,
         "GRUPO":  3,
-        "SALDO":  35,
+        "SALDO":  22,
         "INÍCIO":  45873,
         "FIM":  47052,
         "NOME":  "ROBERTA DA SILVA VIEIRA",
@@ -323263,8 +323263,8 @@
         "NÚMERO":  97195,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46028,
-        "FIM":  46208,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "ANDREA LYRA PORTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -323323,8 +323323,8 @@
         "NÚMERO":  97201,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46029,
-        "FIM":  46209,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "TANANDRA DUARTE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -323333,8 +323333,8 @@
         "NÚMERO":  97202,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46215,
-        "FIM":  46395,
+        "INÍCIO":  46219,
+        "FIM":  46399,
         "NOME":  "VICTOR ALVARES RIBEIRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -323342,9 +323342,9 @@
     {
         "NÚMERO":  97203,
         "GRUPO":  3,
-        "SALDO":  13,
-        "INÍCIO":  46204,
-        "FIM":  46384,
+        "SALDO":  0,
+        "INÍCIO":  46228,
+        "FIM":  46408,
         "NOME":  "BRUNA RIBEIRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -323975,7 +323975,7 @@
         "SALDO":  0,
         "INÍCIO":  45825,
         "FIM":  46005,
-        "NOME":  "NUBIA RIBEIRO LACERDA",
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -324033,8 +324033,8 @@
         "NÚMERO":  97273,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46064,
-        "FIM":  46244,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "ANNA CHRISTINA CARDOSO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324053,8 +324053,8 @@
         "NÚMERO":  97275,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46044,
-        "FIM":  46224,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "BIANCA COBUCCI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324082,9 +324082,9 @@
     {
         "NÚMERO":  97278,
         "GRUPO":  3,
-        "SALDO":  37,
-        "INÍCIO":  46119,
-        "FIM":  47298,
+        "SALDO":  31,
+        "INÍCIO":  46244,
+        "FIM":  47423,
         "NOME":  "BENTO GABRIEL MENNA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324123,8 +324123,8 @@
         "NÚMERO":  97282,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46036,
-        "FIM":  46216,
+        "INÍCIO":  46226,
+        "FIM":  46406,
         "NOME":  "FELIPE JORGE SIQUEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324192,9 +324192,9 @@
     {
         "NÚMERO":  97289,
         "GRUPO":  3,
-        "SALDO":  6,
+        "SALDO":  26,
         "INÍCIO":  46204,
-        "FIM":  46384,
+        "FIM":  47383,
         "NOME":  "GUILHERME CANÇADO REZENDE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324223,8 +324223,8 @@
         "NÚMERO":  97292,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46053,
-        "FIM":  46233,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "VERONICA DE JESUS OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324293,8 +324293,8 @@
         "NÚMERO":  97299,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46182,
-        "FIM":  46362,
+        "INÍCIO":  46240,
+        "FIM":  46420,
         "NOME":  "AGATHA MARCONDES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324333,8 +324333,8 @@
         "NÚMERO":  97303,
         "GRUPO":  3,
         "SALDO":  6,
-        "INÍCIO":  46048,
-        "FIM":  47227,
+        "INÍCIO":  46240,
+        "FIM":  46420,
         "NOME":  "SOJI ARISAMA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324483,8 +324483,8 @@
         "NÚMERO":  97320,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46032,
-        "FIM":  46212,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "ELISANGELA LIMA SILVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324494,7 +324494,7 @@
         "GRUPO":  3,
         "SALDO":  0,
         "INÍCIO":  46205,
-        "FIM":  46385,
+        "FIM":  47384,
         "NOME":  "BEATRIZ ESPINOSA PEREIRA BARBOSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324692,7 +324692,7 @@
     {
         "NÚMERO":  97341,
         "GRUPO":  3,
-        "SALDO":  8,
+        "SALDO":  0,
         "INÍCIO":  46138,
         "FIM":  46318,
         "NOME":  "RAFAELA AGUIAR BERNADES",
@@ -324703,8 +324703,8 @@
         "NÚMERO":  97342,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46217,
-        "FIM":  46397,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "LISANDRA FABRI OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324723,8 +324723,8 @@
         "NÚMERO":  97344,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46174,
-        "FIM":  46354,
+        "INÍCIO":  46244,
+        "FIM":  46424,
         "NOME":  "BEATRIZ FARAGO E.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -324995,7 +324995,7 @@
         "SALDO":  8,
         "INÍCIO":  45807,
         "FIM":  47985,
-        "NOME":  "MONICA ROCHA FIGUEIRO",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -325083,8 +325083,8 @@
         "NÚMERO":  97382,
         "GRUPO":  3,
         "SALDO":  13,
-        "INÍCIO":  46049,
-        "FIM":  46229,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "MAYARA CAMPOLINA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325102,9 +325102,9 @@
     {
         "NÚMERO":  97384,
         "GRUPO":  3,
-        "SALDO":  27,
+        "SALDO":  4,
         "INÍCIO":  46210,
-        "FIM":  46390,
+        "FIM":  47389,
         "NOME":  "AGNES VIANA REZENDE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325203,8 +325203,8 @@
         "NÚMERO":  97395,
         "GRUPO":  3,
         "SALDO":  18,
-        "INÍCIO":  46139,
-        "FIM":  46319,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "MATHEUS MOISES AMORIM",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325223,9 +325223,9 @@
         "NÚMERO":  97397,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45676,
-        "FIM":  45856,
-        "NOME":  "LUIZA PIOVEZAN S.",
+        "INÍCIO":  46251,
+        "FIM":  46431,
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -325253,8 +325253,8 @@
         "NÚMERO":  97400,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46045,
-        "FIM":  46225,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "GUILHERME RODRIGUES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325372,9 +325372,9 @@
     {
         "NÚMERO":  97412,
         "GRUPO":  3,
-        "SALDO":  14,
-        "INÍCIO":  46103,
-        "FIM":  49280,
+        "SALDO":  15,
+        "INÍCIO":  46233,
+        "FIM":  47412,
         "NOME":  "JANINE MARION",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325472,9 +325472,9 @@
     {
         "NÚMERO":  97422,
         "GRUPO":  3,
-        "SALDO":  32,
-        "INÍCIO":  46178,
-        "FIM":  46358,
+        "SALDO":  23,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "MATHEUS CARVALHO BRANDÃO CAVALCANTI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325533,8 +325533,8 @@
         "NÚMERO":  97428,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46044,
-        "FIM":  46224,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "LILIAM GEISA FROSI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325565,7 +325565,7 @@
         "SALDO":  0,
         "INÍCIO":  45734,
         "FIM":  46913,
-        "NOME":  "DANIELLA COUTINHO F.",
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -325633,8 +325633,8 @@
         "NÚMERO":  97438,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46060,
-        "FIM":  46240,
+        "INÍCIO":  46249,
+        "FIM":  46429,
         "NOME":  "SANDRA VIEIRA R.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325683,8 +325683,8 @@
         "NÚMERO":  97443,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46051,
-        "FIM":  46231,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "CLARISSA MOREIRA MOTTA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325813,8 +325813,8 @@
         "NÚMERO":  97456,
         "GRUPO":  3,
         "SALDO":  2,
-        "INÍCIO":  46178,
-        "FIM":  46358,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "GYSSIA FARACO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325852,9 +325852,9 @@
     {
         "NÚMERO":  97460,
         "GRUPO":  3,
-        "SALDO":  21,
-        "INÍCIO":  46071,
-        "FIM":  49248,
+        "SALDO":  71,
+        "INÍCIO":  46220,
+        "FIM":  46400,
         "NOME":  "ANA CAROLINA DE SÁ",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325903,8 +325903,8 @@
         "NÚMERO":  97465,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46029,
-        "FIM":  46209,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "LAURA CORREA DE PAULA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -325993,8 +325993,8 @@
         "NÚMERO":  97474,
         "GRUPO":  3,
         "SALDO":  7,
-        "INÍCIO":  46178,
-        "FIM":  46358,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "CLAUDIO LADEIA PRATES CORREIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -326113,9 +326113,9 @@
         "NÚMERO":  97487,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46048,
-        "FIM":  46228,
-        "NOME":  "ANA BEATRIZ BRUSCO",
+        "INÍCIO":  46228,
+        "FIM":  46408,
+        "NOME":  "CAROLINA MARTINO ATKINSON",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -326183,8 +326183,8 @@
         "NÚMERO":  97494,
         "GRUPO":  3,
         "SALDO":  8,
-        "INÍCIO":  46076,
-        "FIM":  46256,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "JULIA BECKMAN M.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -326473,8 +326473,8 @@
         "NÚMERO":  97523,
         "GRUPO":  3,
         "SALDO":  12,
-        "INÍCIO":  45922,
-        "FIM":  46102,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "FABRICIO GOMES SARRES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -326733,9 +326733,9 @@
         "NÚMERO":  97549,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45659,
-        "FIM":  45839,
-        "NOME":  "LETICIA VALLE CHAVES",
+        "INÍCIO":  46251,
+        "FIM":  46431,
+        "NOME":  "ANDRÉ RICARDO GODOY DE SOUZA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -326803,8 +326803,8 @@
         "NÚMERO":  97556,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46155,
-        "FIM":  46335,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "FERNANDA FERREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -326953,8 +326953,8 @@
         "NÚMERO":  97571,
         "GRUPO":  3,
         "SALDO":  13,
-        "INÍCIO":  46190,
-        "FIM":  46370,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "LUCCA CABRERA TRAZZI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327043,8 +327043,8 @@
         "NÚMERO":  97580,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46202,
-        "FIM":  46382,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "LUCIANE DE LUCENA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327082,9 +327082,9 @@
     {
         "NÚMERO":  97584,
         "GRUPO":  3,
-        "SALDO":  61,
+        "SALDO":  25,
         "INÍCIO":  46184,
-        "FIM":  47363,
+        "FIM":  48362,
         "NOME":  "MARCELLA VIEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327153,8 +327153,8 @@
         "NÚMERO":  97591,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45960,
-        "FIM":  46140,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "CONRADO NOBRE DE LIMA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327205,7 +327205,7 @@
         "SALDO":  0,
         "INÍCIO":  46099,
         "FIM":  46279,
-        "NOME":  "CARLOS ALBERTO GUIMARÃES DE AZEVEDO FIHO",
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -327213,8 +327213,8 @@
         "NÚMERO":  97597,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46034,
-        "FIM":  46214,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "CARLOS JACOBINO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327253,8 +327253,8 @@
         "NÚMERO":  97601,
         "GRUPO":  3,
         "SALDO":  20,
-        "INÍCIO":  46075,
-        "FIM":  47254,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "THAIENNE NASCIMENTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327272,9 +327272,9 @@
     {
         "NÚMERO":  97603,
         "GRUPO":  3,
-        "SALDO":  85,
+        "SALDO":  25,
         "INÍCIO":  46034,
-        "FIM":  47812,
+        "FIM":  49810,
         "NOME":  "JOSE ROMEU DE VASCONCELOS (R$100,00)",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327293,8 +327293,8 @@
         "NÚMERO":  97605,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45999,
-        "FIM":  46179,
+        "INÍCIO":  46219,
+        "FIM":  46399,
         "NOME":  "HENRIQUE HOFFMANN",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327473,8 +327473,8 @@
         "NÚMERO":  97623,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46196,
-        "FIM":  46376,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "ALCIDINO VIEIRA JUNIOR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327633,8 +327633,8 @@
         "NÚMERO":  97639,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46171,
-        "FIM":  46351,
+        "INÍCIO":  46247,
+        "FIM":  46427,
         "NOME":  "MICHELLE APARECIDA NICOLAI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327643,8 +327643,8 @@
         "NÚMERO":  97640,
         "GRUPO":  3,
         "SALDO":  5,
-        "INÍCIO":  46039,
-        "FIM":  46219,
+        "INÍCIO":  46219,
+        "FIM":  46399,
         "NOME":  "JULIANA JANIQUES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327693,8 +327693,8 @@
         "NÚMERO":  97645,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45979,
-        "FIM":  46159,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "ISABELLA MOREIRA MOTTA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327713,9 +327713,9 @@
         "NÚMERO":  97647,
         "GRUPO":  3,
         "SALDO":  38,
-        "INÍCIO":  46162,
-        "FIM":  47341,
-        "NOME":  "KATIA GERTRUD BULLUS MELLO SCHMIDT RODRIGURS",
+        "INÍCIO":  46230,
+        "FIM":  46410,
+        "NOME":  "LUIZ MODESTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -327743,8 +327743,8 @@
         "NÚMERO":  97650,
         "GRUPO":  3,
         "SALDO":  1,
-        "INÍCIO":  46206,
-        "FIM":  46386,
+        "INÍCIO":  46247,
+        "FIM":  46427,
         "NOME":  "MARIA DE LOURDES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327753,8 +327753,8 @@
         "NÚMERO":  97651,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46049,
-        "FIM":  46229,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "EDNA MARIA SALAZAR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327803,8 +327803,8 @@
         "NÚMERO":  97656,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46136,
-        "FIM":  46316,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "BRUNNA CERQUEIRA SALGADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327833,8 +327833,8 @@
         "NÚMERO":  97659,
         "GRUPO":  3,
         "SALDO":  135,
-        "INÍCIO":  46209,
-        "FIM":  46389,
+        "INÍCIO":  46250,
+        "FIM":  46430,
         "NOME":  "MARDONIO WALTER S.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -327953,8 +327953,8 @@
         "NÚMERO":  97671,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46048,
-        "FIM":  46228,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "SANDRIMA ALVES DE ARAUJO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -328062,17 +328062,17 @@
     {
         "NÚMERO":  97682,
         "GRUPO":  3,
-        "SALDO":  24,
-        "INÍCIO":  46066,
-        "FIM":  47245,
-        "NOME":  "DANIEL SHNEIDER I.",
+        "SALDO":  74,
+        "INÍCIO":  46238,
+        "FIM":  46418,
+        "NOME":  "SALVIANA RIBEIRO DE PINHO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
     {
         "NÚMERO":  97683,
         "GRUPO":  3,
-        "SALDO":  93,
+        "SALDO":  67,
         "INÍCIO":  46176,
         "FIM":  46356,
         "NOME":  "ELIANE DE MELO TELES",
@@ -328232,7 +328232,7 @@
     {
         "NÚMERO":  97699,
         "GRUPO":  3,
-        "SALDO":  55,
+        "SALDO":  0,
         "INÍCIO":  46182,
         "FIM":  46362,
         "NOME":  "DEBORA TOLENTINO L.",
@@ -328272,9 +328272,9 @@
     {
         "NÚMERO":  97703,
         "GRUPO":  3,
-        "SALDO":  14,
-        "INÍCIO":  46169,
-        "FIM":  47348,
+        "SALDO":  1,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "MARCIO DE ALMEIDA SARAIVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -328413,8 +328413,8 @@
         "NÚMERO":  97717,
         "GRUPO":  3,
         "SALDO":  28,
-        "INÍCIO":  46123,
-        "FIM":  46303,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "KENNYA FREITAS CARVALHO CALDEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -328472,7 +328472,7 @@
     {
         "NÚMERO":  97723,
         "GRUPO":  3,
-        "SALDO":  39,
+        "SALDO":  5,
         "INÍCIO":  45944,
         "FIM":  47123,
         "NOME":  "ALEXANDRE MAGNO B.",
@@ -328523,9 +328523,9 @@
         "NÚMERO":  97728,
         "GRUPO":  3,
         "SALDO":  51,
-        "INÍCIO":  46045,
-        "FIM":  47224,
-        "NOME":  "MERY LUCIA VIDAL",
+        "INÍCIO":  46239,
+        "FIM":  46419,
+        "NOME":  "MARCIO DE ALMEIDA SARAIVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -328615,7 +328615,7 @@
         "SALDO":  0,
         "INÍCIO":  45692,
         "FIM":  45872,
-        "NOME":  "ANA LUIZA ROSENBAUM",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -328633,8 +328633,8 @@
         "NÚMERO":  97739,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46208,
-        "FIM":  46388,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "JULIA LUCENA DIAS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -328825,7 +328825,7 @@
         "SALDO":  36,
         "INÍCIO":  45924,
         "FIM":  47103,
-        "NOME":  "SOFIA COSTA CARVALHO",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -328862,9 +328862,9 @@
     {
         "NÚMERO":  97762,
         "GRUPO":  3,
-        "SALDO":  5,
+        "SALDO":  6,
         "INÍCIO":  46099,
-        "FIM":  47278,
+        "FIM":  49276,
         "NOME":  "CAROLINA LEITE REIS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -328873,8 +328873,8 @@
         "NÚMERO":  97763,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46056,
-        "FIM":  46236,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "FELLIPE GRIBOSKI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -328973,8 +328973,8 @@
         "NÚMERO":  97773,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46090,
-        "FIM":  46270,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "SANDRA CRISTINA ALVES FERREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329005,7 +329005,7 @@
         "SALDO":  0,
         "INÍCIO":  45887,
         "FIM":  47066,
-        "NOME":  "MANSUR OMAR ABDELGHAN",
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -329013,8 +329013,8 @@
         "NÚMERO":  97777,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46064,
-        "FIM":  46244,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "VICENTE ANTONIO DE FARIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329173,8 +329173,8 @@
         "NÚMERO":  97793,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46078,
-        "FIM":  46258,
+        "INÍCIO":  46221,
+        "FIM":  46401,
         "NOME":  "ANA LUCIA CAMPOS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329183,8 +329183,8 @@
         "NÚMERO":  97794,
         "GRUPO":  3,
         "SALDO":  14,
-        "INÍCIO":  46204,
-        "FIM":  46384,
+        "INÍCIO":  46224,
+        "FIM":  46404,
         "NOME":  "ANTONIO CARLOS TOZZO MENDES PEREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329263,8 +329263,8 @@
         "NÚMERO":  97802,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46216,
-        "FIM":  46396,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "CLAUDIA VEIGA DA SILVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329362,9 +329362,9 @@
     {
         "NÚMERO":  97812,
         "GRUPO":  3,
-        "SALDO":  59,
+        "SALDO":  103,
         "INÍCIO":  46087,
-        "FIM":  48265,
+        "FIM":  49264,
         "NOME":  "NARA MARGARIDA L.",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329402,7 +329402,7 @@
     {
         "NÚMERO":  97816,
         "GRUPO":  3,
-        "SALDO":  19,
+        "SALDO":  6,
         "INÍCIO":  46147,
         "FIM":  47326,
         "NOME":  "ABEN KELLER RODRIGUES",
@@ -329493,8 +329493,8 @@
         "NÚMERO":  97825,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46205,
-        "FIM":  46385,
+        "INÍCIO":  46241,
+        "FIM":  46421,
         "NOME":  "CLAUDIA MAGALHAES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329503,8 +329503,8 @@
         "NÚMERO":  97826,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46174,
-        "FIM":  46354,
+        "INÍCIO":  46224,
+        "FIM":  46404,
         "NOME":  "ALEXANDRE GUILHERME DE ARAUJO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329522,9 +329522,9 @@
     {
         "NÚMERO":  97828,
         "GRUPO":  3,
-        "SALDO":  9,
+        "SALDO":  0,
         "INÍCIO":  46078,
-        "FIM":  48256,
+        "FIM":  49255,
         "NOME":  "LUIZ FELIPE BESSA SANTOS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329693,8 +329693,8 @@
         "NÚMERO":  97845,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46196,
-        "FIM":  46376,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "PRICILA ELIAS MOREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329723,8 +329723,8 @@
         "NÚMERO":  97848,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46000,
-        "FIM":  46180,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "ALEXANDRE PIMENTEL",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329733,8 +329733,8 @@
         "NÚMERO":  97849,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46044,
-        "FIM":  46224,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "GUSTAVO ZILLIG DE PAIVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -329992,9 +329992,9 @@
     {
         "NÚMERO":  97875,
         "GRUPO":  3,
-        "SALDO":  13,
+        "SALDO":  26,
         "INÍCIO":  46177,
-        "FIM":  46357,
+        "FIM":  47356,
         "NOME":  "SUSAN F. MARTINS CESAR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330033,8 +330033,8 @@
         "NÚMERO":  97879,
         "GRUPO":  3,
         "SALDO":  1,
-        "INÍCIO":  46137,
-        "FIM":  46317,
+        "INÍCIO":  46249,
+        "FIM":  46429,
         "NOME":  "ADRIANA MACEDO MARQUES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330163,8 +330163,8 @@
         "NÚMERO":  97892,
         "GRUPO":  3,
         "SALDO":  2,
-        "INÍCIO":  45825,
-        "FIM":  48003,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "BRUNA EDUARDA DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330392,7 +330392,7 @@
     {
         "NÚMERO":  97915,
         "GRUPO":  3,
-        "SALDO":  24,
+        "SALDO":  11,
         "INÍCIO":  46174,
         "FIM":  46354,
         "NOME":  "GUILHERME MENDES GUIMARÃES VIEIRA",
@@ -330423,8 +330423,8 @@
         "NÚMERO":  97918,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46041,
-        "FIM":  46221,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "LUCAS FELICIO FIUZA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330463,8 +330463,8 @@
         "NÚMERO":  97922,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46194,
-        "FIM":  46374,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "MARIA EDUARDA MARQUES MORAIS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330473,8 +330473,8 @@
         "NÚMERO":  97923,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45894,
-        "FIM":  46074,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "JAIME PLA PUJADES DE AVILA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330492,7 +330492,7 @@
     {
         "NÚMERO":  97925,
         "GRUPO":  3,
-        "SALDO":  26,
+        "SALDO":  13,
         "INÍCIO":  46183,
         "FIM":  46363,
         "NOME":  "LILIANE ALEXANDRE DE LIMA",
@@ -330543,8 +330543,8 @@
         "NÚMERO":  97930,
         "GRUPO":  3,
         "SALDO":  11,
-        "INÍCIO":  46099,
-        "FIM":  46279,
+        "INÍCIO":  46224,
+        "FIM":  46404,
         "NOME":  "LEONARDO AZEVEDO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330583,8 +330583,8 @@
         "NÚMERO":  97934,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46030,
-        "FIM":  46210,
+        "INÍCIO":  46241,
+        "FIM":  46421,
         "NOME":  "ROSEMARY CANCADO REZENDE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330602,9 +330602,9 @@
     {
         "NÚMERO":  97936,
         "GRUPO":  3,
-        "SALDO":  40,
-        "INÍCIO":  46076,
-        "FIM":  49253,
+        "SALDO":  14,
+        "INÍCIO":  46224,
+        "FIM":  46404,
         "NOME":  "AMANDA SEDLMAYER DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330913,8 +330913,8 @@
         "NÚMERO":  98018,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46093,
-        "FIM":  46273,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "ANANDA MAIA MACHADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330942,9 +330942,9 @@
     {
         "NÚMERO":  98021,
         "GRUPO":  3,
-        "SALDO":  120,
-        "INÍCIO":  46045,
-        "FIM":  49222,
+        "SALDO":  11,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "RUI COSTA GONÇALVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330963,8 +330963,8 @@
         "NÚMERO":  98023,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46047,
-        "FIM":  46227,
+        "INÍCIO":  46229,
+        "FIM":  46409,
         "NOME":  "JOÃO PEDRO SOARES COSTA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330973,8 +330973,8 @@
         "NÚMERO":  98024,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46035,
-        "FIM":  46215,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "GUILHERME ARTHUR ALVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -330983,8 +330983,8 @@
         "NÚMERO":  98025,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45932,
-        "FIM":  46112,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "ELZA ALVES NICOLETTI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331013,8 +331013,8 @@
         "NÚMERO":  98028,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46181,
-        "FIM":  46361,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "PATRICIA LOPES DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331053,8 +331053,8 @@
         "NÚMERO":  98032,
         "GRUPO":  3,
         "SALDO":  35,
-        "INÍCIO":  46149,
-        "FIM":  48327,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "ADELIA MARIA COSTA DE CARVALHO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331063,8 +331063,8 @@
         "NÚMERO":  98033,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45930,
-        "FIM":  46110,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "ANA PAULA LOPES GUIMARÃES DE LIMA FERREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331073,8 +331073,8 @@
         "NÚMERO":  98034,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45980,
-        "FIM":  46160,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "JULIANA FEITOSA BARBOSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331143,8 +331143,8 @@
         "NÚMERO":  98041,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45924,
-        "FIM":  46104,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "MARCELA VENTUROLI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331152,9 +331152,9 @@
     {
         "NÚMERO":  98042,
         "GRUPO":  3,
-        "SALDO":  0,
+        "SALDO":  3,
         "INÍCIO":  46062,
-        "FIM":  46242,
+        "FIM":  48240,
         "NOME":  "LUCCA ALVES DE SÁ PEIXOTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331173,8 +331173,8 @@
         "NÚMERO":  98044,
         "GRUPO":  3,
         "SALDO":  11,
-        "INÍCIO":  46034,
-        "FIM":  47213,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "MARCELO CRUZ",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331203,8 +331203,8 @@
         "NÚMERO":  98047,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46068,
-        "FIM":  46248,
+        "INÍCIO":  46251,
+        "FIM":  46431,
         "NOME":  "LUIS EDGAR PADILHA PERREIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331253,8 +331253,8 @@
         "NÚMERO":  98052,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45993,
-        "FIM":  46173,
+        "INÍCIO":  46244,
+        "FIM":  46424,
         "NOME":  "CIBELLE SILVA SAMPAIO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331272,9 +331272,9 @@
     {
         "NÚMERO":  98054,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46105,
-        "FIM":  46285,
+        "SALDO":  13,
+        "INÍCIO":  46251,
+        "FIM":  46431,
         "NOME":  "LAURA PRUDENTE DEMES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331302,9 +331302,9 @@
     {
         "NÚMERO":  98057,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46058,
-        "FIM":  46238,
+        "SALDO":  11,
+        "INÍCIO":  46241,
+        "FIM":  46421,
         "NOME":  "GABRYELLA REGINA FERREIRA DE ALBUQUERQUE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331323,8 +331323,8 @@
         "NÚMERO":  98059,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46216,
-        "FIM":  46396,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "NATALIA FIGUEIROA CAVARLHO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331372,7 +331372,7 @@
     {
         "NÚMERO":  98064,
         "GRUPO":  3,
-        "SALDO":  54,
+        "SALDO":  15,
         "INÍCIO":  46181,
         "FIM":  46361,
         "NOME":  "JOÃO CERQUEIRA MEDEIROS",
@@ -331392,7 +331392,7 @@
     {
         "NÚMERO":  98066,
         "GRUPO":  3,
-        "SALDO":  73,
+        "SALDO":  43,
         "INÍCIO":  46191,
         "FIM":  46371,
         "NOME":  "MARTHA SFILLIER",
@@ -331633,8 +331633,8 @@
         "NÚMERO":  98090,
         "GRUPO":  3,
         "SALDO":  108,
-        "INÍCIO":  45996,
-        "FIM":  50172,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "JOSE LUIZ BRANDÃO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331733,8 +331733,8 @@
         "NÚMERO":  98100,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46144,
-        "FIM":  46324,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "ALDES CARIBE DE SOUSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331853,8 +331853,8 @@
         "NÚMERO":  98112,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46041,
-        "FIM":  46221,
+        "INÍCIO":  46224,
+        "FIM":  46404,
         "NOME":  "EDUARDO BASTOS DE ASSIS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331873,8 +331873,8 @@
         "NÚMERO":  98114,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46161,
-        "FIM":  46341,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "PATRICIA BARBOSA ALVES CORREA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331892,9 +331892,9 @@
     {
         "NÚMERO":  98116,
         "GRUPO":  3,
-        "SALDO":  11,
+        "SALDO":  18,
         "INÍCIO":  45959,
-        "FIM":  47138,
+        "FIM":  48137,
         "NOME":  "HEVERSON RIBEIRO CAMPELO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -331992,10 +331992,10 @@
     {
         "NÚMERO":  98126,
         "GRUPO":  3,
-        "SALDO":  13,
-        "INÍCIO":  46087,
-        "FIM":  46267,
-        "NOME":  "RAFAELA DORNELLES FITTIPALDI",
+        "SALDO":  0,
+        "INÍCIO":  46241,
+        "FIM":  46421,
+        "NOME":  "ERRO PRELIMINAR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -332065,7 +332065,7 @@
         "SALDO":  0,
         "INÍCIO":  45959,
         "FIM":  46139,
-        "NOME":  "REBECA FARIAS LORA",
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -332123,8 +332123,8 @@
         "NÚMERO":  98139,
         "GRUPO":  3,
         "SALDO":  5,
-        "INÍCIO":  46040,
-        "FIM":  46220,
+        "INÍCIO":  46250,
+        "FIM":  46430,
         "NOME":  "VITOR FREITAS JOTGE DINO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332153,8 +332153,8 @@
         "NÚMERO":  98142,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46038,
-        "FIM":  46218,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "IVAN CARLOS OS MELO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332202,10 +332202,10 @@
     {
         "NÚMERO":  98147,
         "GRUPO":  3,
-        "SALDO":  25,
+        "SALDO":  32,
         "INÍCIO":  46154,
-        "FIM":  48332,
-        "NOME":  "BRUNO TEIXEIRA",
+        "FIM":  49331,
+        "NOME":  "DEVOLVIDO/ CANCELADO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -332250,6 +332250,506 @@
         "PLACA VEÍCULO":  ""
     },
     {
+        "NÚMERO":  98152,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46246,
+        "FIM":  46426,
+        "NOME":  "KELLY CRISTINE DA SILVA ALMEIDA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98153,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46236,
+        "FIM":  46416,
+        "NOME":  "LAILA SANCHI CARDOSO DO AMARAL",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98154,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46236,
+        "FIM":  46416,
+        "NOME":  "ISADORA CARDOSO DO NASCIMENTO E SILVA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98155,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "HELENA AMADO BARBOZA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98156,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "ANA MARIA DE CASTRO VIANNA AMBROSIO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98157,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "VINICIUS MARTHA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98158,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "ISABELLA ALVARES LIMA CAMARGO RIBEIRO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98159,
+        "GRUPO":  3,
+        "SALDO":  20,
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "CHARLES LUSTOSA SILVESTRE",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98160,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "THAÍS RICARTE PETERS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98161,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46227,
+        "FIM":  46407,
+        "NOME":  "EDUARDO HENRIQUE KOUZAK OLIVEIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98162,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46227,
+        "FIM":  46407,
+        "NOME":  "GERSON JOSE DE ANDRADE JUNIOR",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98163,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46227,
+        "FIM":  46407,
+        "NOME":  "MARINA VIDOTTI SANTOS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98164,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46227,
+        "FIM":  46407,
+        "NOME":  "CARLOS ALBERTO GUIMARÃES DE AZEVEDO FILHO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98165,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46227,
+        "FIM":  46407,
+        "NOME":  "ALEXANDRE CARDOSO SAHABI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98166,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46228,
+        "FIM":  46408,
+        "NOME":  "TARCILA SANTOS BRITO GOMES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98167,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46227,
+        "FIM":  46407,
+        "NOME":  "FELIPE SANTOS SOARES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98168,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46228,
+        "FIM":  46408,
+        "NOME":  "ROBERTO NIWA CAMILO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98169,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46228,
+        "FIM":  46408,
+        "NOME":  "ISABELLA MICHELON MONTANDON",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98170,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46231,
+        "FIM":  46411,
+        "NOME":  "LEONARDO JUNIO DA SILVA ROCHA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98171,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46229,
+        "FIM":  46409,
+        "NOME":  "AVINIS VIANA REZENDE",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98172,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46230,
+        "FIM":  46410,
+        "NOME":  "KARINE FERREIRA DIAS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98173,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46246,
+        "FIM":  46426,
+        "NOME":  "GUILHERME BASTOS HENNINGER DE ARAUJO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98174,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46230,
+        "FIM":  46410,
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98175,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46230,
+        "FIM":  46410,
+        "NOME":  "FLAVIO DE BARROS FARIA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98176,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46231,
+        "FIM":  46411,
+        "NOME":  "CRISTINA MAYALA CAVALCANTI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98177,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46231,
+        "FIM":  46411,
+        "NOME":  "LIMA PINHEIRO LESSA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98178,
+        "GRUPO":  3,
+        "SALDO":  9,
+        "INÍCIO":  46231,
+        "FIM":  46411,
+        "NOME":  "MARIA LUISA CANDOTTI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98179,
+        "GRUPO":  3,
+        "SALDO":  87,
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "RAIMUNDA MENDES BRITO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98180,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46238,
+        "FIM":  46418,
+        "NOME":  "ANDRE LOPES CARRAVILLA AZEVEDO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98181,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46230,
+        "FIM":  46410,
+        "NOME":  "ANDREIA BRITO NAVA CASTRO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98182,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46227,
+        "FIM":  46407,
+        "NOME":  "MARIANA MARLIERE LETTI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98183,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46219,
+        "FIM":  46399,
+        "NOME":  "FABIANO DIAS MAISONNAVE",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98184,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46219,
+        "FIM":  46399,
+        "NOME":  "MARCUS VINICIUS FALCO FERREIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98185,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46220,
+        "FIM":  46400,
+        "NOME":  "LEYLETUANE RODRIGUES FERREIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98186,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46221,
+        "FIM":  46401,
+        "NOME":  "REBECA BORGES DE OLIVEIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98187,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46231,
+        "FIM":  46411,
+        "NOME":  "JANUÁRIA ROCHA CAPELLI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98188,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46221,
+        "FIM":  46401,
+        "NOME":  "LUCIANO CARLOS CAPELLI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98189,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46221,
+        "FIM":  46401,
+        "NOME":  "KÉTLEN LORRANE DA SILVA DELUSKI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98190,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46221,
+        "FIM":  46401,
+        "NOME":  "GLORIA ALMEIDA MENDES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98191,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46222,
+        "FIM":  46402,
+        "NOME":  "LUCAS CALDAS DANELON LOPES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98192,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46223,
+        "FIM":  46403,
+        "NOME":  "DEVOLVIDO - DISPONIVEL PARA USO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98193,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46233,
+        "FIM":  46413,
+        "NOME":  "ARTHUR PINHEIRO CHAVES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98194,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46223,
+        "FIM":  46403,
+        "NOME":  "CAROLINA COSTA DE MORAIS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98195,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46223,
+        "FIM":  46403,
+        "NOME":  "ILTAMAR MENDONÇA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98196,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46223,
+        "FIM":  46403,
+        "NOME":  "LARISSA SCHLEGEL",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98197,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46225,
+        "FIM":  46405,
+        "NOME":  "IGOR FERRAZ PALHARES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98198,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46224,
+        "FIM":  46404,
+        "NOME":  "LISANNE SANTOS CAIXETA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98199,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46224,
+        "FIM":  46404,
+        "NOME":  "FLAVIA GOMES DE CAMPOS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98200,
+        "GRUPO":  3,
+        "SALDO":  67,
+        "INÍCIO":  46225,
+        "FIM":  46405,
+        "NOME":  "FLAVIA JABUR",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98201,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46225,
+        "FIM":  46405,
+        "NOME":  "VICTOR BANDEIRA DE MELLO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
         "NÚMERO":  98202,
         "GRUPO":  3,
         "SALDO":  15,
@@ -332262,9 +332762,9 @@
     {
         "NÚMERO":  98203,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46085,
-        "FIM":  47264,
+        "SALDO":  50,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "HELEN CRISTINA DA SILVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332292,9 +332792,9 @@
     {
         "NÚMERO":  98206,
         "GRUPO":  3,
-        "SALDO":  6,
+        "SALDO":  80,
         "INÍCIO":  46003,
-        "FIM":  47182,
+        "FIM":  48181,
         "NOME":  "PATRICIA DE OLIVEIRA NOBREGA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332313,8 +332813,8 @@
         "NÚMERO":  98208,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46188,
-        "FIM":  46368,
+        "INÍCIO":  46234,
+        "FIM":  46414,
         "NOME":  "IZABELLA ZILLING MOURA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332332,7 +332832,7 @@
     {
         "NÚMERO":  98210,
         "GRUPO":  3,
-        "SALDO":  55,
+        "SALDO":  16,
         "INÍCIO":  46153,
         "FIM":  48331,
         "NOME":  "CAROLINA PETERS MOURA",
@@ -332352,9 +332852,9 @@
     {
         "NÚMERO":  98212,
         "GRUPO":  3,
-        "SALDO":  48,
+        "SALDO":  72,
         "INÍCIO":  46136,
-        "FIM":  47315,
+        "FIM":  48314,
         "NOME":  "MONIKA IZABEL DE ALARCÃO ROMEIRO CRUZ",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332503,8 +333003,8 @@
         "NÚMERO":  98227,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46198,
-        "FIM":  46378,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "TATIANA MARQUES DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332513,8 +333013,8 @@
         "NÚMERO":  98228,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46052,
-        "FIM":  46232,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "BRUNA SOARES MATTEDI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332533,8 +333033,8 @@
         "NÚMERO":  98230,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46216,
-        "FIM":  46396,
+        "INÍCIO":  46251,
+        "FIM":  46431,
         "NOME":  "JOSIMARI FERNANDES DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332542,9 +333042,9 @@
     {
         "NÚMERO":  98231,
         "GRUPO":  3,
-        "SALDO":  81,
-        "INÍCIO":  45988,
-        "FIM":  47167,
+        "SALDO":  77,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "MAN LIN SHIH",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332642,9 +333142,9 @@
     {
         "NÚMERO":  98241,
         "GRUPO":  3,
-        "SALDO":  19,
-        "INÍCIO":  46203,
-        "FIM":  46383,
+        "SALDO":  6,
+        "INÍCIO":  46222,
+        "FIM":  46402,
         "NOME":  "LUCAS MARQUES PINTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332652,9 +333152,9 @@
     {
         "NÚMERO":  98242,
         "GRUPO":  3,
-        "SALDO":  30,
-        "INÍCIO":  46217,
-        "FIM":  46397,
+        "SALDO":  17,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "GABRIELA ALVES BOTELHO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332723,8 +333223,8 @@
         "NÚMERO":  98249,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46034,
-        "FIM":  46214,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "BRUNA DOMINGUES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332743,8 +333243,8 @@
         "NÚMERO":  98251,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46195,
-        "FIM":  46375,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "DIEGO RODRIGUES BARROS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332803,8 +333303,8 @@
         "NÚMERO":  98257,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46205,
-        "FIM":  46385,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "FERNANDO VEIGA BARROS E SILVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332813,8 +333313,8 @@
         "NÚMERO":  98258,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46179,
-        "FIM":  46359,
+        "INÍCIO":  46242,
+        "FIM":  46422,
         "NOME":  "LORRAYNE CRISTINA LUCENA ROSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332883,8 +333383,8 @@
         "NÚMERO":  98265,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46146,
-        "FIM":  46326,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "CAMILA CRISTINA MAGALHÃES BARBOSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332893,8 +333393,8 @@
         "NÚMERO":  98266,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46182,
-        "FIM":  46362,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "DAGMAR BENTO FRANÇA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332953,8 +333453,8 @@
         "NÚMERO":  98272,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46042,
-        "FIM":  46222,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "ANA KARLA DE CARVALHO LEITE ANDRADE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -332963,9 +333463,9 @@
         "NÚMERO":  98273,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46042,
-        "FIM":  46222,
-        "NOME":  "OSMAR DOS REIS JUNIOR",
+        "INÍCIO":  46242,
+        "FIM":  46422,
+        "NOME":  "ANA KARLA DE CARVALHO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -333083,8 +333583,8 @@
         "NÚMERO":  98286,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46045,
-        "FIM":  46225,
+        "INÍCIO":  46228,
+        "FIM":  46408,
         "NOME":  "CELSO CARDOSO BORGES JÚNIOR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -333722,9 +334222,9 @@
     {
         "NÚMERO":  98350,
         "GRUPO":  3,
-        "SALDO":  24,
+        "SALDO":  64,
         "INÍCIO":  46197,
-        "FIM":  46377,
+        "FIM":  47376,
         "NOME":  "AUGUSTO CESAR JOSÉ DE SOUSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -333762,9 +334262,9 @@
     {
         "NÚMERO":  98354,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46166,
-        "FIM":  46346,
+        "SALDO":  13,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "CLAUDIA FERRARA DE SOUZA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -333783,8 +334283,8 @@
         "NÚMERO":  98356,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46210,
-        "FIM":  46390,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "MARCUS XAVIER DE SOUZA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -333843,8 +334343,8 @@
         "NÚMERO":  98362,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46197,
-        "FIM":  46377,
+        "INÍCIO":  46244,
+        "FIM":  46424,
         "NOME":  "AMANDA MAYON NEIVA FLORES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -333903,8 +334403,8 @@
         "NÚMERO":  98368,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46101,
-        "FIM":  46281,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "MARCELO HENRIQUE VIEIRA DURAES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334003,8 +334503,8 @@
         "NÚMERO":  98378,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  45989,
-        "FIM":  46169,
+        "INÍCIO":  46226,
+        "FIM":  46406,
         "NOME":  "GUSTAVO SOUSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334053,8 +334553,8 @@
         "NÚMERO":  98383,
         "GRUPO":  3,
         "SALDO":  13,
-        "INÍCIO":  46217,
-        "FIM":  46397,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "LAIS DE OLIVEIRA  RIOS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334063,8 +334563,8 @@
         "NÚMERO":  98384,
         "GRUPO":  3,
         "SALDO":  16,
-        "INÍCIO":  46205,
-        "FIM":  46385,
+        "INÍCIO":  46233,
+        "FIM":  46413,
         "NOME":  "LILIANE COELHO FLAUSINO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334133,9 +334633,9 @@
         "NÚMERO":  98391,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46207,
-        "FIM":  46387,
-        "NOME":  "ARTHUR PINHEIRO CHAVES",
+        "INÍCIO":  46218,
+        "FIM":  46398,
+        "NOME":  "CANCELADO QRA FEZ OUTRO - DESCARTE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -334192,9 +334692,9 @@
     {
         "NÚMERO":  98397,
         "GRUPO":  3,
-        "SALDO":  47,
+        "SALDO":  2,
         "INÍCIO":  46211,
-        "FIM":  47390,
+        "FIM":  48389,
         "NOME":  "CLAUDIA BRUNO CASTELLO BRANCO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334213,8 +334713,8 @@
         "NÚMERO":  98399,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46216,
-        "FIM":  46396,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "TALITA RIBEIRO PONTES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334253,8 +334753,8 @@
         "NÚMERO":  98453,
         "GRUPO":  3,
         "SALDO":  18,
-        "INÍCIO":  46063,
-        "FIM":  46243,
+        "INÍCIO":  46251,
+        "FIM":  46431,
         "NOME":  "LUCIANA LUCIO ESTEVES SOARES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334263,8 +334763,8 @@
         "NÚMERO":  98454,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46064,
-        "FIM":  46244,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "MAYKO VINICIUS FERREIA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334283,8 +334783,8 @@
         "NÚMERO":  98456,
         "GRUPO":  3,
         "SALDO":  32,
-        "INÍCIO":  46178,
-        "FIM":  46358,
+        "INÍCIO":  46235,
+        "FIM":  46415,
         "NOME":  "PATRICIA DE MOURA CIPRIANO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334353,8 +334853,8 @@
         "NÚMERO":  98463,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46178,
-        "FIM":  46358,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "BRUNA CORTIZO  QUINTANILHA DO NASCIMENTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334372,7 +334872,7 @@
     {
         "NÚMERO":  98465,
         "GRUPO":  3,
-        "SALDO":  74,
+        "SALDO":  48,
         "INÍCIO":  46064,
         "FIM":  47243,
         "NOME":  "RODRIGO HENRIQUES",
@@ -334403,8 +334903,8 @@
         "NÚMERO":  98468,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46070,
-        "FIM":  46250,
+        "INÍCIO":  46251,
+        "FIM":  46431,
         "NOME":  "PEDRO DE ALMEIDA BIANCHI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334433,8 +334933,8 @@
         "NÚMERO":  98471,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46206,
-        "FIM":  46386,
+        "INÍCIO":  46226,
+        "FIM":  46406,
         "NOME":  "TATIANA BERNO LOPES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334463,8 +334963,8 @@
         "NÚMERO":  98474,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46067,
-        "FIM":  46247,
+        "INÍCIO":  46247,
+        "FIM":  46427,
         "NOME":  "ANDRE ESTEVÃO DA COSTA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334513,8 +335013,8 @@
         "NÚMERO":  98479,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46195,
-        "FIM":  46375,
+        "INÍCIO":  46232,
+        "FIM":  46412,
         "NOME":  "MARCELA ALVES DE AMORIM",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334612,9 +335112,9 @@
     {
         "NÚMERO":  98489,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46080,
-        "FIM":  46260,
+        "SALDO":  30,
+        "INÍCIO":  46247,
+        "FIM":  46427,
         "NOME":  "DANIELA MACEDO MARQUES DA SILVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334623,8 +335123,8 @@
         "NÚMERO":  98490,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46079,
-        "FIM":  46259,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "GABRIEL MIRANDA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334682,7 +335182,7 @@
     {
         "NÚMERO":  98496,
         "GRUPO":  3,
-        "SALDO":  87,
+        "SALDO":  22,
         "INÍCIO":  46078,
         "FIM":  47257,
         "NOME":  "JOÃO RICARDO CARVALHO DE SOUZA",
@@ -334713,8 +335213,8 @@
         "NÚMERO":  98499,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46076,
-        "FIM":  46256,
+        "INÍCIO":  46226,
+        "FIM":  46406,
         "NOME":  "ANNA KAROLINA MORAIS DE ASSIS DE LACERDA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334822,9 +335322,9 @@
     {
         "NÚMERO":  98510,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46100,
-        "FIM":  48278,
+        "SALDO":  13,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "REBECA MEIRA MORAIS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334833,8 +335333,8 @@
         "NÚMERO":  98511,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46100,
-        "FIM":  46280,
+        "INÍCIO":  46240,
+        "FIM":  46420,
         "NOME":  "GABRIELA MODESTO GOES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -334854,7 +335354,7 @@
         "GRUPO":  3,
         "SALDO":  8,
         "INÍCIO":  46174,
-        "FIM":  46354,
+        "FIM":  47353,
         "NOME":  "GABRIELA NASCIMENTO MORAES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335183,8 +335683,8 @@
         "NÚMERO":  98546,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46182,
-        "FIM":  46362,
+        "INÍCIO":  46247,
+        "FIM":  46427,
         "NOME":  "LEONARDO DAVID PIRES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335243,8 +335743,8 @@
         "NÚMERO":  98552,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46056,
-        "FIM":  46236,
+        "INÍCIO":  46240,
+        "FIM":  46420,
         "NOME":  "RODRIGO PAIM",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335303,16 +335803,16 @@
         "NÚMERO":  98558,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46051,
-        "FIM":  46231,
-        "NOME":  "REBECA FARIAS LORA",
+        "INÍCIO":  46231,
+        "FIM":  46411,
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
     {
         "NÚMERO":  98559,
         "GRUPO":  3,
-        "SALDO":  34,
+        "SALDO":  21,
         "INÍCIO":  46159,
         "FIM":  46339,
         "NOME":  "PEDRO VIRMOND PRATES CORREIA",
@@ -335433,8 +335933,8 @@
         "NÚMERO":  98571,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46049,
-        "FIM":  46229,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "LIVIA MATTEDI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335503,8 +336003,8 @@
         "NÚMERO":  98578,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46055,
-        "FIM":  46235,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "RAFAEL OLIVEIRA BITTER",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335522,9 +336022,9 @@
     {
         "NÚMERO":  98580,
         "GRUPO":  3,
-        "SALDO":  24,
-        "INÍCIO":  46048,
-        "FIM":  46228,
+        "SALDO":  11,
+        "INÍCIO":  46241,
+        "FIM":  46421,
         "NOME":  "MARCELO DE REZENDE AMBROSIO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335592,9 +336092,9 @@
     {
         "NÚMERO":  98587,
         "GRUPO":  3,
-        "SALDO":  21,
-        "INÍCIO":  46143,
-        "FIM":  46323,
+        "SALDO":  24,
+        "INÍCIO":  46244,
+        "FIM":  47423,
         "NOME":  "RAYANNE BATISTA EUCLIDES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335632,9 +336132,9 @@
     {
         "NÚMERO":  98591,
         "GRUPO":  3,
-        "SALDO":  21,
-        "INÍCIO":  46118,
-        "FIM":  46298,
+        "SALDO":  8,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "FERNANDO FERREIRA SOUSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335663,8 +336163,8 @@
         "NÚMERO":  98594,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46055,
-        "FIM":  46235,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "ANA LUIZA ALVES NICOLETTI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335674,7 +336174,7 @@
         "GRUPO":  3,
         "SALDO":  0,
         "INÍCIO":  46126,
-        "FIM":  46306,
+        "FIM":  47305,
         "NOME":  "MARIA MONICA PINHEIRO CAVALCANTI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335693,8 +336193,8 @@
         "NÚMERO":  98597,
         "GRUPO":  3,
         "SALDO":  9,
-        "INÍCIO":  46058,
-        "FIM":  46238,
+        "INÍCIO":  46238,
+        "FIM":  46418,
         "NOME":  "ROSA MARIA VELOSO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335712,9 +336212,9 @@
     {
         "NÚMERO":  98599,
         "GRUPO":  3,
-        "SALDO":  1,
-        "INÍCIO":  46167,
-        "FIM":  48345,
+        "SALDO":  38,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "NAILA  FERNANDES BRAIM",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335773,8 +336273,8 @@
         "NÚMERO":  98605,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46210,
-        "FIM":  46390,
+        "INÍCIO":  46236,
+        "FIM":  46416,
         "NOME":  "GABRIELLE EVERTON SOUSA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335803,8 +336303,8 @@
         "NÚMERO":  98608,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46211,
-        "FIM":  46391,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "LORENNA APARECIDA RODRIGUES DA GAMA ROSA CARDOSO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335903,8 +336403,8 @@
         "NÚMERO":  98618,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46214,
-        "FIM":  46394,
+        "INÍCIO":  46234,
+        "FIM":  46414,
         "NOME":  "NAYARA ALARCÃO ORNELAS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -335950,12 +336450,172 @@
         "PLACA VEÍCULO":  ""
     },
     {
+        "NÚMERO":  98623,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46226,
+        "FIM":  46406,
+        "NOME":  "RAQUEL GUIMARÃES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98624,
+        "GRUPO":  3,
+        "SALDO":  34,
+        "INÍCIO":  46237,
+        "FIM":  46417,
+        "NOME":  "HÉLIA DENISE CAVALLEIRO DE MACEDO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98625,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46247,
+        "FIM":  46427,
+        "NOME":  "FABIO GOMES DE SOUSA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98626,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46235,
+        "FIM":  46415,
+        "NOME":  "RENATO ISMAEL FERREIRA MEZZOMO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98627,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46235,
+        "FIM":  46415,
+        "NOME":  "CÉSAR ALBUQUERQUE DE GODOY",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98628,
+        "GRUPO":  3,
+        "SALDO":  25,
+        "INÍCIO":  46239,
+        "FIM":  46419,
+        "NOME":  "DEVOLVIDO/ CANCELADO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98629,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46234,
+        "FIM":  46414,
+        "NOME":  "MONICA ROCHA FIGUEIRO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98630,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46234,
+        "FIM":  46414,
+        "NOME":  "FLAVIO DE CARVALHO E SILVA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98631,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46234,
+        "FIM":  46414,
+        "NOME":  "ELIZABETH MENDES CARDOSO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98632,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46233,
+        "FIM":  46413,
+        "NOME":  "RENAN SANCHI CARDOSO DO AMARAL",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98633,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46233,
+        "FIM":  46413,
+        "NOME":  "PAULO CESAR SALES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98634,
+        "GRUPO":  3,
+        "SALDO":  6,
+        "INÍCIO":  46232,
+        "FIM":  46412,
+        "NOME":  "MARCELO GARRIDO DE OLIVEIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98635,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46232,
+        "FIM":  46412,
+        "NOME":  "ANTONIO LUIZ DE HOLLANDA ROCHA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
         "NÚMERO":  98636,
         "GRUPO":  3,
         "SALDO":  0,
         "INÍCIO":  46217,
         "FIM":  46397,
-        "NOME":  "",
+        "NOME":  "ARTHUR HENRIQUE AGUIAR DANTAS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98637,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46218,
+        "FIM":  46398,
+        "NOME":  "TAINÁ FARFAN",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98638,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46218,
+        "FIM":  46398,
+        "NOME":  "LETICIA DE FIGUEIREDO RIBEIRO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98639,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46240,
+        "FIM":  46420,
+        "NOME":  "JOÃO MARCELO SANTOS SILVA DO NASCIMENTO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -335965,7 +336625,7 @@
         "SALDO":  0,
         "INÍCIO":  46217,
         "FIM":  46397,
-        "NOME":  "",
+        "NOME":  "RICARDO DANTAS ESCOBAR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -335976,6 +336636,106 @@
         "INÍCIO":  46216,
         "FIM":  46396,
         "NOME":  "MOEMA RAMOS CAVALCANTI VELOSO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98642,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46219,
+        "FIM":  46399,
+        "NOME":  "AMANDA FÉLIX DINIZ",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98643,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46219,
+        "FIM":  46399,
+        "NOME":  "TATIANA VIANA FRAGA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98644,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46225,
+        "FIM":  46405,
+        "NOME":  "MARIA ISABEL ALVES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98645,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46225,
+        "FIM":  46405,
+        "NOME":  "DEBORA BARBOSA CALDAS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98646,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46225,
+        "FIM":  46405,
+        "NOME":  "DRIELLE DELPINO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98647,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46251,
+        "FIM":  46431,
+        "NOME":  "FERNANDA LOPES DE LIMA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98648,
+        "GRUPO":  3,
+        "SALDO":  1,
+        "INÍCIO":  46225,
+        "FIM":  47404,
+        "NOME":  "MARIA CLARA SATYRO DE MEDEIROS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98649,
+        "GRUPO":  3,
+        "SALDO":  31,
+        "INÍCIO":  46241,
+        "FIM":  48419,
+        "NOME":  "CLAUDIA LOPES PEREIRA LOURENÇO DE ALMEIDA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98650,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46226,
+        "FIM":  46406,
+        "NOME":  "LUCAS DO CARMO SOUZA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  98651,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46226,
+        "FIM":  46406,
+        "NOME":  "JOÃO VITOR MOREIRA CHIEREGATTI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -335992,9 +336752,9 @@
     {
         "NÚMERO":  98703,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46148,
-        "FIM":  46328,
+        "SALDO":  7,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "LILIAN DE OLIVEIRA MILHOMEM",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336012,9 +336772,9 @@
     {
         "NÚMERO":  98705,
         "GRUPO":  3,
-        "SALDO":  61,
-        "INÍCIO":  46181,
-        "FIM":  46361,
+        "SALDO":  29,
+        "INÍCIO":  46223,
+        "FIM":  47402,
         "NOME":  "BRUNO VALE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336023,8 +336783,8 @@
         "NÚMERO":  98706,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46151,
-        "FIM":  46331,
+        "INÍCIO":  46242,
+        "FIM":  46422,
         "NOME":  "JULIANA DA COSTA LIMA CANGUSSU",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336033,8 +336793,8 @@
         "NÚMERO":  98707,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46151,
-        "FIM":  46331,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "CAIO RODRIGO MARQUIM FIRMO DE ARAUJO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336052,9 +336812,9 @@
     {
         "NÚMERO":  98709,
         "GRUPO":  3,
-        "SALDO":  0,
+        "SALDO":  44,
         "INÍCIO":  46205,
-        "FIM":  46385,
+        "FIM":  47384,
         "NOME":  "FABRICIO ALVES FRANCA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336193,8 +336953,8 @@
         "NÚMERO":  98723,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46146,
-        "FIM":  46326,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "LUIZ GONZAGA LEITE SILVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336223,8 +336983,8 @@
         "NÚMERO":  98726,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46146,
-        "FIM":  46326,
+        "INÍCIO":  46244,
+        "FIM":  46424,
         "NOME":  "LARA DE LUCA COIMBRA DA COSTA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336313,8 +337073,8 @@
         "NÚMERO":  98735,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46187,
-        "FIM":  46367,
+        "INÍCIO":  46234,
+        "FIM":  46414,
         "NOME":  "ALLAN NUNES GUERRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336323,8 +337083,8 @@
         "NÚMERO":  98736,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46184,
-        "FIM":  46364,
+        "INÍCIO":  46234,
+        "FIM":  46414,
         "NOME":  "ALESSANDRA CHAVES BRAGA GUERRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336363,8 +337123,8 @@
         "NÚMERO":  98740,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46191,
-        "FIM":  46371,
+        "INÍCIO":  46244,
+        "FIM":  46424,
         "NOME":  "VINICIUS ITAPARY PINHEIRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336402,9 +337162,9 @@
     {
         "NÚMERO":  98744,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46211,
-        "FIM":  46391,
+        "SALDO":  24,
+        "INÍCIO":  46224,
+        "FIM":  46404,
         "NOME":  "FERNANDO ANTONIO MORAES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336443,8 +337203,8 @@
         "NÚMERO":  98748,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46190,
-        "FIM":  46370,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "EDUARDO NERY MACHADO FILHO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336463,8 +337223,8 @@
         "NÚMERO":  98750,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46143,
-        "FIM":  46323,
+        "INÍCIO":  46242,
+        "FIM":  46422,
         "NOME":  "ABMAEL NAKAMURA ARAUJO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336572,9 +337332,9 @@
     {
         "NÚMERO":  98761,
         "GRUPO":  3,
-        "SALDO":  0,
+        "SALDO":  5,
         "INÍCIO":  46177,
-        "FIM":  46357,
+        "FIM":  48355,
         "NOME":  "NICOLE BALLIER COREIRA DOS SANTOS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336593,8 +337353,8 @@
         "NÚMERO":  98763,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46132,
-        "FIM":  46312,
+        "INÍCIO":  46248,
+        "FIM":  46428,
         "NOME":  "RAIANNY NOVAES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336632,7 +337392,7 @@
     {
         "NÚMERO":  98767,
         "GRUPO":  3,
-        "SALDO":  12,
+        "SALDO":  25,
         "INÍCIO":  46204,
         "FIM":  46384,
         "NOME":  "ANA CAROLINA SALLES DE MENDONÇA FERREIRA",
@@ -336643,8 +337403,8 @@
         "NÚMERO":  98768,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46177,
-        "FIM":  46357,
+        "INÍCIO":  46225,
+        "FIM":  46405,
         "NOME":  "AMANDA DE ARAUJO LIMA SANTOS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336653,8 +337413,8 @@
         "NÚMERO":  98769,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46124,
-        "FIM":  46304,
+        "INÍCIO":  46239,
+        "FIM":  46419,
         "NOME":  "FERNANDO PAURO OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336682,9 +337442,9 @@
     {
         "NÚMERO":  98772,
         "GRUPO":  3,
-        "SALDO":  14,
+        "SALDO":  1,
         "INÍCIO":  46217,
-        "FIM":  46397,
+        "FIM":  47396,
         "NOME":  "KELI CRISTINA ULISSES ALENCAR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336843,8 +337603,8 @@
         "NÚMERO":  98788,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46204,
-        "FIM":  46384,
+        "INÍCIO":  46246,
+        "FIM":  46426,
         "NOME":  "THAIS JANAINA DE ARAUJO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336943,8 +337703,8 @@
         "NÚMERO":  98798,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46118,
-        "FIM":  46298,
+        "INÍCIO":  46227,
+        "FIM":  46407,
         "NOME":  "MARIA ISABEL GONÇALVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -336952,7 +337712,7 @@
     {
         "NÚMERO":  98799,
         "GRUPO":  3,
-        "SALDO":  0,
+        "SALDO":  13,
         "INÍCIO":  46118,
         "FIM":  46298,
         "NOME":  "MARCUS VINICIUS MOURA",
@@ -337023,8 +337783,8 @@
         "NÚMERO":  98806,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46180,
-        "FIM":  46360,
+        "INÍCIO":  46236,
+        "FIM":  46416,
         "NOME":  "GABRIEL DOS SANTOS DIAS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337032,7 +337792,7 @@
     {
         "NÚMERO":  98807,
         "GRUPO":  3,
-        "SALDO":  71,
+        "SALDO":  45,
         "INÍCIO":  46181,
         "FIM":  46361,
         "NOME":  "ANA BEATRIZ BRUSCO",
@@ -337072,9 +337832,9 @@
     {
         "NÚMERO":  98811,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46178,
-        "FIM":  46358,
+        "SALDO":  26,
+        "INÍCIO":  46237,
+        "FIM":  46417,
         "NOME":  "MARGIT BERGENER LEITE GUIMARÃES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337092,9 +337852,9 @@
     {
         "NÚMERO":  98813,
         "GRUPO":  3,
-        "SALDO":  22,
-        "INÍCIO":  46178,
-        "FIM":  49355,
+        "SALDO":  29,
+        "INÍCIO":  46241,
+        "FIM":  47420,
         "NOME":  "LUIZ FERNANDO ROLIM DA SILVA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337103,8 +337863,8 @@
         "NÚMERO":  98814,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46177,
-        "FIM":  46357,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "GUILHERME FARO CORREA REIS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337123,8 +337883,8 @@
         "NÚMERO":  98816,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46211,
-        "FIM":  46391,
+        "INÍCIO":  46218,
+        "FIM":  46398,
         "NOME":  "CAMILA FONTES LOBATO BOUERES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337143,8 +337903,8 @@
         "NÚMERO":  98818,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46211,
-        "FIM":  46391,
+        "INÍCIO":  46223,
+        "FIM":  47402,
         "NOME":  "MARCELO FERREIRA TARRAGO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337172,9 +337932,9 @@
     {
         "NÚMERO":  98821,
         "GRUPO":  3,
-        "SALDO":  13,
-        "INÍCIO":  46209,
-        "FIM":  46389,
+        "SALDO":  0,
+        "INÍCIO":  46245,
+        "FIM":  46425,
         "NOME":  "RENATA PASCOAL SOARES MATTEDI",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337183,8 +337943,8 @@
         "NÚMERO":  98822,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46217,
-        "FIM":  46397,
+        "INÍCIO":  46231,
+        "FIM":  46411,
         "NOME":  "CAROLINA MOURA DE MORAES REGO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337303,8 +338063,8 @@
         "NÚMERO":  98834,
         "GRUPO":  3,
         "SALDO":  13,
-        "INÍCIO":  46204,
-        "FIM":  46384,
+        "INÍCIO":  46250,
+        "FIM":  46430,
         "NOME":  "RAPHAEL BORGES DE OLIVEIRA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337325,7 +338085,7 @@
         "SALDO":  0,
         "INÍCIO":  46188,
         "FIM":  46368,
-        "NOME":  "EDUARDO HENRIQUE KOUZAK OLIVEIRA",
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -337342,9 +338102,9 @@
     {
         "NÚMERO":  98838,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46211,
-        "FIM":  46391,
+        "SALDO":  19,
+        "INÍCIO":  46238,
+        "FIM":  48416,
         "NOME":  "NAYARA DIAS AVELAR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337372,9 +338132,9 @@
     {
         "NÚMERO":  98841,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46189,
-        "FIM":  46369,
+        "SALDO":  30,
+        "INÍCIO":  46226,
+        "FIM":  46406,
         "NOME":  "RAYANNE LORRANE DE LIMA MARQUES FRAGOLA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337434,7 +338194,7 @@
         "GRUPO":  3,
         "SALDO":  0,
         "INÍCIO":  46192,
-        "FIM":  46372,
+        "FIM":  47371,
         "NOME":  "NAYARA GUEDES DOS SANTOS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337443,8 +338203,8 @@
         "NÚMERO":  98848,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46217,
-        "FIM":  46397,
+        "INÍCIO":  46234,
+        "FIM":  46414,
         "NOME":  "ALINE ALVES DE SOUZA FERNANDES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337472,9 +338232,9 @@
     {
         "NÚMERO":  98851,
         "GRUPO":  3,
-        "SALDO":  0,
-        "INÍCIO":  46191,
-        "FIM":  46371,
+        "SALDO":  26,
+        "INÍCIO":  46247,
+        "FIM":  46427,
         "NOME":  "CAROLLINE DE SOUSA MOURA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337533,8 +338293,8 @@
         "NÚMERO":  98857,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46216,
-        "FIM":  46396,
+        "INÍCIO":  46224,
+        "FIM":  46404,
         "NOME":  "LAURA GUARILHA ALVES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337562,7 +338322,7 @@
     {
         "NÚMERO":  98860,
         "GRUPO":  3,
-        "SALDO":  59,
+        "SALDO":  29,
         "INÍCIO":  46195,
         "FIM":  46375,
         "NOME":  "EVANDRO BONIFACIO FERREIRA",
@@ -337703,8 +338463,8 @@
         "NÚMERO":  98874,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46200,
-        "FIM":  46380,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "BRUNO DE MIRANDA LINS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337843,8 +338603,8 @@
         "NÚMERO":  98888,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46206,
-        "FIM":  46386,
+        "INÍCIO":  46219,
+        "FIM":  46399,
         "NOME":  "ADALDEI MAGALHAES DE ABREU SOARES PEREIRA FILHA",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337855,7 +338615,7 @@
         "SALDO":  0,
         "INÍCIO":  46206,
         "FIM":  46386,
-        "NOME":  "ANDRE RICARDO GODOY DE SOUZA",
+        "NOME":  "CANCELADO QRA FEZ OUTRO",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -337873,8 +338633,8 @@
         "NÚMERO":  98891,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46206,
-        "FIM":  46386,
+        "INÍCIO":  46223,
+        "FIM":  46403,
         "NOME":  "NELSON LOPES ZELES JUNIOR",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337883,8 +338643,8 @@
         "NÚMERO":  98892,
         "GRUPO":  3,
         "SALDO":  24,
-        "INÍCIO":  46207,
-        "FIM":  46387,
+        "INÍCIO":  46249,
+        "FIM":  46429,
         "NOME":  "HERMANA MARIA MENDES TORRES",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337893,8 +338653,8 @@
         "NÚMERO":  98893,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46209,
-        "FIM":  46389,
+        "INÍCIO":  46230,
+        "FIM":  46410,
         "NOME":  "FABRICIO DE OLIVEIRA BARROS",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
@@ -337943,9 +338703,9 @@
         "NÚMERO":  98898,
         "GRUPO":  3,
         "SALDO":  0,
-        "INÍCIO":  46211,
-        "FIM":  46391,
-        "NOME":  "DANIEL DE CASTRO BORGES",
+        "INÍCIO":  46244,
+        "FIM":  46424,
+        "NOME":  "DEVOLVIDO/ CANCELADO - DESCARTE",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     },
@@ -337980,22 +338740,392 @@
         "PLACA VEÍCULO":  ""
     },
     {
+        "NÚMERO":  99078,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46245,
+        "FIM":  46425,
+        "NOME":  "LUCAS MARQUES PINTO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99079,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46245,
+        "FIM":  46425,
+        "NOME":  "YAYOI HAYAKAWA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99080,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46245,
+        "FIM":  46425,
+        "NOME":  "PEDRO RAFAEL MANDAI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99081,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46246,
+        "FIM":  46426,
+        "NOME":  "REBECA MEIRA MORAIS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99082,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46247,
+        "FIM":  46427,
+        "NOME":  "RODRIGO ALEXANDRE DE DEUS DOMINGUES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99083,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46246,
+        "FIM":  46426,
+        "NOME":  "VALENTINA AIRES ROMAGNA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99084,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46246,
+        "FIM":  46426,
+        "NOME":  "MELISSA CAVALCANTE PATUSCO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99085,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46247,
+        "FIM":  46427,
+        "NOME":  "REBECA FARIAS LORA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99086,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46247,
+        "FIM":  46427,
+        "NOME":  "NAIRE MENDES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99087,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46247,
+        "FIM":  46427,
+        "NOME":  "CLARA DE AZEVEDO DOS SANTOS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99088,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46247,
+        "FIM":  46427,
+        "NOME":  "LUCAS CAPPELLESSO CENCI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99089,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46248,
+        "FIM":  46428,
+        "NOME":  "LUDMILA ARANTES HUGO FREIRE",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99090,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46248,
+        "FIM":  46428,
+        "NOME":  "DANIELLE ESTEPHANNIE DE OLIVEIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99091,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46248,
+        "FIM":  46428,
+        "NOME":  "ARIEL ALAIN DE MEDEIROS GARES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99092,
+        "GRUPO":  3,
+        "SALDO":  45,
+        "INÍCIO":  46249,
+        "FIM":  46429,
+        "NOME":  "JOSÉ THEODORO CORREA DE CARVALHO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99093,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46249,
+        "FIM":  46429,
+        "NOME":  "RODRIGO PIRES DE ALBUQUERQUE",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99094,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46250,
+        "FIM":  46430,
+        "NOME":  "BEATRIZ MACEDO BUCHMANN",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99102,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46238,
+        "FIM":  46418,
+        "NOME":  "RANIERI RODRIGUES DE OLIVEIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99103,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46239,
+        "FIM":  46419,
+        "NOME":  "ANDRÉ VALOIS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99104,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46251,
+        "FIM":  46431,
+        "NOME":  "",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99105,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46240,
+        "FIM":  46420,
+        "NOME":  "MATHEUS FONSECA GONÇALVEZ",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99106,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46240,
+        "FIM":  46420,
+        "NOME":  "PAULO OBERTO DA SILVA OLIVEIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99107,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46241,
+        "FIM":  46421,
+        "NOME":  "BRUNO TEIXEIRA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99108,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46241,
+        "FIM":  46421,
+        "NOME":  "SILVANA AMORIM RODRIGUES MELO PANTOJA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99109,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46241,
+        "FIM":  46421,
+        "NOME":  "ANA PAULA RIOS SANTANA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99110,
+        "GRUPO":  3,
+        "SALDO":  13,
+        "INÍCIO":  46241,
+        "FIM":  46421,
+        "NOME":  "SOFIA COSTA CARVALHO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99111,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46242,
+        "FIM":  46422,
+        "NOME":  "ANNA CATARINA AMENNA BARRETO VALE",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99112,
+        "GRUPO":  3,
+        "SALDO":  13,
+        "INÍCIO":  46244,
+        "FIM":  46424,
+        "NOME":  "RAFAELA DORNELLES FITTIPALDI",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99113,
+        "GRUPO":  3,
+        "SALDO":  13,
+        "INÍCIO":  46244,
+        "FIM":  46424,
+        "NOME":  "ANGELA MARIA VIEIRA LOBO FURTADO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99114,
+        "GRUPO":  3,
+        "SALDO":  10,
+        "INÍCIO":  46244,
+        "FIM":  46424,
+        "NOME":  "ARTHUR  DE SOUSA ARAUJO",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99115,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46244,
+        "FIM":  46424,
+        "NOME":  "CATARINA PERUTZ CARDOSO CANELLAS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99116,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46244,
+        "FIM":  46424,
+        "NOME":  "DANIEL DE CASTRO BORGES",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99117,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46244,
+        "FIM":  46424,
+        "NOME":  "MATHEUS LOPES DEZAN",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99118,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46244,
+        "FIM":  46424,
+        "NOME":  "YAGO ROCHA DE ALMEIDA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99119,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46245,
+        "FIM":  46425,
+        "NOME":  "MATHEUS ALVES CUNHA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99120,
+        "GRUPO":  3,
+        "SALDO":  16,
+        "INÍCIO":  46245,
+        "FIM":  47424,
+        "NOME":  "MARIA EDUARDA MATOS DE SOUZA",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99121,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46245,
+        "FIM":  46425,
+        "NOME":  "EDUARDA DOUETS CUNHA DIAS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
+        "NÚMERO":  99122,
+        "GRUPO":  3,
+        "SALDO":  0,
+        "INÍCIO":  46251,
+        "FIM":  46431,
+        "NOME":  "JOÃO GABRIEL FREIRE DA CUNHA BASTOS",
+        "TELEFONE":  "",
+        "PLACA VEÍCULO":  ""
+    },
+    {
         "NÚMERO":  99606,
         "GRUPO":  1,
         "SALDO":  0,
         "INÍCIO":  42592,
         "FIM":  46686,
         "NOME":  "LISTA NEGRA PARA ATUALIZAÇÃO",
-        "TELEFONE":  "",
-        "PLACA VEÍCULO":  ""
-    },
-    {
-        "NÚMERO":  "",
-        "GRUPO":  "",
-        "SALDO":  "",
-        "INÍCIO":  "",
-        "FIM":  "",
-        "NOME":  "",
         "TELEFONE":  "",
         "PLACA VEÍCULO":  ""
     }
